@@ -1,0 +1,40 @@
+{
+  "date": "2021-01-21",
+  "factor_indices": [
+    5,
+    10,
+    13,
+    18,
+    21,
+    22,
+    24,
+    25,
+    26,
+    27,
+    29,
+    32,
+    38,
+    39,
+    42
+  ],
+  "factors_before_filter": 15,
+  "input_rows_with_label": 1233871,
+  "selected_as_nonfinite": {
+    "Pow(30.0,Less(TsMed(Add(SLog1p($volume),-30.0),40),$open))": 412358,
+    "Pow($volume,-5.0)": 752239
+  },
+  "retained_columns": [
+    0
+  ],
+  "retained_rows": [
+    0
+  ],
+  "fit_shape": [
+    1,
+    2
+  ],
+  "design_values": "[[-inf, 1.0]]",
+  "response_values": "[[0.255687952041626]]",
+  "finite_prediction_inputs": true,
+  "finite_labels": 495
+}

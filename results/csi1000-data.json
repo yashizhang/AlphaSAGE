@@ -1,0 +1,103 @@
+{
+  "region": "cn",
+  "calendar": [
+    "2000-01-04",
+    "2026-12-02"
+  ],
+  "input_spans": 3437,
+  "missing_feature_directories": [],
+  "periods": {
+    "gfn": {
+      "first": "2015-03-31",
+      "last": "2016-12-30",
+      "days": 432,
+      "history_from": "2014-10-31",
+      "padded_through": "2017-02-20",
+      "last_label_date": "2017-02-06",
+      "distinct_members": 1360,
+      "min_members": 1000,
+      "max_members": 1000,
+      "member_days": 432000,
+      "finite_member_days": {
+        "open": 379641,
+        "close": 379641,
+        "high": 379641,
+        "low": 379641,
+        "volume": 379641,
+        "vwap": 379641
+      },
+      "finite_labels": 354312,
+      "min_labels": 323,
+      "membership_exits_within_horizon": 8001
+    },
+    "intermediate": {
+      "first": "2018-01-02",
+      "last": "2020-12-31",
+      "days": 730,
+      "history_from": "2017-08-07",
+      "padded_through": "2021-02-19",
+      "last_label_date": "2021-01-29",
+      "distinct_members": 1587,
+      "min_members": 1000,
+      "max_members": 1000,
+      "member_days": 730000,
+      "finite_member_days": {
+        "open": 715542,
+        "close": 715542,
+        "high": 715542,
+        "low": 715542,
+        "volume": 715542,
+        "vwap": 715542
+      },
+      "finite_labels": 699215,
+      "min_labels": 814,
+      "membership_exits_within_horizon": 12220
+    },
+    "validation": {
+      "first": "2021-01-04",
+      "last": "2021-12-31",
+      "days": 243,
+      "history_from": "2020-08-06",
+      "padded_through": "2022-02-21",
+      "last_label_date": "2022-02-07",
+      "distinct_members": 1205,
+      "min_members": 1000,
+      "max_members": 1000,
+      "member_days": 243000,
+      "finite_member_days": {
+        "open": 242422,
+        "close": 242422,
+        "high": 242422,
+        "low": 242422,
+        "volume": 242422,
+        "vwap": 242422
+      },
+      "finite_labels": 238022,
+      "min_labels": 893,
+      "membership_exits_within_horizon": 4120
+    },
+    "test": {
+      "first": "2022-01-04",
+      "last": "2024-12-31",
+      "days": 726,
+      "history_from": "2021-08-05",
+      "padded_through": "2025-02-20",
+      "last_label_date": "2025-02-06",
+      "distinct_members": 1571,
+      "min_members": 1000,
+      "max_members": 1000,
+      "member_days": 726000,
+      "finite_member_days": {
+        "open": 724858,
+        "close": 724858,
+        "high": 724858,
+        "low": 724858,
+        "volume": 724858,
+        "vwap": 724858
+      },
+      "finite_labels": 712209,
+      "min_labels": 895,
+      "membership_exits_within_horizon": 12180
+    }
+  }
+}

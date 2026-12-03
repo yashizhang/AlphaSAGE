@@ -240,7 +240,7 @@ def chunk_batch_spearmanr(x, y, chunk_size=100):
     spearmanr_list = torch.cat(spearmanr_list, dim=0)
     return spearmanr_list
 
-def get_tensor_metrics(x, y, risk_free_rate=0.0):
+def get_tensor_metrics(x, y, risk_free_rate=0.0, *, daily=None):
     # Ensure tensors are 2D (days, stocks)
     if x.dim() > 2: x = x.squeeze(-1)
     if y.dim() > 2: y = y.squeeze(-1)
@@ -252,6 +252,15 @@ def get_tensor_metrics(x, y, risk_free_rate=0.0):
     ic_s = torch.nan_to_num(ic_s, nan=0.)
     ric_s = torch.nan_to_num(ric_s, nan=0.)
     ret_s = torch.nan_to_num(ret_s, nan=0.) / args.label_days
+    if daily is not None:
+        daily['ic'] = ic_s.cpu().numpy()
+        daily['rank_ic'] = ric_s.cpu().numpy()
+        daily['return_proxy'] = ret_s.cpu().numpy()
+        daily['finite_targets'] = y.isfinite().sum(dim=1).cpu().numpy()
+        paired = x.isfinite() & y.isfinite()
+        daily['finite_prediction_pairs'] = paired.sum(dim=1).cpu().numpy()
+        daily['varying_score'] = (x.masked_fill(~paired, -torch.inf).amax(1) >
+                                  x.masked_fill(~paired, torch.inf).amin(1)).cpu().numpy()
     ic_s_mean = ic_s.mean().item()
     ic_s_std = ic_s.std().item() if ic_s.std().item() > 1e-6 else 1.0
     ric_s_mean = ric_s.mean().item()
@@ -284,15 +293,13 @@ def run(args):
     Main function to run adaptive factor combination and evaluation.
     """
     window = args.window
+    output_dir = args.output_dir or os.path.dirname(args.expressions_file) or '.'
+    os.makedirs(output_dir, exist_ok=True)
     if isinstance(window, str):
         assert window == 'inf'
         window = float('inf')
 
     os.environ["CUDA_VISIBLE_DEVICES"] = str(args.cuda)
-    if args.instruments == 'sp500':
-        QLIB_PATH = '/your_path/data/qlib_data/us_data_qlib'
-    else:
-        QLIB_PATH = '/your_path/data/qlib_data/cn_data_rolling'
     # 1. Define Target and Load Data
     close = Feature(FeatureType.CLOSE)
     target = Ref(close, -args.label_days) / close - 1
@@ -304,17 +311,17 @@ def run(args):
     test_end_time = f'{args.train_end_year + 4}-12-31'
 
     data_all = StockData(instrument=args.instruments,
-                         start_time='2010-01-01',
+                         start_time=args.start_time,
                          end_time=test_end_time,
-                         qlib_path=QLIB_PATH)
+                         qlib_path=args.qlib_path)
     data_valid = StockData(instrument=args.instruments,
                            start_time=valid_start_time,
                            end_time=valid_end_time,
-                           qlib_path=QLIB_PATH)
+                           qlib_path=args.qlib_path)
     data_test = StockData(instrument=args.instruments,
                           start_time=test_start_time,
                           end_time=test_end_time,
-                          qlib_path=QLIB_PATH)
+                          qlib_path=args.qlib_path)
 
     # 2. Load expressions and convert to tensor
     print(f"Loading expressions from {args.expressions_file}...")
@@ -328,7 +335,7 @@ def run(args):
         tgt_tensor = exprs2tensor([target], data_test, normalize=False)
         test_results, ret_s = get_tensor_metrics(fct_tensor.cuda(), tgt_tensor.cuda())
         ret_s = ret_s.cpu().numpy()
-        save_path = os.path.join(os.path.dirname(args.expressions_file), 'ret_s.npy')
+        save_path = os.path.join(output_dir, 'ret_s.npy')
         np.save(save_path, ret_s)
         # Format and print results
         results_df = pd.DataFrame([test_results], index=['Test'])
@@ -371,7 +378,16 @@ def run(args):
         torch.cuda.empty_cache()
 
         # 4. Main adaptive combination loop
+        if args.stable_lstsq:
+            # The released normalizer zeroes NaN exposures, but can leave infinities.
+            # Keep the factor-selection statistics above identical to upstream.
+            bad_cells = (~fct_tensor.isfinite()).sum().item()
+            print(f"Non-finite normalized factor cells in the regression panel: {bad_cells}")
+            if bad_cells:
+                fct_tensor = torch.nan_to_num(fct_tensor, nan=0.0, posinf=0.0, neginf=0.0)
         pred_list = []
+        last_fit_days = []
+        fit_shapes = []
         shift = args.label_days + 1  # To avoid lookahead bias
         
         valid_test_days = data_valid.n_days + data_test.n_days
@@ -382,10 +398,12 @@ def run(args):
         for cur in pbar:
             # Define rolling window for evaluation
             begin = 0 if not np.isfinite(window) else max(0, cur - window - shift)
+            end = cur - shift
+            last_fit_days.append(end - 1)
             
             # Slice metrics for the current window
-            cur_ic = ic_s[begin:cur-shift]
-            cur_ric = ric_s[begin:cur-shift]
+            cur_ic = ic_s[begin:end]
+            cur_ric = ric_s[begin:end]
             
             # Calculate performance metrics over the window
             ic_mean = cur_ic.mean(dim=0)
@@ -408,8 +426,8 @@ def run(args):
             good_idx = good_factors.iloc[:args.n_factors].index.to_list()
             
             # Prepare data for linear regression
-            x = fct_tensor[begin:cur-shift, :, good_idx]
-            y = tgt_tensor[begin:cur-shift, :, :]
+            x = fct_tensor[begin:end, :, good_idx]
+            y = tgt_tensor[begin:end, :, :]
             to_pred = fct_tensor[cur, :, good_idx]
             y = y.reshape(-1, y.shape[-1])
             x = x.reshape(-1, x.shape[-1])
@@ -434,16 +452,26 @@ def run(args):
             to_pred = torch.cat([to_pred, ones_pred], dim=-1)
             
             # Train regression and predict with improved stability
-            try:
-                # Check condition number before solving
-                coef = torch.linalg.lstsq(x, y).solution
-                
-                pred = to_pred @ coef
-                
-            except Exception as e:
-                print(f"Warning: Regression failed with error {e}, using zero prediction")
-                # Handle singular matrix case
-                pred = torch.zeros_like(to_pred[:, 0:1])
+            use_svd = args.stable_lstsq and x.shape[0] < x.shape[1]
+            if not use_svd:
+                try:
+                    coef = torch.linalg.lstsq(x, y).solution
+                    pred = to_pred @ coef
+                    use_svd = args.stable_lstsq and not torch.isfinite(pred).all().item()
+                except Exception as e:
+                    if args.stable_lstsq:
+                        use_svd = True
+                    else:
+                        print(f"Warning: Regression failed with error {e}, using zero prediction")
+                        pred = torch.zeros_like(to_pred[:, 0:1])
+            if use_svd:
+                # The row filter can leave one observation for a factor plus intercept.
+                coef = torch.linalg.lstsq(x.cpu().double(), y.cpu().double(),
+                                          rcond=args.linear_dep_tol, driver='gelsd').solution
+                pred = (to_pred.double() @ coef.to(to_pred.device)).to(to_pred.dtype)
+                if not torch.isfinite(pred).all():
+                    raise FloatingPointError(f'Non-finite SVD prediction on signal day {cur}')
+            fit_shapes.append((x.shape[0], x.shape[1] - 1, int(use_svd)))
 
             pred_list.append(pred[:, 0])
             
@@ -469,10 +497,23 @@ def run(args):
         tgt_test = tgt_tensor[start_day + data_valid.n_days :, :, 0]
         
         # Calculate metrics
-        valid_results, _ = get_tensor_metrics(pred_valid.cuda(), tgt_valid.cuda())
-        test_results, ret_s = get_tensor_metrics(pred_test.cuda(), tgt_test.cuda())
+        dates = data_all._dates[data_all.max_backtrack_days:-data_all.max_future_days]
+        daily = pd.DataFrame(index=dates[start_day:].rename('date'))
+        daily['last_fit_label_date'] = dates[np.array(last_fit_days) + args.label_days]
+        daily[['fit_rows', 'fit_factors', 'used_svd']] = np.asarray(fit_shapes)
+        assert (daily.last_fit_label_date < daily.index).all()
+        valid_daily = daily.iloc[:data_valid.n_days].copy()
+        test_daily = daily.iloc[data_valid.n_days:].copy()
+        assert valid_daily.index.equals(data_valid._dates[data_valid.max_backtrack_days:-data_valid.max_future_days])
+        assert test_daily.index.equals(data_test._dates[data_test.max_backtrack_days:-data_test.max_future_days])
+        valid_results, _ = get_tensor_metrics(pred_valid.cuda(), tgt_valid.cuda(), daily=valid_daily)
+        test_results, ret_s = get_tensor_metrics(pred_test.cuda(), tgt_test.cuda(), daily=test_daily)
+        daily = pd.concat([valid_daily.assign(split='validation'), test_daily.assign(split='test')])
+        daily.to_parquet(os.path.join(output_dir, 'daily.parquet'))
+        lost = (daily.finite_prediction_pairs < daily.finite_targets).sum()
+        print(f"Dates with non-finite forecasts on observable targets: {lost}. SVD fits: {daily.used_svd.sum()}.")
         ret_s = ret_s.cpu().numpy()
-        save_path = os.path.join(os.path.dirname(args.expressions_file), 'ret_s.npy')
+        save_path = os.path.join(output_dir, 'ret_s.npy')
         np.save(save_path, ret_s)
         # Format and print results
         results_df = pd.DataFrame([valid_results, test_results], index=['Validation', 'Test'])
@@ -492,12 +533,19 @@ def run(args):
         
         print("="*50)
 
+    results_df.to_json(os.path.join(output_dir, 'metrics.json'), orient='index', indent=2, double_precision=15)
+
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser()
     parser.add_argument('--expressions_file', type=str, required=True,
                         help='Path to a JSON file containing a list of alpha expressions.')
     parser.add_argument('--instruments', type=str, default='csi300')
+    parser.add_argument('--qlib_path', default=os.environ.get('QLIB_PATH'))
+    parser.add_argument('--start_time', default='2010-01-01')
+    parser.add_argument('--output_dir', help='Directory for metrics and test returns.')
+    parser.add_argument('--stable_lstsq', action='store_true',
+                        help='Zero non-finite regression exposures and use minimum-norm SVD for underdetermined or failed fits.')
     parser.add_argument('--train_end_year', type=int, default=2020)
     parser.add_argument('--threshold_ric', type=float, default=0.015)
     parser.add_argument('--threshold_ricir', type=float, default=0.15)

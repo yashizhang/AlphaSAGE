@@ -1,5 +1,6 @@
 from typing import List, Union, Optional, Tuple, Dict
 from enum import IntEnum
+import os
 import numpy as np
 import pandas as pd
 import torch
@@ -37,7 +38,7 @@ def change_to_raw(features):
     return result
 
 class StockData:
-    _qlib_initialized: bool = False
+    _qlib_provider = None
 
     def __init__(self,
                  instrument: Union[str, List[str]],
@@ -51,7 +52,7 @@ class StockData:
                  qlib_path:Union[str,Dict] = "",
                  freq:str = 'day',
                  ) -> None:
-        self._init_qlib(qlib_path)
+        self._init_qlib(qlib_path, instrument)
         self.df_bak = None
         self.raw = raw
         self._instrument = instrument
@@ -65,18 +66,17 @@ class StockData:
         self.data, self._dates, self._stock_ids = self._get_data()
 
     @classmethod
-    def _init_qlib(cls,qlib_path) -> None:
-        if cls._qlib_initialized:
-            return
+    def _init_qlib(cls, qlib_path, instrument) -> None:
         import qlib
         from qlib.config import REG_CN, REG_US
-        if 'us' in qlib_path:
-            region = REG_US
+        if isinstance(instrument, str) and instrument in ('csi300', 'csi500', 'csi1000', 'sp500'):
+            region = REG_US if instrument == 'sp500' else REG_CN
         else:
-            region = REG_CN
-        print(qlib_path, region)
-        qlib.init(provider_uri=qlib_path, region=region)
-        cls._qlib_initialized = True
+            region = REG_US if 'us' in str(qlib_path) else REG_CN
+        qlib_path = qlib_path or os.path.expanduser(f'~/.qlib/qlib_data/{region}_data')
+        if cls._qlib_provider != (qlib_path, region):
+            qlib.init(provider_uri=qlib_path, region=region, kernels=1)
+            cls._qlib_provider = (qlib_path, region)
 
     def _load_exprs(self, exprs: Union[str, List[str]]) -> pd.DataFrame:
         # This evaluates an expression on the data and returns the dataframe
@@ -87,11 +87,12 @@ class StockData:
             exprs = [exprs]
         cal: np.ndarray = D.calendar(freq=self.freq)
         start_index = cal.searchsorted(pd.Timestamp(self._start_time))  # type: ignore
-        end_index = cal.searchsorted(pd.Timestamp(self._end_time))  # type: ignore
+        end_index = cal.searchsorted(pd.Timestamp(self._end_time), side='right') - 1
+        if start_index < self.max_backtrack_days or end_index + self.max_future_days >= len(cal):
+            raise ValueError(f'Insufficient trading calendar for {self._start_time} to {self._end_time} with padding')
         real_start_time = cal[start_index - self.max_backtrack_days]
-        if cal[end_index] != pd.Timestamp(self._end_time):
-            end_index -= 1
         real_end_time = cal[end_index + self.max_future_days]
+        self._padded_dates = pd.DatetimeIndex(cal[start_index - self.max_backtrack_days:end_index + self.max_future_days + 1])
         result =  (QlibDataLoader(config=exprs,freq=self.freq)  # type: ignore
                 .load(self._instrument, real_start_time, real_end_time))
         return result
@@ -105,12 +106,11 @@ class StockData:
         df = self._load_exprs(features)
         self.df_bak = df
         # print(df)
-        df = df.stack().unstack(level=1)
-        dates = df.index.levels[0]                                      # type: ignore
-        stock_ids = df.columns
-        values = df.values
-        values = values.reshape((-1, len(features), values.shape[-1]))  # type: ignore
-        return torch.tensor(values, dtype=torch.float, device=self.device), dates, stock_ids
+        stock_ids = df.index.get_level_values('instrument').unique().sort_values()
+        columns = pd.MultiIndex.from_product([df.columns, stock_ids])
+        wide = df.unstack('instrument').reindex(index=self._padded_dates, columns=columns)
+        values = wide.to_numpy().reshape(len(wide), len(features), len(stock_ids))
+        return torch.tensor(values, dtype=torch.float, device=self.device), wide.index, stock_ids
 
     @property
     def n_features(self) -> int:

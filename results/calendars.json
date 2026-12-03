@@ -1,0 +1,14 @@
+{
+  "XNYS": {
+    "exchange_sessions": 4318,
+    "provider_sessions": 4318,
+    "only_exchange": [],
+    "only_provider": []
+  },
+  "XSHG": {
+    "exchange_sessions": 4169,
+    "provider_sessions": 4169,
+    "only_exchange": [],
+    "only_provider": []
+  }
+}

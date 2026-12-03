@@ -1,0 +1,46 @@
+{
+  "checkpoints": {
+    "499": {
+      "size": 39,
+      "distinct": 39,
+      "pool_sha256": "7e9d81b302b34c9b2b08fa59d72e0c3f8456d5aabca43fcdb4bb823e06244ecc",
+      "model_sha256": "5934226a852e39e91750d1c127a4ebb31b5984b9f3e7a20df3e91e7b33a28e30"
+    },
+    "999": {
+      "size": 50,
+      "distinct": 50,
+      "pool_sha256": "1c095526b83f38709ffe08b0e9885dcd0df1337b87746955a41aa1a1f8ed1c24",
+      "model_sha256": "fbefe72ae17104bb90789225a410e2983e567192a5b22495855d789a607c8bf7",
+      "changed_parameter_tensors_since_499": 11
+    }
+  },
+  "scalars_at_499_999": {
+    "pool/size": [
+      39.0,
+      50.0
+    ],
+    "pool/best_single_ic": [
+      0.03394295647740364,
+      0.03394295647740364
+    ],
+    "test/ic": [
+      -0.029786955565214157,
+      0.001967006828635931
+    ],
+    "test/rank_ic": [
+      -0.03989904001355171,
+      -0.005813480354845524
+    ],
+    "weights/ssl_weight": [
+      0.5009999871253967,
+      0.0010000000474974513
+    ],
+    "weights/nov_weight": [
+      0.15029999613761902,
+      0.0003000000142492354
+    ]
+  },
+  "future_perturbation_cutoff": "2022-06-16",
+  "factor_prefixes_unchanged": 50,
+  "checked_label_cells": 5740
+}

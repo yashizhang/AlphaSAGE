@@ -145,13 +145,9 @@ def train(args):
     np.random.seed(args.seed)
 
     device = torch.device('cuda:0' if torch.cuda.is_available() else 'cpu')
-    if args.instrument == 'sp500':
-        QLIB_PATH = '/your_path/data/qlib_data/us_data_qlib'
-    else:    
-        QLIB_PATH = '/your_path/data/qlib_data/cn_data_rolling'
     # Initialize StockData and target expression
-    data = StockData(instrument=args.instrument, start_time='2010-01-01', end_time='2016-12-31', qlib_path=QLIB_PATH)
-    data_test = StockData(instrument=args.instrument, start_time='2018-01-01', end_time='2020-12-31', qlib_path=QLIB_PATH)
+    data = StockData(instrument=args.instrument, start_time=args.start_time, end_time='2016-12-31', qlib_path=args.qlib_path)
+    data_test = StockData(instrument=args.instrument, start_time='2018-01-01', end_time='2020-12-31', qlib_path=args.qlib_path)
     close = Feature(FeatureType.CLOSE)
     target = Ref(close, -20) / close - 1
     
@@ -272,6 +268,8 @@ if __name__ == '__main__':
     parser = argparse.ArgumentParser()
     parser.add_argument('--seed', type=int, default=0)
     parser.add_argument('--instrument', type=str, default='csi300')
+    parser.add_argument('--qlib_path', default=os.environ.get('QLIB_PATH'))
+    parser.add_argument('--start_time', default='2010-01-01')
     parser.add_argument('--pool_capacity', type=int, default=10)
     parser.add_argument('--log_freq', type=int, default=1000)
     parser.add_argument('--update_freq', type=int, default=128)

@@ -1,0 +1,126 @@
+{
+  "region": "us",
+  "calendar": [
+    "2008-01-02",
+    "2025-02-28"
+  ],
+  "input_spans": 871,
+  "missing_feature_directories": [],
+  "periods": {
+    "gfn": {
+      "first": "2010-01-04",
+      "last": "2016-12-30",
+      "days": 1762,
+      "history_from": "2009-08-11",
+      "padded_through": "2017-02-14",
+      "last_label_date": "2017-01-31",
+      "distinct_members": 648,
+      "min_members": 500,
+      "max_members": 506,
+      "member_days": 883196,
+      "finite_member_days": {
+        "open": 868787,
+        "close": 883115,
+        "high": 868787,
+        "low": 868787,
+        "volume": 868808,
+        "vwap": 868787
+      },
+      "finite_labels": 880229,
+      "min_labels": 494,
+      "membership_exits_within_horizon": 2868
+    },
+    "intermediate": {
+      "first": "2018-01-02",
+      "last": "2020-12-31",
+      "days": 756,
+      "history_from": "2017-08-09",
+      "padded_through": "2021-02-16",
+      "last_label_date": "2021-02-01",
+      "distinct_members": 569,
+      "min_members": 505,
+      "max_members": 508,
+      "member_days": 381792,
+      "finite_member_days": {
+        "open": 381756,
+        "close": 381756,
+        "high": 381756,
+        "low": 381756,
+        "volume": 381756,
+        "vwap": 381756
+      },
+      "finite_labels": 380519,
+      "min_labels": 499,
+      "membership_exits_within_horizon": 1235
+    },
+    "validation": {
+      "first": "2021-01-04",
+      "last": "2021-12-31",
+      "days": 252,
+      "history_from": "2020-08-11",
+      "padded_through": "2022-02-14",
+      "last_label_date": "2022-01-31",
+      "distinct_members": 524,
+      "min_members": 505,
+      "max_members": 506,
+      "member_days": 127261,
+      "finite_member_days": {
+        "open": 127254,
+        "close": 127254,
+        "high": 127254,
+        "low": 127254,
+        "volume": 127254,
+        "vwap": 127254
+      },
+      "finite_labels": 126901,
+      "min_labels": 500,
+      "membership_exits_within_horizon": 355
+    },
+    "test": {
+      "first": "2022-01-03",
+      "last": "2024-12-31",
+      "days": 753,
+      "history_from": "2021-08-11",
+      "padded_through": "2025-02-14",
+      "last_label_date": "2025-01-31",
+      "distinct_members": 554,
+      "min_members": 503,
+      "max_members": 506,
+      "member_days": 378954,
+      "finite_member_days": {
+        "open": 378935,
+        "close": 378935,
+        "high": 378935,
+        "low": 378935,
+        "volume": 378935,
+        "vwap": 378935
+      },
+      "finite_labels": 377951,
+      "min_labels": 498,
+      "membership_exits_within_horizon": 984
+    },
+    "paper_validation": {
+      "first": "2017-01-03",
+      "last": "2017-12-29",
+      "days": 251,
+      "history_from": "2016-08-10",
+      "padded_through": "2018-02-13",
+      "last_label_date": "2018-01-30",
+      "distinct_members": 533,
+      "min_members": 505,
+      "max_members": 506,
+      "member_days": 126756,
+      "finite_member_days": {
+        "open": 126743,
+        "close": 126743,
+        "high": 126743,
+        "low": 126743,
+        "volume": 126743,
+        "vwap": 126743
+      },
+      "finite_labels": 126191,
+      "min_labels": 497,
+      "membership_exits_within_horizon": 550
+    }
+  }
+}
