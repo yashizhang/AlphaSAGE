@@ -1,0 +1,68 @@
+{
+  "market": "csi1000",
+  "attempts": 10000,
+  "test_start": "2022-01-04",
+  "test_end": "2024-12-31",
+  "sessions": 726,
+  "paper": {
+    "rankic": 0.096,
+    "rankicir": 0.736,
+    "source": "https://arxiv.org/html/2509.25055v3#S4.T1"
+  },
+  "methods": {
+    "B0": {
+      "test_rankic": 0.10476751625537872,
+      "test_rankicir": 0.7855943454603029,
+      "test_ic": 0.0822349339723587,
+      "delta_vs_b0": 0.0,
+      "delta_vs_original_budget": 0.0005469992756843567,
+      "delta_vs_paper": 0.008767516255378721,
+      "pool_sha256": "db8ccf66cc84cfc69723f8632b7c57794330584794ce164fb5134a47cc804690"
+    },
+    "M1": {
+      "test_rankic": 0.09549475461244583,
+      "test_rankicir": 0.9325637474235895,
+      "test_ic": 0.08134263753890991,
+      "delta_vs_b0": -0.009272761642932892,
+      "delta_vs_original_budget": -0.008725762367248535,
+      "delta_vs_paper": -0.0005052453875541707,
+      "pool_sha256": "6c13dbf923b8ba1f98360067817cdbd305c48d96690aa42bbc9a814deab7db8a"
+    },
+    "M2": {
+      "test_rankic": 0.09814751893281937,
+      "test_rankicir": 0.7777344493989019,
+      "test_ic": 0.0783185139298439,
+      "delta_vs_b0": -0.006619997322559357,
+      "delta_vs_original_budget": -0.006072998046875,
+      "delta_vs_paper": 0.0021475189328193645,
+      "pool_sha256": "a6560d0cbf7a117d842fdec6bd60cce3da8934b0419109ff775207a1812df8f2"
+    },
+    "M3": {
+      "test_rankic": 0.08807752281427383,
+      "test_rankicir": 0.8032678890305256,
+      "test_ic": 0.07771343737840652,
+      "delta_vs_b0": -0.01668999344110489,
+      "delta_vs_original_budget": 0.0040390267968177795,
+      "delta_vs_paper": -0.007922477185726168,
+      "pool_sha256": "6eac76d0ca26a2a32d42f3b3082af98ed6270d56fc75d4ebdc1ff30c9fed0010"
+    },
+    "M4": {
+      "test_rankic": 0.09570012241601944,
+      "test_rankicir": 0.7465553198778092,
+      "test_ic": 0.07887092977762222,
+      "delta_vs_b0": -0.009067393839359283,
+      "delta_vs_original_budget": -0.008520394563674927,
+      "delta_vs_paper": -0.0002998775839805623,
+      "pool_sha256": "aad22427734239c6b7f131fb8d13634daf22e2dc3beb5da8071c188ea5d7a454"
+    },
+    "M5": {
+      "test_rankic": 0.10204627364873886,
+      "test_rankicir": 0.6824146875701589,
+      "test_ic": 0.07274125516414642,
+      "delta_vs_b0": -0.002721242606639862,
+      "delta_vs_original_budget": 0.006798490881919861,
+      "delta_vs_paper": 0.006046273648738859,
+      "pool_sha256": "9a9edf5a78b6c184bfab13a9b9b135051f1bd2e5334378ec6e9448ba063a5436"
+    }
+  }
+}

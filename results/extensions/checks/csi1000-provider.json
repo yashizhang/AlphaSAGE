@@ -1,0 +1,24 @@
+[
+  {
+    "provider": "node-local CSI1000 provider",
+    "shape": [
+      562,
+      6,
+      1431
+    ],
+    "feature_sha256": "c5b75196f39993bbf55191e93ba69ac1914c047a65d9ab59c4f036d1a9909c04",
+    "dates_sha256": "3c5142c5af26360e0220a225628b478a18a8156300778c2537b1744dedd67ba5",
+    "stock_ids_sha256": "41bb5c79a54a3ebf8cb6e1943fbfdc1588ab15cdd6c26ef322b96c90a41b8bc6"
+  },
+  {
+    "provider": "shared CSI1000 provider",
+    "shape": [
+      562,
+      6,
+      1431
+    ],
+    "feature_sha256": "c5b75196f39993bbf55191e93ba69ac1914c047a65d9ab59c4f036d1a9909c04",
+    "dates_sha256": "3c5142c5af26360e0220a225628b478a18a8156300778c2537b1744dedd67ba5",
+    "stock_ids_sha256": "41bb5c79a54a3ebf8cb6e1943fbfdc1588ab15cdd6c26ef322b96c90a41b8bc6"
+  }
+]

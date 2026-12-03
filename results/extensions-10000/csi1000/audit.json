@@ -1,0 +1,44 @@
+{
+  "B0": {
+    "source": "checkpoints/extensions/csi1000/B0/resume.pt",
+    "attempts": 10000,
+    "updates": 156,
+    "pool_size": 50,
+    "validation_rankic": 0.07928181439638138
+  },
+  "M1": {
+    "source": "checkpoints/extensions/csi1000/M1/resume.pt",
+    "attempts": 10000,
+    "updates": 156,
+    "pool_size": 50,
+    "validation_rankic": 0.06114191189408302
+  },
+  "M2": {
+    "source": "checkpoints/extensions/csi1000/M2/resume.pt",
+    "attempts": 10000,
+    "updates": 156,
+    "pool_size": 50,
+    "validation_rankic": 0.06579958647489548
+  },
+  "M3": {
+    "source": "checkpoints/extensions/csi1000/M3/resume.pt",
+    "attempts": 10000,
+    "updates": 156,
+    "pool_size": 50,
+    "validation_rankic": 0.06993109732866287
+  },
+  "M4": {
+    "source": "checkpoints/extensions/csi1000/M4/resume.pt",
+    "attempts": 10000,
+    "updates": 156,
+    "pool_size": 50,
+    "validation_rankic": 0.07970812916755676
+  },
+  "M5": {
+    "source": "checkpoints/extensions/csi1000/M5/resume.pt",
+    "attempts": 10000,
+    "updates": 156,
+    "pool_size": 50,
+    "validation_rankic": 0.08362260460853577
+  }
+}

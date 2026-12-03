@@ -1,0 +1,9 @@
+{
+  "candidate": "M5",
+  "baseline": "B0",
+  "source_market": "csi1000",
+  "formula_attempts": 10000,
+  "test_markets": ["csi500", "csi1000"],
+  "test_window": ["2023-01-01", "2023-12-31"],
+  "selection": "Retrospective selection after review of the annual test scores"
+}

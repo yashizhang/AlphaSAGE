@@ -1,0 +1,6489 @@
+{
+  "B0": {
+    "history": [
+      {
+        "attempts": 1000,
+        "rankic": 0.0783279687166214
+      },
+      {
+        "attempts": 2000,
+        "rankic": 0.07578463852405548
+      },
+      {
+        "attempts": 5000,
+        "rankic": 0.07255847752094269
+      },
+      {
+        "attempts": 7500,
+        "rankic": 0.07524505257606506
+      },
+      {
+        "attempts": 10000,
+        "rankic": 0.07928181439638138
+      }
+    ],
+    "validation": {
+      "ic": 0.03980248421430588,
+      "ic_std": 0.114014632999897,
+      "icir": 0.34909978804511727,
+      "ric": 0.07928181439638138,
+      "ric_std": 0.12187610566616058,
+      "ricir": 0.6505115499304497,
+      "ret": 0.092681530630216,
+      "ret_std": 0.001956724561750889,
+      "retir": 0.6372060530685854,
+      "ret_sharpe": 10.11533260345459,
+      "ret_mdd": 0.0245913565158844
+    },
+    "change_since_source": 0.0009538456797599792,
+    "mining": {
+      "attempts": 10000,
+      "elapsed_seconds": 1098.8158246465027,
+      "gpu_hours": 0.3052266179573619,
+      "updates": 156,
+      "evaluated": 5023,
+      "valid": 4062,
+      "unique": 3323,
+      "unique_syntax": 4266,
+      "pool_size": 50,
+      "losses": [
+        {
+          "attempts": 64,
+          "loss": 627.2283325195312,
+          "batch_size": 64
+        },
+        {
+          "attempts": 128,
+          "loss": 576.0956420898438,
+          "batch_size": 64
+        },
+        {
+          "attempts": 192,
+          "loss": 605.6213989257812,
+          "batch_size": 64
+        },
+        {
+          "attempts": 256,
+          "loss": 630.0272216796875,
+          "batch_size": 64
+        },
+        {
+          "attempts": 320,
+          "loss": 558.8727416992188,
+          "batch_size": 64
+        },
+        {
+          "attempts": 384,
+          "loss": 577.2898559570312,
+          "batch_size": 64
+        },
+        {
+          "attempts": 448,
+          "loss": 604.870849609375,
+          "batch_size": 64
+        },
+        {
+          "attempts": 512,
+          "loss": 566.2794189453125,
+          "batch_size": 64
+        },
+        {
+          "attempts": 576,
+          "loss": 566.3781127929688,
+          "batch_size": 64
+        },
+        {
+          "attempts": 640,
+          "loss": 613.5064086914062,
+          "batch_size": 64
+        },
+        {
+          "attempts": 704,
+          "loss": 560.7183227539062,
+          "batch_size": 64
+        },
+        {
+          "attempts": 768,
+          "loss": 543.8018188476562,
+          "batch_size": 64
+        },
+        {
+          "attempts": 832,
+          "loss": 552.060302734375,
+          "batch_size": 64
+        },
+        {
+          "attempts": 896,
+          "loss": 618.4813842773438,
+          "batch_size": 64
+        },
+        {
+          "attempts": 960,
+          "loss": 601.708740234375,
+          "batch_size": 64
+        },
+        {
+          "attempts": 1024,
+          "loss": 534.4070434570312,
+          "batch_size": 64
+        },
+        {
+          "attempts": 1088,
+          "loss": 600.9530029296875,
+          "batch_size": 64
+        },
+        {
+          "attempts": 1152,
+          "loss": 469.1134033203125,
+          "batch_size": 64
+        },
+        {
+          "attempts": 1216,
+          "loss": 516.5529174804688,
+          "batch_size": 64
+        },
+        {
+          "attempts": 1280,
+          "loss": 581.5579223632812,
+          "batch_size": 64
+        },
+        {
+          "attempts": 1344,
+          "loss": 594.060546875,
+          "batch_size": 64
+        },
+        {
+          "attempts": 1408,
+          "loss": 515.890625,
+          "batch_size": 64
+        },
+        {
+          "attempts": 1472,
+          "loss": 509.90167236328125,
+          "batch_size": 64
+        },
+        {
+          "attempts": 1536,
+          "loss": 492.1421203613281,
+          "batch_size": 64
+        },
+        {
+          "attempts": 1600,
+          "loss": 450.6411437988281,
+          "batch_size": 64
+        },
+        {
+          "attempts": 1664,
+          "loss": 555.2233276367188,
+          "batch_size": 64
+        },
+        {
+          "attempts": 1728,
+          "loss": 538.8529663085938,
+          "batch_size": 64
+        },
+        {
+          "attempts": 1792,
+          "loss": 490.7777099609375,
+          "batch_size": 64
+        },
+        {
+          "attempts": 1856,
+          "loss": 474.7213439941406,
+          "batch_size": 64
+        },
+        {
+          "attempts": 1920,
+          "loss": 463.1283874511719,
+          "batch_size": 64
+        },
+        {
+          "attempts": 1984,
+          "loss": 477.35931396484375,
+          "batch_size": 64
+        },
+        {
+          "attempts": 2048,
+          "loss": 497.3324890136719,
+          "batch_size": 64
+        },
+        {
+          "attempts": 2112,
+          "loss": 473.8369140625,
+          "batch_size": 64
+        },
+        {
+          "attempts": 2176,
+          "loss": 504.1839599609375,
+          "batch_size": 64
+        },
+        {
+          "attempts": 2240,
+          "loss": 449.0272521972656,
+          "batch_size": 64
+        },
+        {
+          "attempts": 2304,
+          "loss": 453.385009765625,
+          "batch_size": 64
+        },
+        {
+          "attempts": 2368,
+          "loss": 411.25201416015625,
+          "batch_size": 64
+        },
+        {
+          "attempts": 2432,
+          "loss": 457.8146667480469,
+          "batch_size": 64
+        },
+        {
+          "attempts": 2496,
+          "loss": 464.4103698730469,
+          "batch_size": 64
+        },
+        {
+          "attempts": 2560,
+          "loss": 409.1952819824219,
+          "batch_size": 64
+        },
+        {
+          "attempts": 2624,
+          "loss": 454.973876953125,
+          "batch_size": 64
+        },
+        {
+          "attempts": 2688,
+          "loss": 461.7749328613281,
+          "batch_size": 64
+        },
+        {
+          "attempts": 2752,
+          "loss": 426.522705078125,
+          "batch_size": 64
+        },
+        {
+          "attempts": 2816,
+          "loss": 397.95849609375,
+          "batch_size": 64
+        },
+        {
+          "attempts": 2880,
+          "loss": 441.3869934082031,
+          "batch_size": 64
+        },
+        {
+          "attempts": 2944,
+          "loss": 437.9977111816406,
+          "batch_size": 64
+        },
+        {
+          "attempts": 3008,
+          "loss": 341.3898620605469,
+          "batch_size": 64
+        },
+        {
+          "attempts": 3072,
+          "loss": 410.185302734375,
+          "batch_size": 64
+        },
+        {
+          "attempts": 3136,
+          "loss": 401.9246826171875,
+          "batch_size": 64
+        },
+        {
+          "attempts": 3200,
+          "loss": 377.9363708496094,
+          "batch_size": 64
+        },
+        {
+          "attempts": 3264,
+          "loss": 370.1031799316406,
+          "batch_size": 64
+        },
+        {
+          "attempts": 3328,
+          "loss": 346.5209045410156,
+          "batch_size": 64
+        },
+        {
+          "attempts": 3392,
+          "loss": 353.49188232421875,
+          "batch_size": 64
+        },
+        {
+          "attempts": 3456,
+          "loss": 359.2705078125,
+          "batch_size": 64
+        },
+        {
+          "attempts": 3520,
+          "loss": 379.1961364746094,
+          "batch_size": 64
+        },
+        {
+          "attempts": 3584,
+          "loss": 303.73370361328125,
+          "batch_size": 64
+        },
+        {
+          "attempts": 3648,
+          "loss": 362.2037048339844,
+          "batch_size": 64
+        },
+        {
+          "attempts": 3712,
+          "loss": 364.04376220703125,
+          "batch_size": 64
+        },
+        {
+          "attempts": 3776,
+          "loss": 351.44903564453125,
+          "batch_size": 64
+        },
+        {
+          "attempts": 3840,
+          "loss": 335.86346435546875,
+          "batch_size": 64
+        },
+        {
+          "attempts": 3904,
+          "loss": 317.95977783203125,
+          "batch_size": 64
+        },
+        {
+          "attempts": 3968,
+          "loss": 363.3193359375,
+          "batch_size": 64
+        },
+        {
+          "attempts": 4032,
+          "loss": 329.7403564453125,
+          "batch_size": 64
+        },
+        {
+          "attempts": 4096,
+          "loss": 324.4872131347656,
+          "batch_size": 64
+        },
+        {
+          "attempts": 4160,
+          "loss": 330.4528503417969,
+          "batch_size": 64
+        },
+        {
+          "attempts": 4224,
+          "loss": 348.10186767578125,
+          "batch_size": 64
+        },
+        {
+          "attempts": 4288,
+          "loss": 314.6287841796875,
+          "batch_size": 64
+        },
+        {
+          "attempts": 4352,
+          "loss": 362.679443359375,
+          "batch_size": 64
+        },
+        {
+          "attempts": 4416,
+          "loss": 289.19830322265625,
+          "batch_size": 64
+        },
+        {
+          "attempts": 4480,
+          "loss": 289.2811584472656,
+          "batch_size": 64
+        },
+        {
+          "attempts": 4544,
+          "loss": 268.86407470703125,
+          "batch_size": 64
+        },
+        {
+          "attempts": 4608,
+          "loss": 318.1753234863281,
+          "batch_size": 64
+        },
+        {
+          "attempts": 4672,
+          "loss": 268.9923400878906,
+          "batch_size": 64
+        },
+        {
+          "attempts": 4736,
+          "loss": 300.28076171875,
+          "batch_size": 64
+        },
+        {
+          "attempts": 4800,
+          "loss": 244.81350708007812,
+          "batch_size": 64
+        },
+        {
+          "attempts": 4864,
+          "loss": 302.4287414550781,
+          "batch_size": 64
+        },
+        {
+          "attempts": 4928,
+          "loss": 245.5778350830078,
+          "batch_size": 64
+        },
+        {
+          "attempts": 4992,
+          "loss": 294.4814453125,
+          "batch_size": 64
+        },
+        {
+          "attempts": 5056,
+          "loss": 292.81060791015625,
+          "batch_size": 64
+        },
+        {
+          "attempts": 5120,
+          "loss": 233.59951782226562,
+          "batch_size": 64
+        },
+        {
+          "attempts": 5184,
+          "loss": 260.0577392578125,
+          "batch_size": 64
+        },
+        {
+          "attempts": 5248,
+          "loss": 256.31634521484375,
+          "batch_size": 64
+        },
+        {
+          "attempts": 5312,
+          "loss": 239.0701141357422,
+          "batch_size": 64
+        },
+        {
+          "attempts": 5376,
+          "loss": 237.36734008789062,
+          "batch_size": 64
+        },
+        {
+          "attempts": 5440,
+          "loss": 297.0962829589844,
+          "batch_size": 64
+        },
+        {
+          "attempts": 5504,
+          "loss": 258.19610595703125,
+          "batch_size": 64
+        },
+        {
+          "attempts": 5568,
+          "loss": 240.8274383544922,
+          "batch_size": 64
+        },
+        {
+          "attempts": 5632,
+          "loss": 261.6428527832031,
+          "batch_size": 64
+        },
+        {
+          "attempts": 5696,
+          "loss": 224.97463989257812,
+          "batch_size": 64
+        },
+        {
+          "attempts": 5760,
+          "loss": 227.6821746826172,
+          "batch_size": 64
+        },
+        {
+          "attempts": 5824,
+          "loss": 232.6013946533203,
+          "batch_size": 64
+        },
+        {
+          "attempts": 5888,
+          "loss": 275.4189453125,
+          "batch_size": 64
+        },
+        {
+          "attempts": 5952,
+          "loss": 265.393310546875,
+          "batch_size": 64
+        },
+        {
+          "attempts": 6016,
+          "loss": 246.58865356445312,
+          "batch_size": 64
+        },
+        {
+          "attempts": 6080,
+          "loss": 236.57781982421875,
+          "batch_size": 64
+        },
+        {
+          "attempts": 6144,
+          "loss": 214.10317993164062,
+          "batch_size": 64
+        },
+        {
+          "attempts": 6208,
+          "loss": 216.5438995361328,
+          "batch_size": 64
+        },
+        {
+          "attempts": 6272,
+          "loss": 222.0087432861328,
+          "batch_size": 64
+        },
+        {
+          "attempts": 6336,
+          "loss": 209.45574951171875,
+          "batch_size": 64
+        },
+        {
+          "attempts": 6400,
+          "loss": 239.31942749023438,
+          "batch_size": 64
+        },
+        {
+          "attempts": 6464,
+          "loss": 197.8180389404297,
+          "batch_size": 64
+        },
+        {
+          "attempts": 6528,
+          "loss": 200.28939819335938,
+          "batch_size": 64
+        },
+        {
+          "attempts": 6592,
+          "loss": 186.10537719726562,
+          "batch_size": 64
+        },
+        {
+          "attempts": 6656,
+          "loss": 192.260009765625,
+          "batch_size": 64
+        },
+        {
+          "attempts": 6720,
+          "loss": 209.63656616210938,
+          "batch_size": 64
+        },
+        {
+          "attempts": 6784,
+          "loss": 177.72689819335938,
+          "batch_size": 64
+        },
+        {
+          "attempts": 6848,
+          "loss": 191.74937438964844,
+          "batch_size": 64
+        },
+        {
+          "attempts": 6912,
+          "loss": 197.4054412841797,
+          "batch_size": 64
+        },
+        {
+          "attempts": 6976,
+          "loss": 197.31039428710938,
+          "batch_size": 64
+        },
+        {
+          "attempts": 7040,
+          "loss": 187.30404663085938,
+          "batch_size": 64
+        },
+        {
+          "attempts": 7104,
+          "loss": 187.05393981933594,
+          "batch_size": 64
+        },
+        {
+          "attempts": 7168,
+          "loss": 178.89447021484375,
+          "batch_size": 64
+        },
+        {
+          "attempts": 7232,
+          "loss": 161.8058319091797,
+          "batch_size": 64
+        },
+        {
+          "attempts": 7296,
+          "loss": 169.94190979003906,
+          "batch_size": 64
+        },
+        {
+          "attempts": 7360,
+          "loss": 162.21356201171875,
+          "batch_size": 64
+        },
+        {
+          "attempts": 7424,
+          "loss": 133.01148986816406,
+          "batch_size": 64
+        },
+        {
+          "attempts": 7488,
+          "loss": 155.4247589111328,
+          "batch_size": 64
+        },
+        {
+          "attempts": 7552,
+          "loss": 153.98716735839844,
+          "batch_size": 64
+        },
+        {
+          "attempts": 7616,
+          "loss": 159.03245544433594,
+          "batch_size": 64
+        },
+        {
+          "attempts": 7680,
+          "loss": 143.78240966796875,
+          "batch_size": 64
+        },
+        {
+          "attempts": 7744,
+          "loss": 154.42726135253906,
+          "batch_size": 64
+        },
+        {
+          "attempts": 7808,
+          "loss": 136.71600341796875,
+          "batch_size": 64
+        },
+        {
+          "attempts": 7872,
+          "loss": 118.43486022949219,
+          "batch_size": 64
+        },
+        {
+          "attempts": 7936,
+          "loss": 111.88478088378906,
+          "batch_size": 64
+        },
+        {
+          "attempts": 8000,
+          "loss": 143.61196899414062,
+          "batch_size": 64
+        },
+        {
+          "attempts": 8064,
+          "loss": 110.79113006591797,
+          "batch_size": 64
+        },
+        {
+          "attempts": 8128,
+          "loss": 132.33863830566406,
+          "batch_size": 64
+        },
+        {
+          "attempts": 8192,
+          "loss": 116.05879974365234,
+          "batch_size": 64
+        },
+        {
+          "attempts": 8256,
+          "loss": 131.49790954589844,
+          "batch_size": 64
+        },
+        {
+          "attempts": 8320,
+          "loss": 114.83355712890625,
+          "batch_size": 64
+        },
+        {
+          "attempts": 8384,
+          "loss": 97.75801086425781,
+          "batch_size": 64
+        },
+        {
+          "attempts": 8448,
+          "loss": 121.61639404296875,
+          "batch_size": 64
+        },
+        {
+          "attempts": 8512,
+          "loss": 92.82493591308594,
+          "batch_size": 64
+        },
+        {
+          "attempts": 8576,
+          "loss": 104.0842514038086,
+          "batch_size": 64
+        },
+        {
+          "attempts": 8640,
+          "loss": 134.6832733154297,
+          "batch_size": 64
+        },
+        {
+          "attempts": 8704,
+          "loss": 100.42202758789062,
+          "batch_size": 64
+        },
+        {
+          "attempts": 8768,
+          "loss": 75.94341278076172,
+          "batch_size": 64
+        },
+        {
+          "attempts": 8832,
+          "loss": 99.75390625,
+          "batch_size": 64
+        },
+        {
+          "attempts": 8896,
+          "loss": 89.526123046875,
+          "batch_size": 64
+        },
+        {
+          "attempts": 8960,
+          "loss": 106.90328979492188,
+          "batch_size": 64
+        },
+        {
+          "attempts": 9024,
+          "loss": 71.73847961425781,
+          "batch_size": 64
+        },
+        {
+          "attempts": 9088,
+          "loss": 91.87352752685547,
+          "batch_size": 64
+        },
+        {
+          "attempts": 9152,
+          "loss": 70.92390441894531,
+          "batch_size": 64
+        },
+        {
+          "attempts": 9216,
+          "loss": 62.54315185546875,
+          "batch_size": 64
+        },
+        {
+          "attempts": 9280,
+          "loss": 80.3279037475586,
+          "batch_size": 64
+        },
+        {
+          "attempts": 9344,
+          "loss": 62.37976837158203,
+          "batch_size": 64
+        },
+        {
+          "attempts": 9408,
+          "loss": 75.00505828857422,
+          "batch_size": 64
+        },
+        {
+          "attempts": 9472,
+          "loss": 73.39248657226562,
+          "batch_size": 64
+        },
+        {
+          "attempts": 9536,
+          "loss": 94.99847412109375,
+          "batch_size": 64
+        },
+        {
+          "attempts": 9600,
+          "loss": 69.25650024414062,
+          "batch_size": 64
+        },
+        {
+          "attempts": 9664,
+          "loss": 86.99356842041016,
+          "batch_size": 64
+        },
+        {
+          "attempts": 9728,
+          "loss": 52.984153747558594,
+          "batch_size": 64
+        },
+        {
+          "attempts": 9792,
+          "loss": 58.54288864135742,
+          "batch_size": 64
+        },
+        {
+          "attempts": 9856,
+          "loss": 52.41745376586914,
+          "batch_size": 64
+        },
+        {
+          "attempts": 9920,
+          "loss": 50.23478317260742,
+          "batch_size": 64
+        },
+        {
+          "attempts": 9984,
+          "loss": 60.673805236816406,
+          "batch_size": 64
+        }
+      ],
+      "replay": [],
+      "gpu": "NVIDIA A100-SXM4-80GB",
+      "continuation_seconds": 979.4267671527341
+    },
+    "origin": {
+      "source": "checkpoints/extensions/csi1000/B0/resume.pt",
+      "source_attempts": 1000,
+      "source_checkpoint_sha256": "d4bff2cd00769b5d2c068666df16a5ed023920848f8f329b842829f0944178a6",
+      "source_policy_sha256": "ad647ef98df9094c2702470266330a43687d4e828bc07a088b6505152ee8ccb0",
+      "source_pool_sha256": "f6a855b4949140700a68a0653879ce2519015855237f8c8d1a79ce8749ce377b",
+      "source_elapsed_seconds": 119.38905749376863,
+      "schedule": "Continue with 1 - completed_attempts / 10000 after the original 1000 attempts",
+      "first_ssl_weight": 0.9,
+      "first_novelty_weight": 0.27
+    },
+    "delta_rankic": 0.0,
+    "relative_rankic_change": 0.0
+  },
+  "M1": {
+    "history": [
+      {
+        "attempts": 1000,
+        "rankic": 0.0783279687166214
+      },
+      {
+        "attempts": 2000,
+        "rankic": 0.07166977226734161
+      },
+      {
+        "attempts": 5000,
+        "rankic": 0.059976812452077866
+      },
+      {
+        "attempts": 7500,
+        "rankic": 0.06059901416301727
+      },
+      {
+        "attempts": 10000,
+        "rankic": 0.06114191189408302
+      }
+    ],
+    "validation": {
+      "ic": 0.038566913455724716,
+      "ic_std": 0.09120402485132217,
+      "icir": 0.4228641610783651,
+      "ric": 0.06114191189408302,
+      "ric_std": 0.09160193055868149,
+      "ricir": 0.6674740534525596,
+      "ret": 0.0868889814785992,
+      "ret_std": 0.0019152123713865876,
+      "retir": 0.6103292158081892,
+      "ret_sharpe": 9.688675880432129,
+      "ret_mdd": 0.02918056771159172
+    },
+    "change_since_source": -0.017186056822538376,
+    "mining": {
+      "attempts": 10000,
+      "elapsed_seconds": 1101.6525107482448,
+      "gpu_hours": 0.3060145863189569,
+      "updates": 156,
+      "evaluated": 4370,
+      "valid": 3637,
+      "unique": 2949,
+      "unique_syntax": 3676,
+      "pool_size": 50,
+      "losses": [
+        {
+          "attempts": 64,
+          "loss": 648.1117553710938,
+          "batch_size": 64
+        },
+        {
+          "attempts": 128,
+          "loss": 601.734619140625,
+          "batch_size": 64
+        },
+        {
+          "attempts": 192,
+          "loss": 633.0885620117188,
+          "batch_size": 64
+        },
+        {
+          "attempts": 256,
+          "loss": 652.7047729492188,
+          "batch_size": 64
+        },
+        {
+          "attempts": 320,
+          "loss": 578.8851318359375,
+          "batch_size": 64
+        },
+        {
+          "attempts": 384,
+          "loss": 591.5650634765625,
+          "batch_size": 64
+        },
+        {
+          "attempts": 448,
+          "loss": 632.728759765625,
+          "batch_size": 64
+        },
+        {
+          "attempts": 512,
+          "loss": 589.0379638671875,
+          "batch_size": 64
+        },
+        {
+          "attempts": 576,
+          "loss": 594.7977294921875,
+          "batch_size": 64
+        },
+        {
+          "attempts": 640,
+          "loss": 625.3995361328125,
+          "batch_size": 64
+        },
+        {
+          "attempts": 704,
+          "loss": 583.2434692382812,
+          "batch_size": 64
+        },
+        {
+          "attempts": 768,
+          "loss": 569.067138671875,
+          "batch_size": 64
+        },
+        {
+          "attempts": 832,
+          "loss": 566.076904296875,
+          "batch_size": 64
+        },
+        {
+          "attempts": 896,
+          "loss": 631.8822631835938,
+          "batch_size": 64
+        },
+        {
+          "attempts": 960,
+          "loss": 615.73828125,
+          "batch_size": 64
+        },
+        {
+          "attempts": 1024,
+          "loss": 560.044189453125,
+          "batch_size": 64
+        },
+        {
+          "attempts": 1088,
+          "loss": 623.2837524414062,
+          "batch_size": 64
+        },
+        {
+          "attempts": 1152,
+          "loss": 522.0410766601562,
+          "batch_size": 64
+        },
+        {
+          "attempts": 1216,
+          "loss": 562.9474487304688,
+          "batch_size": 64
+        },
+        {
+          "attempts": 1280,
+          "loss": 531.9682006835938,
+          "batch_size": 64
+        },
+        {
+          "attempts": 1344,
+          "loss": 607.5676879882812,
+          "batch_size": 64
+        },
+        {
+          "attempts": 1408,
+          "loss": 538.1146240234375,
+          "batch_size": 64
+        },
+        {
+          "attempts": 1472,
+          "loss": 541.599365234375,
+          "batch_size": 64
+        },
+        {
+          "attempts": 1536,
+          "loss": 519.1290893554688,
+          "batch_size": 64
+        },
+        {
+          "attempts": 1600,
+          "loss": 515.6952514648438,
+          "batch_size": 64
+        },
+        {
+          "attempts": 1664,
+          "loss": 601.51953125,
+          "batch_size": 64
+        },
+        {
+          "attempts": 1728,
+          "loss": 516.055908203125,
+          "batch_size": 64
+        },
+        {
+          "attempts": 1792,
+          "loss": 510.9761047363281,
+          "batch_size": 64
+        },
+        {
+          "attempts": 1856,
+          "loss": 474.99102783203125,
+          "batch_size": 64
+        },
+        {
+          "attempts": 1920,
+          "loss": 501.5002746582031,
+          "batch_size": 64
+        },
+        {
+          "attempts": 1984,
+          "loss": 518.4105224609375,
+          "batch_size": 64
+        },
+        {
+          "attempts": 2048,
+          "loss": 488.85931396484375,
+          "batch_size": 64
+        },
+        {
+          "attempts": 2112,
+          "loss": 489.8630676269531,
+          "batch_size": 64
+        },
+        {
+          "attempts": 2176,
+          "loss": 477.32855224609375,
+          "batch_size": 64
+        },
+        {
+          "attempts": 2240,
+          "loss": 482.1031799316406,
+          "batch_size": 64
+        },
+        {
+          "attempts": 2304,
+          "loss": 500.5385437011719,
+          "batch_size": 64
+        },
+        {
+          "attempts": 2368,
+          "loss": 497.784912109375,
+          "batch_size": 64
+        },
+        {
+          "attempts": 2432,
+          "loss": 463.41668701171875,
+          "batch_size": 64
+        },
+        {
+          "attempts": 2496,
+          "loss": 458.0550231933594,
+          "batch_size": 64
+        },
+        {
+          "attempts": 2560,
+          "loss": 458.8456115722656,
+          "batch_size": 64
+        },
+        {
+          "attempts": 2624,
+          "loss": 503.0029296875,
+          "batch_size": 64
+        },
+        {
+          "attempts": 2688,
+          "loss": 427.03558349609375,
+          "batch_size": 64
+        },
+        {
+          "attempts": 2752,
+          "loss": 437.2054443359375,
+          "batch_size": 64
+        },
+        {
+          "attempts": 2816,
+          "loss": 463.3146667480469,
+          "batch_size": 64
+        },
+        {
+          "attempts": 2880,
+          "loss": 426.8962097167969,
+          "batch_size": 64
+        },
+        {
+          "attempts": 2944,
+          "loss": 471.2947082519531,
+          "batch_size": 64
+        },
+        {
+          "attempts": 3008,
+          "loss": 411.5646667480469,
+          "batch_size": 64
+        },
+        {
+          "attempts": 3072,
+          "loss": 478.7814636230469,
+          "batch_size": 64
+        },
+        {
+          "attempts": 3136,
+          "loss": 354.2232971191406,
+          "batch_size": 64
+        },
+        {
+          "attempts": 3200,
+          "loss": 398.3681640625,
+          "batch_size": 64
+        },
+        {
+          "attempts": 3264,
+          "loss": 428.909423828125,
+          "batch_size": 64
+        },
+        {
+          "attempts": 3328,
+          "loss": 366.617919921875,
+          "batch_size": 64
+        },
+        {
+          "attempts": 3392,
+          "loss": 335.6351013183594,
+          "batch_size": 64
+        },
+        {
+          "attempts": 3456,
+          "loss": 389.6687316894531,
+          "batch_size": 64
+        },
+        {
+          "attempts": 3520,
+          "loss": 372.31884765625,
+          "batch_size": 64
+        },
+        {
+          "attempts": 3584,
+          "loss": 370.2135314941406,
+          "batch_size": 64
+        },
+        {
+          "attempts": 3648,
+          "loss": 407.2549133300781,
+          "batch_size": 64
+        },
+        {
+          "attempts": 3712,
+          "loss": 379.0501403808594,
+          "batch_size": 64
+        },
+        {
+          "attempts": 3776,
+          "loss": 388.90325927734375,
+          "batch_size": 64
+        },
+        {
+          "attempts": 3840,
+          "loss": 389.6585693359375,
+          "batch_size": 64
+        },
+        {
+          "attempts": 3904,
+          "loss": 350.30328369140625,
+          "batch_size": 64
+        },
+        {
+          "attempts": 3968,
+          "loss": 386.51629638671875,
+          "batch_size": 64
+        },
+        {
+          "attempts": 4032,
+          "loss": 384.2530822753906,
+          "batch_size": 64
+        },
+        {
+          "attempts": 4096,
+          "loss": 378.04425048828125,
+          "batch_size": 64
+        },
+        {
+          "attempts": 4160,
+          "loss": 378.18743896484375,
+          "batch_size": 64
+        },
+        {
+          "attempts": 4224,
+          "loss": 312.48297119140625,
+          "batch_size": 64
+        },
+        {
+          "attempts": 4288,
+          "loss": 348.4410095214844,
+          "batch_size": 64
+        },
+        {
+          "attempts": 4352,
+          "loss": 318.7802429199219,
+          "batch_size": 64
+        },
+        {
+          "attempts": 4416,
+          "loss": 290.259033203125,
+          "batch_size": 64
+        },
+        {
+          "attempts": 4480,
+          "loss": 314.5630798339844,
+          "batch_size": 64
+        },
+        {
+          "attempts": 4544,
+          "loss": 316.0327453613281,
+          "batch_size": 64
+        },
+        {
+          "attempts": 4608,
+          "loss": 317.6794738769531,
+          "batch_size": 64
+        },
+        {
+          "attempts": 4672,
+          "loss": 291.05047607421875,
+          "batch_size": 64
+        },
+        {
+          "attempts": 4736,
+          "loss": 334.12579345703125,
+          "batch_size": 64
+        },
+        {
+          "attempts": 4800,
+          "loss": 304.839599609375,
+          "batch_size": 64
+        },
+        {
+          "attempts": 4864,
+          "loss": 302.0154113769531,
+          "batch_size": 64
+        },
+        {
+          "attempts": 4928,
+          "loss": 301.9399108886719,
+          "batch_size": 64
+        },
+        {
+          "attempts": 4992,
+          "loss": 301.14990234375,
+          "batch_size": 64
+        },
+        {
+          "attempts": 5056,
+          "loss": 327.94879150390625,
+          "batch_size": 64
+        },
+        {
+          "attempts": 5120,
+          "loss": 296.29888916015625,
+          "batch_size": 64
+        },
+        {
+          "attempts": 5184,
+          "loss": 305.880859375,
+          "batch_size": 64
+        },
+        {
+          "attempts": 5248,
+          "loss": 327.2774963378906,
+          "batch_size": 64
+        },
+        {
+          "attempts": 5312,
+          "loss": 299.3708801269531,
+          "batch_size": 64
+        },
+        {
+          "attempts": 5376,
+          "loss": 330.89642333984375,
+          "batch_size": 64
+        },
+        {
+          "attempts": 5440,
+          "loss": 281.1177062988281,
+          "batch_size": 64
+        },
+        {
+          "attempts": 5504,
+          "loss": 318.2407531738281,
+          "batch_size": 64
+        },
+        {
+          "attempts": 5568,
+          "loss": 291.12646484375,
+          "batch_size": 64
+        },
+        {
+          "attempts": 5632,
+          "loss": 304.54913330078125,
+          "batch_size": 64
+        },
+        {
+          "attempts": 5696,
+          "loss": 244.5830078125,
+          "batch_size": 64
+        },
+        {
+          "attempts": 5760,
+          "loss": 293.9201965332031,
+          "batch_size": 64
+        },
+        {
+          "attempts": 5824,
+          "loss": 284.9911804199219,
+          "batch_size": 64
+        },
+        {
+          "attempts": 5888,
+          "loss": 339.5801696777344,
+          "batch_size": 64
+        },
+        {
+          "attempts": 5952,
+          "loss": 255.37721252441406,
+          "batch_size": 64
+        },
+        {
+          "attempts": 6016,
+          "loss": 287.5195617675781,
+          "batch_size": 64
+        },
+        {
+          "attempts": 6080,
+          "loss": 249.82887268066406,
+          "batch_size": 64
+        },
+        {
+          "attempts": 6144,
+          "loss": 292.178955078125,
+          "batch_size": 64
+        },
+        {
+          "attempts": 6208,
+          "loss": 291.3909606933594,
+          "batch_size": 64
+        },
+        {
+          "attempts": 6272,
+          "loss": 249.4441375732422,
+          "batch_size": 64
+        },
+        {
+          "attempts": 6336,
+          "loss": 251.60569763183594,
+          "batch_size": 64
+        },
+        {
+          "attempts": 6400,
+          "loss": 234.61077880859375,
+          "batch_size": 64
+        },
+        {
+          "attempts": 6464,
+          "loss": 252.52206420898438,
+          "batch_size": 64
+        },
+        {
+          "attempts": 6528,
+          "loss": 239.8766326904297,
+          "batch_size": 64
+        },
+        {
+          "attempts": 6592,
+          "loss": 223.7583465576172,
+          "batch_size": 64
+        },
+        {
+          "attempts": 6656,
+          "loss": 243.40748596191406,
+          "batch_size": 64
+        },
+        {
+          "attempts": 6720,
+          "loss": 228.08848571777344,
+          "batch_size": 64
+        },
+        {
+          "attempts": 6784,
+          "loss": 230.95205688476562,
+          "batch_size": 64
+        },
+        {
+          "attempts": 6848,
+          "loss": 234.1505889892578,
+          "batch_size": 64
+        },
+        {
+          "attempts": 6912,
+          "loss": 218.9126739501953,
+          "batch_size": 64
+        },
+        {
+          "attempts": 6976,
+          "loss": 220.08984375,
+          "batch_size": 64
+        },
+        {
+          "attempts": 7040,
+          "loss": 229.9329376220703,
+          "batch_size": 64
+        },
+        {
+          "attempts": 7104,
+          "loss": 212.0837860107422,
+          "batch_size": 64
+        },
+        {
+          "attempts": 7168,
+          "loss": 226.56288146972656,
+          "batch_size": 64
+        },
+        {
+          "attempts": 7232,
+          "loss": 215.1898956298828,
+          "batch_size": 64
+        },
+        {
+          "attempts": 7296,
+          "loss": 190.1227569580078,
+          "batch_size": 64
+        },
+        {
+          "attempts": 7360,
+          "loss": 202.05250549316406,
+          "batch_size": 64
+        },
+        {
+          "attempts": 7424,
+          "loss": 208.77886962890625,
+          "batch_size": 64
+        },
+        {
+          "attempts": 7488,
+          "loss": 199.2331085205078,
+          "batch_size": 64
+        },
+        {
+          "attempts": 7552,
+          "loss": 219.98779296875,
+          "batch_size": 64
+        },
+        {
+          "attempts": 7616,
+          "loss": 180.72659301757812,
+          "batch_size": 64
+        },
+        {
+          "attempts": 7680,
+          "loss": 179.38067626953125,
+          "batch_size": 64
+        },
+        {
+          "attempts": 7744,
+          "loss": 213.68704223632812,
+          "batch_size": 64
+        },
+        {
+          "attempts": 7808,
+          "loss": 184.98822021484375,
+          "batch_size": 64
+        },
+        {
+          "attempts": 7872,
+          "loss": 180.54307556152344,
+          "batch_size": 64
+        },
+        {
+          "attempts": 7936,
+          "loss": 173.8701934814453,
+          "batch_size": 64
+        },
+        {
+          "attempts": 8000,
+          "loss": 190.02151489257812,
+          "batch_size": 64
+        },
+        {
+          "attempts": 8064,
+          "loss": 190.69573974609375,
+          "batch_size": 64
+        },
+        {
+          "attempts": 8128,
+          "loss": 174.13754272460938,
+          "batch_size": 64
+        },
+        {
+          "attempts": 8192,
+          "loss": 170.3460235595703,
+          "batch_size": 64
+        },
+        {
+          "attempts": 8256,
+          "loss": 174.4778289794922,
+          "batch_size": 64
+        },
+        {
+          "attempts": 8320,
+          "loss": 151.90982055664062,
+          "batch_size": 64
+        },
+        {
+          "attempts": 8384,
+          "loss": 195.044677734375,
+          "batch_size": 64
+        },
+        {
+          "attempts": 8448,
+          "loss": 164.99278259277344,
+          "batch_size": 64
+        },
+        {
+          "attempts": 8512,
+          "loss": 151.83970642089844,
+          "batch_size": 64
+        },
+        {
+          "attempts": 8576,
+          "loss": 164.6415252685547,
+          "batch_size": 64
+        },
+        {
+          "attempts": 8640,
+          "loss": 149.704345703125,
+          "batch_size": 64
+        },
+        {
+          "attempts": 8704,
+          "loss": 140.61549377441406,
+          "batch_size": 64
+        },
+        {
+          "attempts": 8768,
+          "loss": 157.2854461669922,
+          "batch_size": 64
+        },
+        {
+          "attempts": 8832,
+          "loss": 145.5797119140625,
+          "batch_size": 64
+        },
+        {
+          "attempts": 8896,
+          "loss": 147.40011596679688,
+          "batch_size": 64
+        },
+        {
+          "attempts": 8960,
+          "loss": 124.98768615722656,
+          "batch_size": 64
+        },
+        {
+          "attempts": 9024,
+          "loss": 148.7771453857422,
+          "batch_size": 64
+        },
+        {
+          "attempts": 9088,
+          "loss": 148.5063934326172,
+          "batch_size": 64
+        },
+        {
+          "attempts": 9152,
+          "loss": 128.18238830566406,
+          "batch_size": 64
+        },
+        {
+          "attempts": 9216,
+          "loss": 131.5452423095703,
+          "batch_size": 64
+        },
+        {
+          "attempts": 9280,
+          "loss": 138.21585083007812,
+          "batch_size": 64
+        },
+        {
+          "attempts": 9344,
+          "loss": 111.84477233886719,
+          "batch_size": 64
+        },
+        {
+          "attempts": 9408,
+          "loss": 107.75460052490234,
+          "batch_size": 64
+        },
+        {
+          "attempts": 9472,
+          "loss": 101.12824249267578,
+          "batch_size": 64
+        },
+        {
+          "attempts": 9536,
+          "loss": 135.068359375,
+          "batch_size": 64
+        },
+        {
+          "attempts": 9600,
+          "loss": 120.87770080566406,
+          "batch_size": 64
+        },
+        {
+          "attempts": 9664,
+          "loss": 110.0545654296875,
+          "batch_size": 64
+        },
+        {
+          "attempts": 9728,
+          "loss": 98.2177505493164,
+          "batch_size": 64
+        },
+        {
+          "attempts": 9792,
+          "loss": 104.3201904296875,
+          "batch_size": 64
+        },
+        {
+          "attempts": 9856,
+          "loss": 110.1463851928711,
+          "batch_size": 64
+        },
+        {
+          "attempts": 9920,
+          "loss": 119.64947509765625,
+          "batch_size": 64
+        },
+        {
+          "attempts": 9984,
+          "loss": 134.4495849609375,
+          "batch_size": 64
+        }
+      ],
+      "replay": [],
+      "gpu": "NVIDIA A100-SXM4-80GB",
+      "continuation_seconds": 979.6475384319201
+    },
+    "origin": {
+      "source": "checkpoints/extensions/csi1000/M1/resume.pt",
+      "source_attempts": 1000,
+      "source_checkpoint_sha256": "f086fe976b2f0af0df50ebf518c806a0c43be48e84b1372dce97d3019e667e08",
+      "source_policy_sha256": "b4b0bc0379de0938531399987701dfb52fa323c4e5563c30f4e59545225116f4",
+      "source_pool_sha256": "f6a855b4949140700a68a0653879ce2519015855237f8c8d1a79ce8749ce377b",
+      "source_elapsed_seconds": 122.00497231632471,
+      "schedule": "Continue with 1 - completed_attempts / 10000 after the original 1000 attempts",
+      "first_ssl_weight": 0.9,
+      "first_novelty_weight": 0.27
+    },
+    "delta_rankic": -0.018139902502298355,
+    "relative_rankic_change": -0.2288028173977601
+  },
+  "M2": {
+    "history": [
+      {
+        "attempts": 1000,
+        "rankic": 0.0783279687166214
+      },
+      {
+        "attempts": 2000,
+        "rankic": 0.07548102736473083
+      },
+      {
+        "attempts": 5000,
+        "rankic": 0.07337071001529694
+      },
+      {
+        "attempts": 7500,
+        "rankic": 0.06966785341501236
+      },
+      {
+        "attempts": 10000,
+        "rankic": 0.06579958647489548
+      }
+    ],
+    "validation": {
+      "ic": 0.03366130217909813,
+      "ic_std": 0.10917360335588455,
+      "icir": 0.3083282143703628,
+      "ric": 0.06579958647489548,
+      "ric_std": 0.11040417104959488,
+      "ricir": 0.5959882298770897,
+      "ret": 0.086276804174607,
+      "ret_std": 0.001962252426892519,
+      "retir": 0.5915011135751755,
+      "ret_sharpe": 9.389789581298828,
+      "ret_mdd": 0.027743518352508545
+    },
+    "change_since_source": -0.012528382241725922,
+    "mining": {
+      "attempts": 10000,
+      "elapsed_seconds": 1086.7801582524553,
+      "gpu_hours": 0.3018833772923487,
+      "updates": 156,
+      "evaluated": 4911,
+      "valid": 4063,
+      "unique": 3311,
+      "unique_syntax": 4151,
+      "pool_size": 50,
+      "losses": [
+        {
+          "attempts": 64,
+          "loss": 627.2797241210938,
+          "batch_size": 64
+        },
+        {
+          "attempts": 128,
+          "loss": 576.135986328125,
+          "batch_size": 64
+        },
+        {
+          "attempts": 192,
+          "loss": 605.6544799804688,
+          "batch_size": 64
+        },
+        {
+          "attempts": 256,
+          "loss": 630.0626831054688,
+          "batch_size": 64
+        },
+        {
+          "attempts": 320,
+          "loss": 558.9524536132812,
+          "batch_size": 64
+        },
+        {
+          "attempts": 384,
+          "loss": 577.35986328125,
+          "batch_size": 64
+        },
+        {
+          "attempts": 448,
+          "loss": 604.9100341796875,
+          "batch_size": 64
+        },
+        {
+          "attempts": 512,
+          "loss": 566.4404296875,
+          "batch_size": 64
+        },
+        {
+          "attempts": 576,
+          "loss": 566.4254760742188,
+          "batch_size": 64
+        },
+        {
+          "attempts": 640,
+          "loss": 613.5782470703125,
+          "batch_size": 64
+        },
+        {
+          "attempts": 704,
+          "loss": 560.8235473632812,
+          "batch_size": 64
+        },
+        {
+          "attempts": 768,
+          "loss": 543.965576171875,
+          "batch_size": 64
+        },
+        {
+          "attempts": 832,
+          "loss": 552.267333984375,
+          "batch_size": 64
+        },
+        {
+          "attempts": 896,
+          "loss": 618.7949829101562,
+          "batch_size": 64
+        },
+        {
+          "attempts": 960,
+          "loss": 601.8734741210938,
+          "batch_size": 64
+        },
+        {
+          "attempts": 1024,
+          "loss": 534.93701171875,
+          "batch_size": 64
+        },
+        {
+          "attempts": 1088,
+          "loss": 600.9676513671875,
+          "batch_size": 64
+        },
+        {
+          "attempts": 1152,
+          "loss": 469.1604309082031,
+          "batch_size": 64
+        },
+        {
+          "attempts": 1216,
+          "loss": 516.630615234375,
+          "batch_size": 64
+        },
+        {
+          "attempts": 1280,
+          "loss": 581.5731811523438,
+          "batch_size": 64
+        },
+        {
+          "attempts": 1344,
+          "loss": 594.116455078125,
+          "batch_size": 64
+        },
+        {
+          "attempts": 1408,
+          "loss": 515.9237060546875,
+          "batch_size": 64
+        },
+        {
+          "attempts": 1472,
+          "loss": 510.00152587890625,
+          "batch_size": 64
+        },
+        {
+          "attempts": 1536,
+          "loss": 492.22747802734375,
+          "batch_size": 64
+        },
+        {
+          "attempts": 1600,
+          "loss": 450.72039794921875,
+          "batch_size": 64
+        },
+        {
+          "attempts": 1664,
+          "loss": 555.2604370117188,
+          "batch_size": 64
+        },
+        {
+          "attempts": 1728,
+          "loss": 538.93212890625,
+          "batch_size": 64
+        },
+        {
+          "attempts": 1792,
+          "loss": 490.9331970214844,
+          "batch_size": 64
+        },
+        {
+          "attempts": 1856,
+          "loss": 474.5626220703125,
+          "batch_size": 64
+        },
+        {
+          "attempts": 1920,
+          "loss": 463.3133850097656,
+          "batch_size": 64
+        },
+        {
+          "attempts": 1984,
+          "loss": 477.4144287109375,
+          "batch_size": 64
+        },
+        {
+          "attempts": 2048,
+          "loss": 497.3270568847656,
+          "batch_size": 64
+        },
+        {
+          "attempts": 2112,
+          "loss": 473.79156494140625,
+          "batch_size": 64
+        },
+        {
+          "attempts": 2176,
+          "loss": 504.2519836425781,
+          "batch_size": 64
+        },
+        {
+          "attempts": 2240,
+          "loss": 449.04388427734375,
+          "batch_size": 64
+        },
+        {
+          "attempts": 2304,
+          "loss": 453.42657470703125,
+          "batch_size": 64
+        },
+        {
+          "attempts": 2368,
+          "loss": 411.43927001953125,
+          "batch_size": 64
+        },
+        {
+          "attempts": 2432,
+          "loss": 457.89996337890625,
+          "batch_size": 64
+        },
+        {
+          "attempts": 2496,
+          "loss": 464.4612121582031,
+          "batch_size": 64
+        },
+        {
+          "attempts": 2560,
+          "loss": 409.31201171875,
+          "batch_size": 64
+        },
+        {
+          "attempts": 2624,
+          "loss": 454.3127136230469,
+          "batch_size": 64
+        },
+        {
+          "attempts": 2688,
+          "loss": 461.8498840332031,
+          "batch_size": 64
+        },
+        {
+          "attempts": 2752,
+          "loss": 426.5806579589844,
+          "batch_size": 64
+        },
+        {
+          "attempts": 2816,
+          "loss": 397.9776306152344,
+          "batch_size": 64
+        },
+        {
+          "attempts": 2880,
+          "loss": 441.43243408203125,
+          "batch_size": 64
+        },
+        {
+          "attempts": 2944,
+          "loss": 438.0603942871094,
+          "batch_size": 64
+        },
+        {
+          "attempts": 3008,
+          "loss": 341.5036926269531,
+          "batch_size": 64
+        },
+        {
+          "attempts": 3072,
+          "loss": 410.12786865234375,
+          "batch_size": 64
+        },
+        {
+          "attempts": 3136,
+          "loss": 400.9332275390625,
+          "batch_size": 64
+        },
+        {
+          "attempts": 3200,
+          "loss": 378.0219421386719,
+          "batch_size": 64
+        },
+        {
+          "attempts": 3264,
+          "loss": 370.1712646484375,
+          "batch_size": 64
+        },
+        {
+          "attempts": 3328,
+          "loss": 347.5802001953125,
+          "batch_size": 64
+        },
+        {
+          "attempts": 3392,
+          "loss": 353.6012878417969,
+          "batch_size": 64
+        },
+        {
+          "attempts": 3456,
+          "loss": 359.3623352050781,
+          "batch_size": 64
+        },
+        {
+          "attempts": 3520,
+          "loss": 379.2251892089844,
+          "batch_size": 64
+        },
+        {
+          "attempts": 3584,
+          "loss": 299.25927734375,
+          "batch_size": 64
+        },
+        {
+          "attempts": 3648,
+          "loss": 378.5246276855469,
+          "batch_size": 64
+        },
+        {
+          "attempts": 3712,
+          "loss": 335.4146728515625,
+          "batch_size": 64
+        },
+        {
+          "attempts": 3776,
+          "loss": 366.1261291503906,
+          "batch_size": 64
+        },
+        {
+          "attempts": 3840,
+          "loss": 335.5826721191406,
+          "batch_size": 64
+        },
+        {
+          "attempts": 3904,
+          "loss": 292.20440673828125,
+          "batch_size": 64
+        },
+        {
+          "attempts": 3968,
+          "loss": 350.19403076171875,
+          "batch_size": 64
+        },
+        {
+          "attempts": 4032,
+          "loss": 324.445068359375,
+          "batch_size": 64
+        },
+        {
+          "attempts": 4096,
+          "loss": 348.8796081542969,
+          "batch_size": 64
+        },
+        {
+          "attempts": 4160,
+          "loss": 310.539306640625,
+          "batch_size": 64
+        },
+        {
+          "attempts": 4224,
+          "loss": 347.2001953125,
+          "batch_size": 64
+        },
+        {
+          "attempts": 4288,
+          "loss": 293.98944091796875,
+          "batch_size": 64
+        },
+        {
+          "attempts": 4352,
+          "loss": 325.02618408203125,
+          "batch_size": 64
+        },
+        {
+          "attempts": 4416,
+          "loss": 242.28057861328125,
+          "batch_size": 64
+        },
+        {
+          "attempts": 4480,
+          "loss": 320.1719665527344,
+          "batch_size": 64
+        },
+        {
+          "attempts": 4544,
+          "loss": 268.6579284667969,
+          "batch_size": 64
+        },
+        {
+          "attempts": 4608,
+          "loss": 295.3829345703125,
+          "batch_size": 64
+        },
+        {
+          "attempts": 4672,
+          "loss": 244.5420684814453,
+          "batch_size": 64
+        },
+        {
+          "attempts": 4736,
+          "loss": 335.5802917480469,
+          "batch_size": 64
+        },
+        {
+          "attempts": 4800,
+          "loss": 244.3069610595703,
+          "batch_size": 64
+        },
+        {
+          "attempts": 4864,
+          "loss": 248.63873291015625,
+          "batch_size": 64
+        },
+        {
+          "attempts": 4928,
+          "loss": 250.54135131835938,
+          "batch_size": 64
+        },
+        {
+          "attempts": 4992,
+          "loss": 270.7054748535156,
+          "batch_size": 64
+        },
+        {
+          "attempts": 5056,
+          "loss": 315.0730895996094,
+          "batch_size": 64
+        },
+        {
+          "attempts": 5120,
+          "loss": 281.5322570800781,
+          "batch_size": 64
+        },
+        {
+          "attempts": 5184,
+          "loss": 223.0054473876953,
+          "batch_size": 64
+        },
+        {
+          "attempts": 5248,
+          "loss": 315.9851379394531,
+          "batch_size": 64
+        },
+        {
+          "attempts": 5312,
+          "loss": 242.71591186523438,
+          "batch_size": 64
+        },
+        {
+          "attempts": 5376,
+          "loss": 281.4490661621094,
+          "batch_size": 64
+        },
+        {
+          "attempts": 5440,
+          "loss": 284.0313415527344,
+          "batch_size": 64
+        },
+        {
+          "attempts": 5504,
+          "loss": 250.00006103515625,
+          "batch_size": 64
+        },
+        {
+          "attempts": 5568,
+          "loss": 224.74429321289062,
+          "batch_size": 64
+        },
+        {
+          "attempts": 5632,
+          "loss": 266.0560607910156,
+          "batch_size": 64
+        },
+        {
+          "attempts": 5696,
+          "loss": 237.3672637939453,
+          "batch_size": 64
+        },
+        {
+          "attempts": 5760,
+          "loss": 242.11647033691406,
+          "batch_size": 64
+        },
+        {
+          "attempts": 5824,
+          "loss": 281.8360900878906,
+          "batch_size": 64
+        },
+        {
+          "attempts": 5888,
+          "loss": 245.42422485351562,
+          "batch_size": 64
+        },
+        {
+          "attempts": 5952,
+          "loss": 226.70736694335938,
+          "batch_size": 64
+        },
+        {
+          "attempts": 6016,
+          "loss": 196.9606475830078,
+          "batch_size": 64
+        },
+        {
+          "attempts": 6080,
+          "loss": 259.7216491699219,
+          "batch_size": 64
+        },
+        {
+          "attempts": 6144,
+          "loss": 199.56781005859375,
+          "batch_size": 64
+        },
+        {
+          "attempts": 6208,
+          "loss": 223.72653198242188,
+          "batch_size": 64
+        },
+        {
+          "attempts": 6272,
+          "loss": 234.70458984375,
+          "batch_size": 64
+        },
+        {
+          "attempts": 6336,
+          "loss": 240.7845458984375,
+          "batch_size": 64
+        },
+        {
+          "attempts": 6400,
+          "loss": 239.42178344726562,
+          "batch_size": 64
+        },
+        {
+          "attempts": 6464,
+          "loss": 213.97068786621094,
+          "batch_size": 64
+        },
+        {
+          "attempts": 6528,
+          "loss": 240.25396728515625,
+          "batch_size": 64
+        },
+        {
+          "attempts": 6592,
+          "loss": 211.23828125,
+          "batch_size": 64
+        },
+        {
+          "attempts": 6656,
+          "loss": 163.8761749267578,
+          "batch_size": 64
+        },
+        {
+          "attempts": 6720,
+          "loss": 179.77745056152344,
+          "batch_size": 64
+        },
+        {
+          "attempts": 6784,
+          "loss": 197.36183166503906,
+          "batch_size": 64
+        },
+        {
+          "attempts": 6848,
+          "loss": 208.68421936035156,
+          "batch_size": 64
+        },
+        {
+          "attempts": 6912,
+          "loss": 171.87464904785156,
+          "batch_size": 64
+        },
+        {
+          "attempts": 6976,
+          "loss": 198.65109252929688,
+          "batch_size": 64
+        },
+        {
+          "attempts": 7040,
+          "loss": 173.60902404785156,
+          "batch_size": 64
+        },
+        {
+          "attempts": 7104,
+          "loss": 203.47779846191406,
+          "batch_size": 64
+        },
+        {
+          "attempts": 7168,
+          "loss": 180.19644165039062,
+          "batch_size": 64
+        },
+        {
+          "attempts": 7232,
+          "loss": 149.2237548828125,
+          "batch_size": 64
+        },
+        {
+          "attempts": 7296,
+          "loss": 167.8076934814453,
+          "batch_size": 64
+        },
+        {
+          "attempts": 7360,
+          "loss": 186.2209930419922,
+          "batch_size": 64
+        },
+        {
+          "attempts": 7424,
+          "loss": 148.52777099609375,
+          "batch_size": 64
+        },
+        {
+          "attempts": 7488,
+          "loss": 140.3753204345703,
+          "batch_size": 64
+        },
+        {
+          "attempts": 7552,
+          "loss": 148.94467163085938,
+          "batch_size": 64
+        },
+        {
+          "attempts": 7616,
+          "loss": 170.87362670898438,
+          "batch_size": 64
+        },
+        {
+          "attempts": 7680,
+          "loss": 127.65704345703125,
+          "batch_size": 64
+        },
+        {
+          "attempts": 7744,
+          "loss": 171.63919067382812,
+          "batch_size": 64
+        },
+        {
+          "attempts": 7808,
+          "loss": 108.64967346191406,
+          "batch_size": 64
+        },
+        {
+          "attempts": 7872,
+          "loss": 143.5072479248047,
+          "batch_size": 64
+        },
+        {
+          "attempts": 7936,
+          "loss": 133.21090698242188,
+          "batch_size": 64
+        },
+        {
+          "attempts": 8000,
+          "loss": 148.60438537597656,
+          "batch_size": 64
+        },
+        {
+          "attempts": 8064,
+          "loss": 142.14837646484375,
+          "batch_size": 64
+        },
+        {
+          "attempts": 8128,
+          "loss": 111.8891372680664,
+          "batch_size": 64
+        },
+        {
+          "attempts": 8192,
+          "loss": 107.8430404663086,
+          "batch_size": 64
+        },
+        {
+          "attempts": 8256,
+          "loss": 128.98316955566406,
+          "batch_size": 64
+        },
+        {
+          "attempts": 8320,
+          "loss": 96.13863372802734,
+          "batch_size": 64
+        },
+        {
+          "attempts": 8384,
+          "loss": 116.62509155273438,
+          "batch_size": 64
+        },
+        {
+          "attempts": 8448,
+          "loss": 104.80107116699219,
+          "batch_size": 64
+        },
+        {
+          "attempts": 8512,
+          "loss": 126.55089569091797,
+          "batch_size": 64
+        },
+        {
+          "attempts": 8576,
+          "loss": 112.63907623291016,
+          "batch_size": 64
+        },
+        {
+          "attempts": 8640,
+          "loss": 128.8601837158203,
+          "batch_size": 64
+        },
+        {
+          "attempts": 8704,
+          "loss": 111.77471160888672,
+          "batch_size": 64
+        },
+        {
+          "attempts": 8768,
+          "loss": 118.8025894165039,
+          "batch_size": 64
+        },
+        {
+          "attempts": 8832,
+          "loss": 117.67835235595703,
+          "batch_size": 64
+        },
+        {
+          "attempts": 8896,
+          "loss": 95.45231628417969,
+          "batch_size": 64
+        },
+        {
+          "attempts": 8960,
+          "loss": 115.89451599121094,
+          "batch_size": 64
+        },
+        {
+          "attempts": 9024,
+          "loss": 84.1347427368164,
+          "batch_size": 64
+        },
+        {
+          "attempts": 9088,
+          "loss": 91.46798706054688,
+          "batch_size": 64
+        },
+        {
+          "attempts": 9152,
+          "loss": 91.3349838256836,
+          "batch_size": 64
+        },
+        {
+          "attempts": 9216,
+          "loss": 72.97445678710938,
+          "batch_size": 64
+        },
+        {
+          "attempts": 9280,
+          "loss": 72.87067413330078,
+          "batch_size": 64
+        },
+        {
+          "attempts": 9344,
+          "loss": 96.5113754272461,
+          "batch_size": 64
+        },
+        {
+          "attempts": 9408,
+          "loss": 87.69329833984375,
+          "batch_size": 64
+        },
+        {
+          "attempts": 9472,
+          "loss": 74.46146392822266,
+          "batch_size": 64
+        },
+        {
+          "attempts": 9536,
+          "loss": 84.9104232788086,
+          "batch_size": 64
+        },
+        {
+          "attempts": 9600,
+          "loss": 70.0748519897461,
+          "batch_size": 64
+        },
+        {
+          "attempts": 9664,
+          "loss": 72.10945129394531,
+          "batch_size": 64
+        },
+        {
+          "attempts": 9728,
+          "loss": 73.86632537841797,
+          "batch_size": 64
+        },
+        {
+          "attempts": 9792,
+          "loss": 55.677467346191406,
+          "batch_size": 64
+        },
+        {
+          "attempts": 9856,
+          "loss": 47.74504470825195,
+          "batch_size": 64
+        },
+        {
+          "attempts": 9920,
+          "loss": 61.93547439575195,
+          "batch_size": 64
+        },
+        {
+          "attempts": 9984,
+          "loss": 58.36473846435547,
+          "batch_size": 64
+        }
+      ],
+      "replay": [],
+      "gpu": "NVIDIA A100-SXM4-80GB",
+      "continuation_seconds": 963.1494707800448
+    },
+    "origin": {
+      "source": "checkpoints/extensions/csi1000/M2/resume.pt",
+      "source_attempts": 1000,
+      "source_checkpoint_sha256": "96e29c97a64983e0c84d9f53be5f27b18d1598b9d5f3605524f243e75eda7d31",
+      "source_policy_sha256": "acea4a1fa830c7b3500d882c7096bc6f056cda9f6efc38d72a8e9dec6a3499b9",
+      "source_pool_sha256": "f6a855b4949140700a68a0653879ce2519015855237f8c8d1a79ce8749ce377b",
+      "source_elapsed_seconds": 123.6306874724105,
+      "schedule": "Continue with 1 - completed_attempts / 10000 after the original 1000 attempts",
+      "first_ssl_weight": 0.9,
+      "first_novelty_weight": 0.27
+    },
+    "delta_rankic": -0.013482227921485901,
+    "relative_rankic_change": -0.17005448253340255
+  },
+  "M3": {
+    "history": [
+      {
+        "attempts": 1000,
+        "rankic": 0.07683789730072021
+      },
+      {
+        "attempts": 2000,
+        "rankic": 0.0708431750535965
+      },
+      {
+        "attempts": 5000,
+        "rankic": 0.07392530143260956
+      },
+      {
+        "attempts": 7500,
+        "rankic": 0.06764943152666092
+      },
+      {
+        "attempts": 10000,
+        "rankic": 0.06993109732866287
+      }
+    ],
+    "validation": {
+      "ic": 0.04071272164583206,
+      "ic_std": 0.0969175472855568,
+      "icir": 0.4200758560869947,
+      "ric": 0.06993109732866287,
+      "ric_std": 0.08792471885681152,
+      "ricir": 0.7953519583332204,
+      "ret": 0.09591348030759643,
+      "ret_std": 0.0018769401358440518,
+      "retir": 0.6874571297913457,
+      "ret_sharpe": 10.913043975830078,
+      "ret_mdd": 0.024322500452399254
+    },
+    "change_since_source": -0.0069067999720573425,
+    "mining": {
+      "attempts": 10000,
+      "elapsed_seconds": 1343.5089380200952,
+      "gpu_hours": 0.37319692722780423,
+      "updates": 156,
+      "evaluated": 2275,
+      "valid": 2027,
+      "unique": 1410,
+      "unique_syntax": 1654,
+      "pool_size": 50,
+      "losses": [
+        {
+          "attempts": 64,
+          "loss": 627.2283325195312,
+          "batch_size": 64
+        },
+        {
+          "attempts": 128,
+          "loss": 346.0013732910156,
+          "batch_size": 64
+        },
+        {
+          "attempts": 192,
+          "loss": 338.29119873046875,
+          "batch_size": 64
+        },
+        {
+          "attempts": 256,
+          "loss": 403.5209045410156,
+          "batch_size": 64
+        },
+        {
+          "attempts": 320,
+          "loss": 350.88153076171875,
+          "batch_size": 64
+        },
+        {
+          "attempts": 384,
+          "loss": 295.05023193359375,
+          "batch_size": 64
+        },
+        {
+          "attempts": 448,
+          "loss": 355.6191101074219,
+          "batch_size": 64
+        },
+        {
+          "attempts": 512,
+          "loss": 390.44580078125,
+          "batch_size": 64
+        },
+        {
+          "attempts": 576,
+          "loss": 343.21099853515625,
+          "batch_size": 64
+        },
+        {
+          "attempts": 640,
+          "loss": 339.0997619628906,
+          "batch_size": 64
+        },
+        {
+          "attempts": 704,
+          "loss": 319.146484375,
+          "batch_size": 64
+        },
+        {
+          "attempts": 768,
+          "loss": 361.727294921875,
+          "batch_size": 64
+        },
+        {
+          "attempts": 832,
+          "loss": 346.35333251953125,
+          "batch_size": 64
+        },
+        {
+          "attempts": 896,
+          "loss": 333.4690856933594,
+          "batch_size": 64
+        },
+        {
+          "attempts": 960,
+          "loss": 391.5568542480469,
+          "batch_size": 64
+        },
+        {
+          "attempts": 1024,
+          "loss": 317.3170471191406,
+          "batch_size": 64
+        },
+        {
+          "attempts": 1088,
+          "loss": 315.0819091796875,
+          "batch_size": 64
+        },
+        {
+          "attempts": 1152,
+          "loss": 318.8944396972656,
+          "batch_size": 64
+        },
+        {
+          "attempts": 1216,
+          "loss": 289.62139892578125,
+          "batch_size": 64
+        },
+        {
+          "attempts": 1280,
+          "loss": 325.1022033691406,
+          "batch_size": 64
+        },
+        {
+          "attempts": 1344,
+          "loss": 345.4090881347656,
+          "batch_size": 64
+        },
+        {
+          "attempts": 1408,
+          "loss": 311.7461853027344,
+          "batch_size": 64
+        },
+        {
+          "attempts": 1472,
+          "loss": 285.8515625,
+          "batch_size": 64
+        },
+        {
+          "attempts": 1536,
+          "loss": 308.04656982421875,
+          "batch_size": 64
+        },
+        {
+          "attempts": 1600,
+          "loss": 320.07366943359375,
+          "batch_size": 64
+        },
+        {
+          "attempts": 1664,
+          "loss": 339.24761962890625,
+          "batch_size": 64
+        },
+        {
+          "attempts": 1728,
+          "loss": 315.6238708496094,
+          "batch_size": 64
+        },
+        {
+          "attempts": 1792,
+          "loss": 299.98077392578125,
+          "batch_size": 64
+        },
+        {
+          "attempts": 1856,
+          "loss": 286.697265625,
+          "batch_size": 64
+        },
+        {
+          "attempts": 1920,
+          "loss": 261.5207214355469,
+          "batch_size": 64
+        },
+        {
+          "attempts": 1984,
+          "loss": 275.57037353515625,
+          "batch_size": 64
+        },
+        {
+          "attempts": 2048,
+          "loss": 263.2101135253906,
+          "batch_size": 64
+        },
+        {
+          "attempts": 2112,
+          "loss": 308.02874755859375,
+          "batch_size": 64
+        },
+        {
+          "attempts": 2176,
+          "loss": 307.9405517578125,
+          "batch_size": 64
+        },
+        {
+          "attempts": 2240,
+          "loss": 303.7232971191406,
+          "batch_size": 64
+        },
+        {
+          "attempts": 2304,
+          "loss": 285.9358825683594,
+          "batch_size": 64
+        },
+        {
+          "attempts": 2368,
+          "loss": 303.63232421875,
+          "batch_size": 64
+        },
+        {
+          "attempts": 2432,
+          "loss": 243.0933074951172,
+          "batch_size": 64
+        },
+        {
+          "attempts": 2496,
+          "loss": 296.02764892578125,
+          "batch_size": 64
+        },
+        {
+          "attempts": 2560,
+          "loss": 300.8383483886719,
+          "batch_size": 64
+        },
+        {
+          "attempts": 2624,
+          "loss": 274.5716857910156,
+          "batch_size": 64
+        },
+        {
+          "attempts": 2688,
+          "loss": 294.8969421386719,
+          "batch_size": 64
+        },
+        {
+          "attempts": 2752,
+          "loss": 246.12672424316406,
+          "batch_size": 64
+        },
+        {
+          "attempts": 2816,
+          "loss": 236.0162353515625,
+          "batch_size": 64
+        },
+        {
+          "attempts": 2880,
+          "loss": 284.8360900878906,
+          "batch_size": 64
+        },
+        {
+          "attempts": 2944,
+          "loss": 248.95913696289062,
+          "batch_size": 64
+        },
+        {
+          "attempts": 3008,
+          "loss": 275.9222717285156,
+          "batch_size": 64
+        },
+        {
+          "attempts": 3072,
+          "loss": 242.65350341796875,
+          "batch_size": 64
+        },
+        {
+          "attempts": 3136,
+          "loss": 245.14019775390625,
+          "batch_size": 64
+        },
+        {
+          "attempts": 3200,
+          "loss": 237.32005310058594,
+          "batch_size": 64
+        },
+        {
+          "attempts": 3264,
+          "loss": 228.80540466308594,
+          "batch_size": 64
+        },
+        {
+          "attempts": 3328,
+          "loss": 249.20863342285156,
+          "batch_size": 64
+        },
+        {
+          "attempts": 3392,
+          "loss": 257.870361328125,
+          "batch_size": 64
+        },
+        {
+          "attempts": 3456,
+          "loss": 280.6695251464844,
+          "batch_size": 64
+        },
+        {
+          "attempts": 3520,
+          "loss": 224.84429931640625,
+          "batch_size": 64
+        },
+        {
+          "attempts": 3584,
+          "loss": 242.7667694091797,
+          "batch_size": 64
+        },
+        {
+          "attempts": 3648,
+          "loss": 221.6605987548828,
+          "batch_size": 64
+        },
+        {
+          "attempts": 3712,
+          "loss": 234.918701171875,
+          "batch_size": 64
+        },
+        {
+          "attempts": 3776,
+          "loss": 243.99191284179688,
+          "batch_size": 64
+        },
+        {
+          "attempts": 3840,
+          "loss": 202.54461669921875,
+          "batch_size": 64
+        },
+        {
+          "attempts": 3904,
+          "loss": 241.03697204589844,
+          "batch_size": 64
+        },
+        {
+          "attempts": 3968,
+          "loss": 219.0406951904297,
+          "batch_size": 64
+        },
+        {
+          "attempts": 4032,
+          "loss": 194.66995239257812,
+          "batch_size": 64
+        },
+        {
+          "attempts": 4096,
+          "loss": 215.3749542236328,
+          "batch_size": 64
+        },
+        {
+          "attempts": 4160,
+          "loss": 194.5240936279297,
+          "batch_size": 64
+        },
+        {
+          "attempts": 4224,
+          "loss": 223.90411376953125,
+          "batch_size": 64
+        },
+        {
+          "attempts": 4288,
+          "loss": 182.86965942382812,
+          "batch_size": 64
+        },
+        {
+          "attempts": 4352,
+          "loss": 197.35574340820312,
+          "batch_size": 64
+        },
+        {
+          "attempts": 4416,
+          "loss": 196.49533081054688,
+          "batch_size": 64
+        },
+        {
+          "attempts": 4480,
+          "loss": 212.34310913085938,
+          "batch_size": 64
+        },
+        {
+          "attempts": 4544,
+          "loss": 205.88792419433594,
+          "batch_size": 64
+        },
+        {
+          "attempts": 4608,
+          "loss": 201.95010375976562,
+          "batch_size": 64
+        },
+        {
+          "attempts": 4672,
+          "loss": 180.71820068359375,
+          "batch_size": 64
+        },
+        {
+          "attempts": 4736,
+          "loss": 204.30618286132812,
+          "batch_size": 64
+        },
+        {
+          "attempts": 4800,
+          "loss": 210.95822143554688,
+          "batch_size": 64
+        },
+        {
+          "attempts": 4864,
+          "loss": 208.9123077392578,
+          "batch_size": 64
+        },
+        {
+          "attempts": 4928,
+          "loss": 173.49693298339844,
+          "batch_size": 64
+        },
+        {
+          "attempts": 4992,
+          "loss": 173.4199981689453,
+          "batch_size": 64
+        },
+        {
+          "attempts": 5056,
+          "loss": 226.58580017089844,
+          "batch_size": 64
+        },
+        {
+          "attempts": 5120,
+          "loss": 185.15945434570312,
+          "batch_size": 64
+        },
+        {
+          "attempts": 5184,
+          "loss": 207.99642944335938,
+          "batch_size": 64
+        },
+        {
+          "attempts": 5248,
+          "loss": 179.35665893554688,
+          "batch_size": 64
+        },
+        {
+          "attempts": 5312,
+          "loss": 198.5015869140625,
+          "batch_size": 64
+        },
+        {
+          "attempts": 5376,
+          "loss": 198.93894958496094,
+          "batch_size": 64
+        },
+        {
+          "attempts": 5440,
+          "loss": 172.4139862060547,
+          "batch_size": 64
+        },
+        {
+          "attempts": 5504,
+          "loss": 167.5371551513672,
+          "batch_size": 64
+        },
+        {
+          "attempts": 5568,
+          "loss": 195.43409729003906,
+          "batch_size": 64
+        },
+        {
+          "attempts": 5632,
+          "loss": 163.29876708984375,
+          "batch_size": 64
+        },
+        {
+          "attempts": 5696,
+          "loss": 167.47618103027344,
+          "batch_size": 64
+        },
+        {
+          "attempts": 5760,
+          "loss": 162.65444946289062,
+          "batch_size": 64
+        },
+        {
+          "attempts": 5824,
+          "loss": 180.5553436279297,
+          "batch_size": 64
+        },
+        {
+          "attempts": 5888,
+          "loss": 188.4889373779297,
+          "batch_size": 64
+        },
+        {
+          "attempts": 5952,
+          "loss": 155.4514923095703,
+          "batch_size": 64
+        },
+        {
+          "attempts": 6016,
+          "loss": 158.11607360839844,
+          "batch_size": 64
+        },
+        {
+          "attempts": 6080,
+          "loss": 173.79971313476562,
+          "batch_size": 64
+        },
+        {
+          "attempts": 6144,
+          "loss": 198.89956665039062,
+          "batch_size": 64
+        },
+        {
+          "attempts": 6208,
+          "loss": 182.33322143554688,
+          "batch_size": 64
+        },
+        {
+          "attempts": 6272,
+          "loss": 157.04080200195312,
+          "batch_size": 64
+        },
+        {
+          "attempts": 6336,
+          "loss": 171.04762268066406,
+          "batch_size": 64
+        },
+        {
+          "attempts": 6400,
+          "loss": 172.06546020507812,
+          "batch_size": 64
+        },
+        {
+          "attempts": 6464,
+          "loss": 155.17623901367188,
+          "batch_size": 64
+        },
+        {
+          "attempts": 6528,
+          "loss": 199.0272979736328,
+          "batch_size": 64
+        },
+        {
+          "attempts": 6592,
+          "loss": 169.79360961914062,
+          "batch_size": 64
+        },
+        {
+          "attempts": 6656,
+          "loss": 179.8646697998047,
+          "batch_size": 64
+        },
+        {
+          "attempts": 6720,
+          "loss": 159.3035125732422,
+          "batch_size": 64
+        },
+        {
+          "attempts": 6784,
+          "loss": 184.45074462890625,
+          "batch_size": 64
+        },
+        {
+          "attempts": 6848,
+          "loss": 154.28578186035156,
+          "batch_size": 64
+        },
+        {
+          "attempts": 6912,
+          "loss": 142.2522735595703,
+          "batch_size": 64
+        },
+        {
+          "attempts": 6976,
+          "loss": 160.0734405517578,
+          "batch_size": 64
+        },
+        {
+          "attempts": 7040,
+          "loss": 167.72520446777344,
+          "batch_size": 64
+        },
+        {
+          "attempts": 7104,
+          "loss": 131.5837860107422,
+          "batch_size": 64
+        },
+        {
+          "attempts": 7168,
+          "loss": 139.9059295654297,
+          "batch_size": 64
+        },
+        {
+          "attempts": 7232,
+          "loss": 135.2537078857422,
+          "batch_size": 64
+        },
+        {
+          "attempts": 7296,
+          "loss": 126.1482162475586,
+          "batch_size": 64
+        },
+        {
+          "attempts": 7360,
+          "loss": 145.4004669189453,
+          "batch_size": 64
+        },
+        {
+          "attempts": 7424,
+          "loss": 168.38815307617188,
+          "batch_size": 64
+        },
+        {
+          "attempts": 7488,
+          "loss": 155.00799560546875,
+          "batch_size": 64
+        },
+        {
+          "attempts": 7552,
+          "loss": 132.40415954589844,
+          "batch_size": 64
+        },
+        {
+          "attempts": 7616,
+          "loss": 142.32640075683594,
+          "batch_size": 64
+        },
+        {
+          "attempts": 7680,
+          "loss": 148.7310791015625,
+          "batch_size": 64
+        },
+        {
+          "attempts": 7744,
+          "loss": 143.95225524902344,
+          "batch_size": 64
+        },
+        {
+          "attempts": 7808,
+          "loss": 130.87290954589844,
+          "batch_size": 64
+        },
+        {
+          "attempts": 7872,
+          "loss": 134.66725158691406,
+          "batch_size": 64
+        },
+        {
+          "attempts": 7936,
+          "loss": 117.91402435302734,
+          "batch_size": 64
+        },
+        {
+          "attempts": 8000,
+          "loss": 116.73136901855469,
+          "batch_size": 64
+        },
+        {
+          "attempts": 8064,
+          "loss": 140.07904052734375,
+          "batch_size": 64
+        },
+        {
+          "attempts": 8128,
+          "loss": 152.24139404296875,
+          "batch_size": 64
+        },
+        {
+          "attempts": 8192,
+          "loss": 123.09387969970703,
+          "batch_size": 64
+        },
+        {
+          "attempts": 8256,
+          "loss": 138.17462158203125,
+          "batch_size": 64
+        },
+        {
+          "attempts": 8320,
+          "loss": 131.1581573486328,
+          "batch_size": 64
+        },
+        {
+          "attempts": 8384,
+          "loss": 112.22319030761719,
+          "batch_size": 64
+        },
+        {
+          "attempts": 8448,
+          "loss": 123.13915252685547,
+          "batch_size": 64
+        },
+        {
+          "attempts": 8512,
+          "loss": 126.22792053222656,
+          "batch_size": 64
+        },
+        {
+          "attempts": 8576,
+          "loss": 123.18951416015625,
+          "batch_size": 64
+        },
+        {
+          "attempts": 8640,
+          "loss": 116.04244995117188,
+          "batch_size": 64
+        },
+        {
+          "attempts": 8704,
+          "loss": 111.8399429321289,
+          "batch_size": 64
+        },
+        {
+          "attempts": 8768,
+          "loss": 129.28579711914062,
+          "batch_size": 64
+        },
+        {
+          "attempts": 8832,
+          "loss": 93.51846313476562,
+          "batch_size": 64
+        },
+        {
+          "attempts": 8896,
+          "loss": 120.1041488647461,
+          "batch_size": 64
+        },
+        {
+          "attempts": 8960,
+          "loss": 113.47150421142578,
+          "batch_size": 64
+        },
+        {
+          "attempts": 9024,
+          "loss": 121.61734771728516,
+          "batch_size": 64
+        },
+        {
+          "attempts": 9088,
+          "loss": 91.23536682128906,
+          "batch_size": 64
+        },
+        {
+          "attempts": 9152,
+          "loss": 132.9365997314453,
+          "batch_size": 64
+        },
+        {
+          "attempts": 9216,
+          "loss": 116.55158233642578,
+          "batch_size": 64
+        },
+        {
+          "attempts": 9280,
+          "loss": 94.98380279541016,
+          "batch_size": 64
+        },
+        {
+          "attempts": 9344,
+          "loss": 98.35171508789062,
+          "batch_size": 64
+        },
+        {
+          "attempts": 9408,
+          "loss": 87.99484252929688,
+          "batch_size": 64
+        },
+        {
+          "attempts": 9472,
+          "loss": 113.02529907226562,
+          "batch_size": 64
+        },
+        {
+          "attempts": 9536,
+          "loss": 87.75270080566406,
+          "batch_size": 64
+        },
+        {
+          "attempts": 9600,
+          "loss": 106.94197845458984,
+          "batch_size": 64
+        },
+        {
+          "attempts": 9664,
+          "loss": 106.43009948730469,
+          "batch_size": 64
+        },
+        {
+          "attempts": 9728,
+          "loss": 120.58549499511719,
+          "batch_size": 64
+        },
+        {
+          "attempts": 9792,
+          "loss": 113.38681030273438,
+          "batch_size": 64
+        },
+        {
+          "attempts": 9856,
+          "loss": 104.31735229492188,
+          "batch_size": 64
+        },
+        {
+          "attempts": 9920,
+          "loss": 116.62133026123047,
+          "batch_size": 64
+        },
+        {
+          "attempts": 9984,
+          "loss": 119.87872314453125,
+          "batch_size": 64
+        }
+      ],
+      "replay": [
+        {
+          "attempts": 64,
+          "fresh": 64,
+          "uniform": 0,
+          "prioritized": 0,
+          "buffer_size": 16,
+          "buffer_unique": 15,
+          "refreshed_unique": 0
+        },
+        {
+          "attempts": 128,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 36,
+          "buffer_unique": 31,
+          "refreshed_unique": 16
+        },
+        {
+          "attempts": 192,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 52,
+          "buffer_unique": 44,
+          "refreshed_unique": 21
+        },
+        {
+          "attempts": 256,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 68,
+          "buffer_unique": 57,
+          "refreshed_unique": 23
+        },
+        {
+          "attempts": 320,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 89,
+          "buffer_unique": 77,
+          "refreshed_unique": 24
+        },
+        {
+          "attempts": 384,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 108,
+          "buffer_unique": 95,
+          "refreshed_unique": 25
+        },
+        {
+          "attempts": 448,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 123,
+          "buffer_unique": 104,
+          "refreshed_unique": 30
+        },
+        {
+          "attempts": 512,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 133,
+          "buffer_unique": 113,
+          "refreshed_unique": 28
+        },
+        {
+          "attempts": 576,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 150,
+          "buffer_unique": 128,
+          "refreshed_unique": 28
+        },
+        {
+          "attempts": 640,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 174,
+          "buffer_unique": 149,
+          "refreshed_unique": 29
+        },
+        {
+          "attempts": 704,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 194,
+          "buffer_unique": 167,
+          "refreshed_unique": 30
+        },
+        {
+          "attempts": 768,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 218,
+          "buffer_unique": 190,
+          "refreshed_unique": 31
+        },
+        {
+          "attempts": 832,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 238,
+          "buffer_unique": 208,
+          "refreshed_unique": 31
+        },
+        {
+          "attempts": 896,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 225,
+          "refreshed_unique": 26
+        },
+        {
+          "attempts": 960,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 227,
+          "refreshed_unique": 29
+        },
+        {
+          "attempts": 1024,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 230,
+          "refreshed_unique": 28
+        },
+        {
+          "attempts": 1088,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 230,
+          "refreshed_unique": 31
+        },
+        {
+          "attempts": 1152,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 236,
+          "refreshed_unique": 27
+        },
+        {
+          "attempts": 1216,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 237,
+          "refreshed_unique": 28
+        },
+        {
+          "attempts": 1280,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 235,
+          "refreshed_unique": 29
+        },
+        {
+          "attempts": 1344,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 239,
+          "refreshed_unique": 30
+        },
+        {
+          "attempts": 1408,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 241,
+          "refreshed_unique": 29
+        },
+        {
+          "attempts": 1472,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 239,
+          "refreshed_unique": 32
+        },
+        {
+          "attempts": 1536,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 238,
+          "refreshed_unique": 31
+        },
+        {
+          "attempts": 1600,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 235,
+          "refreshed_unique": 31
+        },
+        {
+          "attempts": 1664,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 234,
+          "refreshed_unique": 31
+        },
+        {
+          "attempts": 1728,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 235,
+          "refreshed_unique": 31
+        },
+        {
+          "attempts": 1792,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 233,
+          "refreshed_unique": 29
+        },
+        {
+          "attempts": 1856,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 233,
+          "refreshed_unique": 30
+        },
+        {
+          "attempts": 1920,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 229,
+          "refreshed_unique": 31
+        },
+        {
+          "attempts": 1984,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 227,
+          "refreshed_unique": 29
+        },
+        {
+          "attempts": 2048,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 224,
+          "refreshed_unique": 29
+        },
+        {
+          "attempts": 2112,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 221,
+          "refreshed_unique": 29
+        },
+        {
+          "attempts": 2176,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 222,
+          "refreshed_unique": 32
+        },
+        {
+          "attempts": 2240,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 222,
+          "refreshed_unique": 29
+        },
+        {
+          "attempts": 2304,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 222,
+          "refreshed_unique": 31
+        },
+        {
+          "attempts": 2368,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 219,
+          "refreshed_unique": 31
+        },
+        {
+          "attempts": 2432,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 220,
+          "refreshed_unique": 29
+        },
+        {
+          "attempts": 2496,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 220,
+          "refreshed_unique": 32
+        },
+        {
+          "attempts": 2560,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 221,
+          "refreshed_unique": 29
+        },
+        {
+          "attempts": 2624,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 224,
+          "refreshed_unique": 30
+        },
+        {
+          "attempts": 2688,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 223,
+          "refreshed_unique": 31
+        },
+        {
+          "attempts": 2752,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 221,
+          "refreshed_unique": 31
+        },
+        {
+          "attempts": 2816,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 222,
+          "refreshed_unique": 32
+        },
+        {
+          "attempts": 2880,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 223,
+          "refreshed_unique": 32
+        },
+        {
+          "attempts": 2944,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 225,
+          "refreshed_unique": 30
+        },
+        {
+          "attempts": 3008,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 225,
+          "refreshed_unique": 30
+        },
+        {
+          "attempts": 3072,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 227,
+          "refreshed_unique": 30
+        },
+        {
+          "attempts": 3136,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 225,
+          "refreshed_unique": 31
+        },
+        {
+          "attempts": 3200,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 221,
+          "refreshed_unique": 29
+        },
+        {
+          "attempts": 3264,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 221,
+          "refreshed_unique": 31
+        },
+        {
+          "attempts": 3328,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 221,
+          "refreshed_unique": 29
+        },
+        {
+          "attempts": 3392,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 219,
+          "refreshed_unique": 31
+        },
+        {
+          "attempts": 3456,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 218,
+          "refreshed_unique": 30
+        },
+        {
+          "attempts": 3520,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 219,
+          "refreshed_unique": 32
+        },
+        {
+          "attempts": 3584,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 221,
+          "refreshed_unique": 30
+        },
+        {
+          "attempts": 3648,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 217,
+          "refreshed_unique": 31
+        },
+        {
+          "attempts": 3712,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 216,
+          "refreshed_unique": 31
+        },
+        {
+          "attempts": 3776,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 216,
+          "refreshed_unique": 30
+        },
+        {
+          "attempts": 3840,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 212,
+          "refreshed_unique": 30
+        },
+        {
+          "attempts": 3904,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 211,
+          "refreshed_unique": 30
+        },
+        {
+          "attempts": 3968,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 209,
+          "refreshed_unique": 31
+        },
+        {
+          "attempts": 4032,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 208,
+          "refreshed_unique": 27
+        },
+        {
+          "attempts": 4096,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 207,
+          "refreshed_unique": 32
+        },
+        {
+          "attempts": 4160,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 208,
+          "refreshed_unique": 27
+        },
+        {
+          "attempts": 4224,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 209,
+          "refreshed_unique": 30
+        },
+        {
+          "attempts": 4288,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 210,
+          "refreshed_unique": 31
+        },
+        {
+          "attempts": 4352,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 210,
+          "refreshed_unique": 31
+        },
+        {
+          "attempts": 4416,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 209,
+          "refreshed_unique": 31
+        },
+        {
+          "attempts": 4480,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 212,
+          "refreshed_unique": 30
+        },
+        {
+          "attempts": 4544,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 213,
+          "refreshed_unique": 28
+        },
+        {
+          "attempts": 4608,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 210,
+          "refreshed_unique": 31
+        },
+        {
+          "attempts": 4672,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 209,
+          "refreshed_unique": 29
+        },
+        {
+          "attempts": 4736,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 208,
+          "refreshed_unique": 31
+        },
+        {
+          "attempts": 4800,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 206,
+          "refreshed_unique": 31
+        },
+        {
+          "attempts": 4864,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 209,
+          "refreshed_unique": 29
+        },
+        {
+          "attempts": 4928,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 207,
+          "refreshed_unique": 30
+        },
+        {
+          "attempts": 4992,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 209,
+          "refreshed_unique": 30
+        },
+        {
+          "attempts": 5056,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 212,
+          "refreshed_unique": 31
+        },
+        {
+          "attempts": 5120,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 211,
+          "refreshed_unique": 30
+        },
+        {
+          "attempts": 5184,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 210,
+          "refreshed_unique": 31
+        },
+        {
+          "attempts": 5248,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 212,
+          "refreshed_unique": 31
+        },
+        {
+          "attempts": 5312,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 214,
+          "refreshed_unique": 31
+        },
+        {
+          "attempts": 5376,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 211,
+          "refreshed_unique": 32
+        },
+        {
+          "attempts": 5440,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 213,
+          "refreshed_unique": 32
+        },
+        {
+          "attempts": 5504,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 213,
+          "refreshed_unique": 30
+        },
+        {
+          "attempts": 5568,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 212,
+          "refreshed_unique": 29
+        },
+        {
+          "attempts": 5632,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 209,
+          "refreshed_unique": 31
+        },
+        {
+          "attempts": 5696,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 207,
+          "refreshed_unique": 31
+        },
+        {
+          "attempts": 5760,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 209,
+          "refreshed_unique": 31
+        },
+        {
+          "attempts": 5824,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 211,
+          "refreshed_unique": 29
+        },
+        {
+          "attempts": 5888,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 210,
+          "refreshed_unique": 29
+        },
+        {
+          "attempts": 5952,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 212,
+          "refreshed_unique": 27
+        },
+        {
+          "attempts": 6016,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 208,
+          "refreshed_unique": 30
+        },
+        {
+          "attempts": 6080,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 210,
+          "refreshed_unique": 32
+        },
+        {
+          "attempts": 6144,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 210,
+          "refreshed_unique": 32
+        },
+        {
+          "attempts": 6208,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 210,
+          "refreshed_unique": 31
+        },
+        {
+          "attempts": 6272,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 208,
+          "refreshed_unique": 31
+        },
+        {
+          "attempts": 6336,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 206,
+          "refreshed_unique": 31
+        },
+        {
+          "attempts": 6400,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 207,
+          "refreshed_unique": 29
+        },
+        {
+          "attempts": 6464,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 201,
+          "refreshed_unique": 31
+        },
+        {
+          "attempts": 6528,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 199,
+          "refreshed_unique": 32
+        },
+        {
+          "attempts": 6592,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 196,
+          "refreshed_unique": 29
+        },
+        {
+          "attempts": 6656,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 194,
+          "refreshed_unique": 32
+        },
+        {
+          "attempts": 6720,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 196,
+          "refreshed_unique": 31
+        },
+        {
+          "attempts": 6784,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 198,
+          "refreshed_unique": 31
+        },
+        {
+          "attempts": 6848,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 197,
+          "refreshed_unique": 30
+        },
+        {
+          "attempts": 6912,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 197,
+          "refreshed_unique": 29
+        },
+        {
+          "attempts": 6976,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 194,
+          "refreshed_unique": 32
+        },
+        {
+          "attempts": 7040,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 193,
+          "refreshed_unique": 30
+        },
+        {
+          "attempts": 7104,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 191,
+          "refreshed_unique": 31
+        },
+        {
+          "attempts": 7168,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 189,
+          "refreshed_unique": 32
+        },
+        {
+          "attempts": 7232,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 193,
+          "refreshed_unique": 27
+        },
+        {
+          "attempts": 7296,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 189,
+          "refreshed_unique": 30
+        },
+        {
+          "attempts": 7360,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 186,
+          "refreshed_unique": 32
+        },
+        {
+          "attempts": 7424,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 180,
+          "refreshed_unique": 31
+        },
+        {
+          "attempts": 7488,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 181,
+          "refreshed_unique": 31
+        },
+        {
+          "attempts": 7552,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 183,
+          "refreshed_unique": 30
+        },
+        {
+          "attempts": 7616,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 181,
+          "refreshed_unique": 29
+        },
+        {
+          "attempts": 7680,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 179,
+          "refreshed_unique": 31
+        },
+        {
+          "attempts": 7744,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 179,
+          "refreshed_unique": 31
+        },
+        {
+          "attempts": 7808,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 178,
+          "refreshed_unique": 31
+        },
+        {
+          "attempts": 7872,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 179,
+          "refreshed_unique": 31
+        },
+        {
+          "attempts": 7936,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 177,
+          "refreshed_unique": 31
+        },
+        {
+          "attempts": 8000,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 174,
+          "refreshed_unique": 30
+        },
+        {
+          "attempts": 8064,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 175,
+          "refreshed_unique": 27
+        },
+        {
+          "attempts": 8128,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 175,
+          "refreshed_unique": 32
+        },
+        {
+          "attempts": 8192,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 178,
+          "refreshed_unique": 31
+        },
+        {
+          "attempts": 8256,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 178,
+          "refreshed_unique": 31
+        },
+        {
+          "attempts": 8320,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 177,
+          "refreshed_unique": 29
+        },
+        {
+          "attempts": 8384,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 178,
+          "refreshed_unique": 31
+        },
+        {
+          "attempts": 8448,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 179,
+          "refreshed_unique": 31
+        },
+        {
+          "attempts": 8512,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 179,
+          "refreshed_unique": 31
+        },
+        {
+          "attempts": 8576,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 178,
+          "refreshed_unique": 30
+        },
+        {
+          "attempts": 8640,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 175,
+          "refreshed_unique": 31
+        },
+        {
+          "attempts": 8704,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 175,
+          "refreshed_unique": 30
+        },
+        {
+          "attempts": 8768,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 175,
+          "refreshed_unique": 31
+        },
+        {
+          "attempts": 8832,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 173,
+          "refreshed_unique": 29
+        },
+        {
+          "attempts": 8896,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 174,
+          "refreshed_unique": 29
+        },
+        {
+          "attempts": 8960,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 175,
+          "refreshed_unique": 32
+        },
+        {
+          "attempts": 9024,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 176,
+          "refreshed_unique": 31
+        },
+        {
+          "attempts": 9088,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 176,
+          "refreshed_unique": 29
+        },
+        {
+          "attempts": 9152,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 177,
+          "refreshed_unique": 32
+        },
+        {
+          "attempts": 9216,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 176,
+          "refreshed_unique": 30
+        },
+        {
+          "attempts": 9280,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 174,
+          "refreshed_unique": 29
+        },
+        {
+          "attempts": 9344,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 171,
+          "refreshed_unique": 31
+        },
+        {
+          "attempts": 9408,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 167,
+          "refreshed_unique": 32
+        },
+        {
+          "attempts": 9472,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 162,
+          "refreshed_unique": 31
+        },
+        {
+          "attempts": 9536,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 157,
+          "refreshed_unique": 29
+        },
+        {
+          "attempts": 9600,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 157,
+          "refreshed_unique": 29
+        },
+        {
+          "attempts": 9664,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 158,
+          "refreshed_unique": 32
+        },
+        {
+          "attempts": 9728,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 156,
+          "refreshed_unique": 31
+        },
+        {
+          "attempts": 9792,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 155,
+          "refreshed_unique": 29
+        },
+        {
+          "attempts": 9856,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 151,
+          "refreshed_unique": 29
+        },
+        {
+          "attempts": 9920,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 146,
+          "refreshed_unique": 32
+        },
+        {
+          "attempts": 9984,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 147,
+          "refreshed_unique": 31
+        }
+      ],
+      "gpu": "NVIDIA A100-SXM4-80GB",
+      "continuation_seconds": 1220.9764017686248
+    },
+    "origin": {
+      "source": "checkpoints/extensions/csi1000/M3/resume.pt",
+      "source_attempts": 1000,
+      "source_checkpoint_sha256": "958d797c0861fefa0ccccdc5ee34c00c1a9f9d144f50324c46f7222fe3f2520c",
+      "source_policy_sha256": "57a3fc36d5a85764266c7c517a036a20c372f800eeb855112c403ac78611e9ab",
+      "source_pool_sha256": "ae15922e86d161f7dfa13b60c521e82f1ef7a441566832b8fc7fe6deb823501b",
+      "source_elapsed_seconds": 122.53253625147045,
+      "schedule": "Continue with 1 - completed_attempts / 10000 after the original 1000 attempts",
+      "first_ssl_weight": 0.9,
+      "first_novelty_weight": 0.27
+    },
+    "delta_rankic": -0.009350717067718506,
+    "relative_rankic_change": -0.11794277337004659
+  },
+  "M4": {
+    "history": [
+      {
+        "attempts": 1000,
+        "rankic": 0.0783279687166214
+      },
+      {
+        "attempts": 2000,
+        "rankic": 0.07548102736473083
+      },
+      {
+        "attempts": 5000,
+        "rankic": 0.06775916367769241
+      },
+      {
+        "attempts": 7500,
+        "rankic": 0.07077164947986603
+      },
+      {
+        "attempts": 10000,
+        "rankic": 0.07970812916755676
+      }
+    ],
+    "validation": {
+      "ic": 0.04192028194665909,
+      "ic_std": 0.11972597241401672,
+      "icir": 0.3501352388410532,
+      "ric": 0.07970812916755676,
+      "ric_std": 0.12294481694698334,
+      "ricir": 0.6483244364984395,
+      "ret": 0.09712082205805928,
+      "ret_std": 0.0019384759943932295,
+      "retir": 0.674013063900642,
+      "ret_sharpe": 10.699625968933105,
+      "ret_mdd": 0.022553395479917526
+    },
+    "change_since_source": 0.0013801604509353638,
+    "mining": {
+      "attempts": 10000,
+      "elapsed_seconds": 1051.9266269532964,
+      "gpu_hours": 0.2922018408203601,
+      "updates": 156,
+      "evaluated": 5000,
+      "valid": 4111,
+      "unique": 3402,
+      "unique_syntax": 4281,
+      "pool_size": 50,
+      "losses": [
+        {
+          "attempts": 64,
+          "loss": 627.1326904296875,
+          "batch_size": 64
+        },
+        {
+          "attempts": 128,
+          "loss": 575.9462280273438,
+          "batch_size": 64
+        },
+        {
+          "attempts": 192,
+          "loss": 605.5156860351562,
+          "batch_size": 64
+        },
+        {
+          "attempts": 256,
+          "loss": 629.920654296875,
+          "batch_size": 64
+        },
+        {
+          "attempts": 320,
+          "loss": 558.7600708007812,
+          "batch_size": 64
+        },
+        {
+          "attempts": 384,
+          "loss": 577.1982421875,
+          "batch_size": 64
+        },
+        {
+          "attempts": 448,
+          "loss": 604.8208618164062,
+          "batch_size": 64
+        },
+        {
+          "attempts": 512,
+          "loss": 566.1533813476562,
+          "batch_size": 64
+        },
+        {
+          "attempts": 576,
+          "loss": 566.3734741210938,
+          "batch_size": 64
+        },
+        {
+          "attempts": 640,
+          "loss": 613.39599609375,
+          "batch_size": 64
+        },
+        {
+          "attempts": 704,
+          "loss": 560.6439208984375,
+          "batch_size": 64
+        },
+        {
+          "attempts": 768,
+          "loss": 543.7705078125,
+          "batch_size": 64
+        },
+        {
+          "attempts": 832,
+          "loss": 551.9718017578125,
+          "batch_size": 64
+        },
+        {
+          "attempts": 896,
+          "loss": 618.4529418945312,
+          "batch_size": 64
+        },
+        {
+          "attempts": 960,
+          "loss": 601.713623046875,
+          "batch_size": 64
+        },
+        {
+          "attempts": 1024,
+          "loss": 534.3914794921875,
+          "batch_size": 64
+        },
+        {
+          "attempts": 1088,
+          "loss": 600.9320068359375,
+          "batch_size": 64
+        },
+        {
+          "attempts": 1152,
+          "loss": 469.15631103515625,
+          "batch_size": 64
+        },
+        {
+          "attempts": 1216,
+          "loss": 516.4459838867188,
+          "batch_size": 64
+        },
+        {
+          "attempts": 1280,
+          "loss": 581.5779418945312,
+          "batch_size": 64
+        },
+        {
+          "attempts": 1344,
+          "loss": 594.020751953125,
+          "batch_size": 64
+        },
+        {
+          "attempts": 1408,
+          "loss": 515.8779907226562,
+          "batch_size": 64
+        },
+        {
+          "attempts": 1472,
+          "loss": 509.911376953125,
+          "batch_size": 64
+        },
+        {
+          "attempts": 1536,
+          "loss": 492.0538330078125,
+          "batch_size": 64
+        },
+        {
+          "attempts": 1600,
+          "loss": 450.651611328125,
+          "batch_size": 64
+        },
+        {
+          "attempts": 1664,
+          "loss": 555.2147827148438,
+          "batch_size": 64
+        },
+        {
+          "attempts": 1728,
+          "loss": 538.8085327148438,
+          "batch_size": 64
+        },
+        {
+          "attempts": 1792,
+          "loss": 490.8116455078125,
+          "batch_size": 64
+        },
+        {
+          "attempts": 1856,
+          "loss": 474.3085021972656,
+          "batch_size": 64
+        },
+        {
+          "attempts": 1920,
+          "loss": 463.16766357421875,
+          "batch_size": 64
+        },
+        {
+          "attempts": 1984,
+          "loss": 477.2252502441406,
+          "batch_size": 64
+        },
+        {
+          "attempts": 2048,
+          "loss": 497.2404479980469,
+          "batch_size": 64
+        },
+        {
+          "attempts": 2112,
+          "loss": 473.728271484375,
+          "batch_size": 64
+        },
+        {
+          "attempts": 2176,
+          "loss": 504.1946716308594,
+          "batch_size": 64
+        },
+        {
+          "attempts": 2240,
+          "loss": 448.9473876953125,
+          "batch_size": 64
+        },
+        {
+          "attempts": 2304,
+          "loss": 453.228271484375,
+          "batch_size": 64
+        },
+        {
+          "attempts": 2368,
+          "loss": 411.3013000488281,
+          "batch_size": 64
+        },
+        {
+          "attempts": 2432,
+          "loss": 457.85546875,
+          "batch_size": 64
+        },
+        {
+          "attempts": 2496,
+          "loss": 464.31719970703125,
+          "batch_size": 64
+        },
+        {
+          "attempts": 2560,
+          "loss": 409.21173095703125,
+          "batch_size": 64
+        },
+        {
+          "attempts": 2624,
+          "loss": 454.1875305175781,
+          "batch_size": 64
+        },
+        {
+          "attempts": 2688,
+          "loss": 461.7775573730469,
+          "batch_size": 64
+        },
+        {
+          "attempts": 2752,
+          "loss": 426.3883972167969,
+          "batch_size": 64
+        },
+        {
+          "attempts": 2816,
+          "loss": 397.9515380859375,
+          "batch_size": 64
+        },
+        {
+          "attempts": 2880,
+          "loss": 442.65850830078125,
+          "batch_size": 64
+        },
+        {
+          "attempts": 2944,
+          "loss": 437.9149169921875,
+          "batch_size": 64
+        },
+        {
+          "attempts": 3008,
+          "loss": 341.24884033203125,
+          "batch_size": 64
+        },
+        {
+          "attempts": 3072,
+          "loss": 410.12298583984375,
+          "batch_size": 64
+        },
+        {
+          "attempts": 3136,
+          "loss": 400.8396301269531,
+          "batch_size": 64
+        },
+        {
+          "attempts": 3200,
+          "loss": 377.8215637207031,
+          "batch_size": 64
+        },
+        {
+          "attempts": 3264,
+          "loss": 369.919677734375,
+          "batch_size": 64
+        },
+        {
+          "attempts": 3328,
+          "loss": 347.49908447265625,
+          "batch_size": 64
+        },
+        {
+          "attempts": 3392,
+          "loss": 353.2435607910156,
+          "batch_size": 64
+        },
+        {
+          "attempts": 3456,
+          "loss": 359.1281433105469,
+          "batch_size": 64
+        },
+        {
+          "attempts": 3520,
+          "loss": 379.2220764160156,
+          "batch_size": 64
+        },
+        {
+          "attempts": 3584,
+          "loss": 299.0531311035156,
+          "batch_size": 64
+        },
+        {
+          "attempts": 3648,
+          "loss": 378.447265625,
+          "batch_size": 64
+        },
+        {
+          "attempts": 3712,
+          "loss": 335.322021484375,
+          "batch_size": 64
+        },
+        {
+          "attempts": 3776,
+          "loss": 364.59912109375,
+          "batch_size": 64
+        },
+        {
+          "attempts": 3840,
+          "loss": 335.3272705078125,
+          "batch_size": 64
+        },
+        {
+          "attempts": 3904,
+          "loss": 292.1312561035156,
+          "batch_size": 64
+        },
+        {
+          "attempts": 3968,
+          "loss": 350.11822509765625,
+          "batch_size": 64
+        },
+        {
+          "attempts": 4032,
+          "loss": 324.265380859375,
+          "batch_size": 64
+        },
+        {
+          "attempts": 4096,
+          "loss": 337.8768615722656,
+          "batch_size": 64
+        },
+        {
+          "attempts": 4160,
+          "loss": 329.5186767578125,
+          "batch_size": 64
+        },
+        {
+          "attempts": 4224,
+          "loss": 381.7218933105469,
+          "batch_size": 64
+        },
+        {
+          "attempts": 4288,
+          "loss": 298.1048889160156,
+          "batch_size": 64
+        },
+        {
+          "attempts": 4352,
+          "loss": 326.2049560546875,
+          "batch_size": 64
+        },
+        {
+          "attempts": 4416,
+          "loss": 269.3202819824219,
+          "batch_size": 64
+        },
+        {
+          "attempts": 4480,
+          "loss": 284.9935302734375,
+          "batch_size": 64
+        },
+        {
+          "attempts": 4544,
+          "loss": 270.89410400390625,
+          "batch_size": 64
+        },
+        {
+          "attempts": 4608,
+          "loss": 261.7041015625,
+          "batch_size": 64
+        },
+        {
+          "attempts": 4672,
+          "loss": 295.22412109375,
+          "batch_size": 64
+        },
+        {
+          "attempts": 4736,
+          "loss": 284.3436584472656,
+          "batch_size": 64
+        },
+        {
+          "attempts": 4800,
+          "loss": 229.24171447753906,
+          "batch_size": 64
+        },
+        {
+          "attempts": 4864,
+          "loss": 269.4752502441406,
+          "batch_size": 64
+        },
+        {
+          "attempts": 4928,
+          "loss": 285.5199279785156,
+          "batch_size": 64
+        },
+        {
+          "attempts": 4992,
+          "loss": 254.87037658691406,
+          "batch_size": 64
+        },
+        {
+          "attempts": 5056,
+          "loss": 297.642822265625,
+          "batch_size": 64
+        },
+        {
+          "attempts": 5120,
+          "loss": 298.2391357421875,
+          "batch_size": 64
+        },
+        {
+          "attempts": 5184,
+          "loss": 245.96224975585938,
+          "batch_size": 64
+        },
+        {
+          "attempts": 5248,
+          "loss": 256.79754638671875,
+          "batch_size": 64
+        },
+        {
+          "attempts": 5312,
+          "loss": 302.2535705566406,
+          "batch_size": 64
+        },
+        {
+          "attempts": 5376,
+          "loss": 270.3607177734375,
+          "batch_size": 64
+        },
+        {
+          "attempts": 5440,
+          "loss": 275.2803649902344,
+          "batch_size": 64
+        },
+        {
+          "attempts": 5504,
+          "loss": 267.90850830078125,
+          "batch_size": 64
+        },
+        {
+          "attempts": 5568,
+          "loss": 239.27764892578125,
+          "batch_size": 64
+        },
+        {
+          "attempts": 5632,
+          "loss": 226.13735961914062,
+          "batch_size": 64
+        },
+        {
+          "attempts": 5696,
+          "loss": 266.76934814453125,
+          "batch_size": 64
+        },
+        {
+          "attempts": 5760,
+          "loss": 222.02224731445312,
+          "batch_size": 64
+        },
+        {
+          "attempts": 5824,
+          "loss": 221.6002655029297,
+          "batch_size": 64
+        },
+        {
+          "attempts": 5888,
+          "loss": 219.75210571289062,
+          "batch_size": 64
+        },
+        {
+          "attempts": 5952,
+          "loss": 241.4199981689453,
+          "batch_size": 64
+        },
+        {
+          "attempts": 6016,
+          "loss": 227.6468963623047,
+          "batch_size": 64
+        },
+        {
+          "attempts": 6080,
+          "loss": 234.26632690429688,
+          "batch_size": 64
+        },
+        {
+          "attempts": 6144,
+          "loss": 170.38218688964844,
+          "batch_size": 64
+        },
+        {
+          "attempts": 6208,
+          "loss": 237.2088165283203,
+          "batch_size": 64
+        },
+        {
+          "attempts": 6272,
+          "loss": 261.53173828125,
+          "batch_size": 64
+        },
+        {
+          "attempts": 6336,
+          "loss": 214.62001037597656,
+          "batch_size": 64
+        },
+        {
+          "attempts": 6400,
+          "loss": 212.6915283203125,
+          "batch_size": 64
+        },
+        {
+          "attempts": 6464,
+          "loss": 243.51698303222656,
+          "batch_size": 64
+        },
+        {
+          "attempts": 6528,
+          "loss": 229.0754852294922,
+          "batch_size": 64
+        },
+        {
+          "attempts": 6592,
+          "loss": 213.08241271972656,
+          "batch_size": 64
+        },
+        {
+          "attempts": 6656,
+          "loss": 153.67881774902344,
+          "batch_size": 64
+        },
+        {
+          "attempts": 6720,
+          "loss": 169.14149475097656,
+          "batch_size": 64
+        },
+        {
+          "attempts": 6784,
+          "loss": 167.5294189453125,
+          "batch_size": 64
+        },
+        {
+          "attempts": 6848,
+          "loss": 166.11569213867188,
+          "batch_size": 64
+        },
+        {
+          "attempts": 6912,
+          "loss": 185.79212951660156,
+          "batch_size": 64
+        },
+        {
+          "attempts": 6976,
+          "loss": 211.09906005859375,
+          "batch_size": 64
+        },
+        {
+          "attempts": 7040,
+          "loss": 169.6194610595703,
+          "batch_size": 64
+        },
+        {
+          "attempts": 7104,
+          "loss": 177.26089477539062,
+          "batch_size": 64
+        },
+        {
+          "attempts": 7168,
+          "loss": 215.2291259765625,
+          "batch_size": 64
+        },
+        {
+          "attempts": 7232,
+          "loss": 176.43971252441406,
+          "batch_size": 64
+        },
+        {
+          "attempts": 7296,
+          "loss": 159.471923828125,
+          "batch_size": 64
+        },
+        {
+          "attempts": 7360,
+          "loss": 171.54212951660156,
+          "batch_size": 64
+        },
+        {
+          "attempts": 7424,
+          "loss": 130.162841796875,
+          "batch_size": 64
+        },
+        {
+          "attempts": 7488,
+          "loss": 137.74774169921875,
+          "batch_size": 64
+        },
+        {
+          "attempts": 7552,
+          "loss": 158.74122619628906,
+          "batch_size": 64
+        },
+        {
+          "attempts": 7616,
+          "loss": 137.6536102294922,
+          "batch_size": 64
+        },
+        {
+          "attempts": 7680,
+          "loss": 117.6689453125,
+          "batch_size": 64
+        },
+        {
+          "attempts": 7744,
+          "loss": 193.9449920654297,
+          "batch_size": 64
+        },
+        {
+          "attempts": 7808,
+          "loss": 135.617431640625,
+          "batch_size": 64
+        },
+        {
+          "attempts": 7872,
+          "loss": 143.3636474609375,
+          "batch_size": 64
+        },
+        {
+          "attempts": 7936,
+          "loss": 134.2099609375,
+          "batch_size": 64
+        },
+        {
+          "attempts": 8000,
+          "loss": 136.67303466796875,
+          "batch_size": 64
+        },
+        {
+          "attempts": 8064,
+          "loss": 123.89392852783203,
+          "batch_size": 64
+        },
+        {
+          "attempts": 8128,
+          "loss": 117.45167541503906,
+          "batch_size": 64
+        },
+        {
+          "attempts": 8192,
+          "loss": 118.65121459960938,
+          "batch_size": 64
+        },
+        {
+          "attempts": 8256,
+          "loss": 123.14900970458984,
+          "batch_size": 64
+        },
+        {
+          "attempts": 8320,
+          "loss": 120.07971954345703,
+          "batch_size": 64
+        },
+        {
+          "attempts": 8384,
+          "loss": 121.86114501953125,
+          "batch_size": 64
+        },
+        {
+          "attempts": 8448,
+          "loss": 122.51972961425781,
+          "batch_size": 64
+        },
+        {
+          "attempts": 8512,
+          "loss": 97.80352783203125,
+          "batch_size": 64
+        },
+        {
+          "attempts": 8576,
+          "loss": 94.95781707763672,
+          "batch_size": 64
+        },
+        {
+          "attempts": 8640,
+          "loss": 106.7006607055664,
+          "batch_size": 64
+        },
+        {
+          "attempts": 8704,
+          "loss": 108.45782470703125,
+          "batch_size": 64
+        },
+        {
+          "attempts": 8768,
+          "loss": 102.79913330078125,
+          "batch_size": 64
+        },
+        {
+          "attempts": 8832,
+          "loss": 117.4211196899414,
+          "batch_size": 64
+        },
+        {
+          "attempts": 8896,
+          "loss": 103.6454849243164,
+          "batch_size": 64
+        },
+        {
+          "attempts": 8960,
+          "loss": 79.675537109375,
+          "batch_size": 64
+        },
+        {
+          "attempts": 9024,
+          "loss": 79.87640380859375,
+          "batch_size": 64
+        },
+        {
+          "attempts": 9088,
+          "loss": 83.49454498291016,
+          "batch_size": 64
+        },
+        {
+          "attempts": 9152,
+          "loss": 83.34086608886719,
+          "batch_size": 64
+        },
+        {
+          "attempts": 9216,
+          "loss": 56.824161529541016,
+          "batch_size": 64
+        },
+        {
+          "attempts": 9280,
+          "loss": 68.93569946289062,
+          "batch_size": 64
+        },
+        {
+          "attempts": 9344,
+          "loss": 72.44210052490234,
+          "batch_size": 64
+        },
+        {
+          "attempts": 9408,
+          "loss": 70.39459991455078,
+          "batch_size": 64
+        },
+        {
+          "attempts": 9472,
+          "loss": 83.6502456665039,
+          "batch_size": 64
+        },
+        {
+          "attempts": 9536,
+          "loss": 65.36160278320312,
+          "batch_size": 64
+        },
+        {
+          "attempts": 9600,
+          "loss": 76.1904525756836,
+          "batch_size": 64
+        },
+        {
+          "attempts": 9664,
+          "loss": 75.42200469970703,
+          "batch_size": 64
+        },
+        {
+          "attempts": 9728,
+          "loss": 69.56682586669922,
+          "batch_size": 64
+        },
+        {
+          "attempts": 9792,
+          "loss": 49.715782165527344,
+          "batch_size": 64
+        },
+        {
+          "attempts": 9856,
+          "loss": 51.781490325927734,
+          "batch_size": 64
+        },
+        {
+          "attempts": 9920,
+          "loss": 57.37567138671875,
+          "batch_size": 64
+        },
+        {
+          "attempts": 9984,
+          "loss": 59.14113998413086,
+          "batch_size": 64
+        }
+      ],
+      "replay": [],
+      "gpu": "NVIDIA A100-SXM4-80GB",
+      "continuation_seconds": 936.9370266636834
+    },
+    "origin": {
+      "source": "checkpoints/extensions/csi1000/M4/resume.pt",
+      "source_attempts": 1000,
+      "source_checkpoint_sha256": "3fc764ea88254c31b3c3d24fc00816a9d721673382f47eedf3ae9e75f08225aa",
+      "source_policy_sha256": "78c37fb1bf43bcf65dff86d4fd0f2b211ac578fbf9375e064c2c892347dc801c",
+      "source_pool_sha256": "f6a855b4949140700a68a0653879ce2519015855237f8c8d1a79ce8749ce377b",
+      "source_elapsed_seconds": 114.98960028961301,
+      "schedule": "Continue with 1 - completed_attempts / 10000 after the original 1000 attempts",
+      "first_ssl_weight": 0.9,
+      "first_novelty_weight": 0.27
+    },
+    "delta_rankic": 0.0004263147711753845,
+    "relative_rankic_change": 0.005377207552843828
+  },
+  "M5": {
+    "history": [
+      {
+        "attempts": 1000,
+        "rankic": 0.07033032178878784
+      },
+      {
+        "attempts": 2000,
+        "rankic": 0.07033032178878784
+      },
+      {
+        "attempts": 5000,
+        "rankic": 0.08559692651033401
+      },
+      {
+        "attempts": 7500,
+        "rankic": 0.08672221750020981
+      },
+      {
+        "attempts": 10000,
+        "rankic": 0.08362260460853577
+      }
+    ],
+    "validation": {
+      "ic": 0.03718441352248192,
+      "ic_std": 0.13506154716014862,
+      "icir": 0.27531458290190225,
+      "ric": 0.08362260460853577,
+      "ric_std": 0.14638227224349976,
+      "ricir": 0.5712618292291135,
+      "ret": 0.09455144789535552,
+      "ret_std": 0.0019164400873705745,
+      "retir": 0.6637267613872961,
+      "ret_sharpe": 10.536335945129395,
+      "ret_mdd": 0.022155676037073135
+    },
+    "change_since_source": 0.013292282819747925,
+    "mining": {
+      "attempts": 10000,
+      "elapsed_seconds": 1476.5111468406394,
+      "gpu_hours": 0.410141985233511,
+      "updates": 156,
+      "evaluated": 3138,
+      "valid": 2919,
+      "unique": 2387,
+      "unique_syntax": 2899,
+      "pool_size": 50,
+      "losses": [
+        {
+          "attempts": 64,
+          "loss": 3232.4306640625,
+          "batch_size": 32
+        },
+        {
+          "attempts": 128,
+          "loss": 3439.47998046875,
+          "batch_size": 32
+        },
+        {
+          "attempts": 192,
+          "loss": 3002.356689453125,
+          "batch_size": 32
+        },
+        {
+          "attempts": 256,
+          "loss": 3156.64697265625,
+          "batch_size": 32
+        },
+        {
+          "attempts": 320,
+          "loss": 3251.03271484375,
+          "batch_size": 32
+        },
+        {
+          "attempts": 384,
+          "loss": 3267.750244140625,
+          "batch_size": 32
+        },
+        {
+          "attempts": 448,
+          "loss": 3195.21337890625,
+          "batch_size": 32
+        },
+        {
+          "attempts": 512,
+          "loss": 3271.7353515625,
+          "batch_size": 32
+        },
+        {
+          "attempts": 576,
+          "loss": 3394.353759765625,
+          "batch_size": 32
+        },
+        {
+          "attempts": 640,
+          "loss": 3056.3798828125,
+          "batch_size": 32
+        },
+        {
+          "attempts": 704,
+          "loss": 3292.343994140625,
+          "batch_size": 32
+        },
+        {
+          "attempts": 768,
+          "loss": 3325.3671875,
+          "batch_size": 32
+        },
+        {
+          "attempts": 832,
+          "loss": 2941.507568359375,
+          "batch_size": 32
+        },
+        {
+          "attempts": 896,
+          "loss": 3125.22705078125,
+          "batch_size": 32
+        },
+        {
+          "attempts": 960,
+          "loss": 3387.52783203125,
+          "batch_size": 32
+        },
+        {
+          "attempts": 1024,
+          "loss": 3121.091064453125,
+          "batch_size": 32
+        },
+        {
+          "attempts": 1088,
+          "loss": 2841.693359375,
+          "batch_size": 32
+        },
+        {
+          "attempts": 1152,
+          "loss": 2930.91064453125,
+          "batch_size": 32
+        },
+        {
+          "attempts": 1216,
+          "loss": 3032.293701171875,
+          "batch_size": 32
+        },
+        {
+          "attempts": 1280,
+          "loss": 3112.671630859375,
+          "batch_size": 32
+        },
+        {
+          "attempts": 1344,
+          "loss": 2916.03173828125,
+          "batch_size": 32
+        },
+        {
+          "attempts": 1408,
+          "loss": 3074.974609375,
+          "batch_size": 32
+        },
+        {
+          "attempts": 1472,
+          "loss": 2787.149658203125,
+          "batch_size": 32
+        },
+        {
+          "attempts": 1536,
+          "loss": 2971.00244140625,
+          "batch_size": 32
+        },
+        {
+          "attempts": 1600,
+          "loss": 2869.160888671875,
+          "batch_size": 32
+        },
+        {
+          "attempts": 1664,
+          "loss": 3060.588134765625,
+          "batch_size": 32
+        },
+        {
+          "attempts": 1728,
+          "loss": 2908.92138671875,
+          "batch_size": 32
+        },
+        {
+          "attempts": 1792,
+          "loss": 2757.260009765625,
+          "batch_size": 32
+        },
+        {
+          "attempts": 1856,
+          "loss": 2977.890380859375,
+          "batch_size": 32
+        },
+        {
+          "attempts": 1920,
+          "loss": 2644.8662109375,
+          "batch_size": 32
+        },
+        {
+          "attempts": 1984,
+          "loss": 2888.70361328125,
+          "batch_size": 32
+        },
+        {
+          "attempts": 2048,
+          "loss": 2745.45166015625,
+          "batch_size": 32
+        },
+        {
+          "attempts": 2112,
+          "loss": 2485.386962890625,
+          "batch_size": 32
+        },
+        {
+          "attempts": 2176,
+          "loss": 2658.565673828125,
+          "batch_size": 32
+        },
+        {
+          "attempts": 2240,
+          "loss": 2687.0361328125,
+          "batch_size": 32
+        },
+        {
+          "attempts": 2304,
+          "loss": 2473.1943359375,
+          "batch_size": 32
+        },
+        {
+          "attempts": 2368,
+          "loss": 2553.970947265625,
+          "batch_size": 32
+        },
+        {
+          "attempts": 2432,
+          "loss": 2631.140869140625,
+          "batch_size": 32
+        },
+        {
+          "attempts": 2496,
+          "loss": 2663.96728515625,
+          "batch_size": 32
+        },
+        {
+          "attempts": 2560,
+          "loss": 2650.2919921875,
+          "batch_size": 32
+        },
+        {
+          "attempts": 2624,
+          "loss": 2519.024169921875,
+          "batch_size": 32
+        },
+        {
+          "attempts": 2688,
+          "loss": 2606.47509765625,
+          "batch_size": 32
+        },
+        {
+          "attempts": 2752,
+          "loss": 2465.84619140625,
+          "batch_size": 32
+        },
+        {
+          "attempts": 2816,
+          "loss": 2186.229736328125,
+          "batch_size": 32
+        },
+        {
+          "attempts": 2880,
+          "loss": 2562.08349609375,
+          "batch_size": 32
+        },
+        {
+          "attempts": 2944,
+          "loss": 2605.419677734375,
+          "batch_size": 32
+        },
+        {
+          "attempts": 3008,
+          "loss": 2458.77880859375,
+          "batch_size": 32
+        },
+        {
+          "attempts": 3072,
+          "loss": 2380.793212890625,
+          "batch_size": 32
+        },
+        {
+          "attempts": 3136,
+          "loss": 2390.53271484375,
+          "batch_size": 32
+        },
+        {
+          "attempts": 3200,
+          "loss": 2314.74951171875,
+          "batch_size": 32
+        },
+        {
+          "attempts": 3264,
+          "loss": 2278.767578125,
+          "batch_size": 32
+        },
+        {
+          "attempts": 3328,
+          "loss": 2411.0859375,
+          "batch_size": 32
+        },
+        {
+          "attempts": 3392,
+          "loss": 2107.972900390625,
+          "batch_size": 32
+        },
+        {
+          "attempts": 3456,
+          "loss": 2336.079345703125,
+          "batch_size": 32
+        },
+        {
+          "attempts": 3520,
+          "loss": 2170.879638671875,
+          "batch_size": 32
+        },
+        {
+          "attempts": 3584,
+          "loss": 2117.434326171875,
+          "batch_size": 32
+        },
+        {
+          "attempts": 3648,
+          "loss": 2309.638916015625,
+          "batch_size": 32
+        },
+        {
+          "attempts": 3712,
+          "loss": 2170.655517578125,
+          "batch_size": 32
+        },
+        {
+          "attempts": 3776,
+          "loss": 2179.85595703125,
+          "batch_size": 32
+        },
+        {
+          "attempts": 3840,
+          "loss": 2168.999755859375,
+          "batch_size": 32
+        },
+        {
+          "attempts": 3904,
+          "loss": 1987.691650390625,
+          "batch_size": 32
+        },
+        {
+          "attempts": 3968,
+          "loss": 2294.778564453125,
+          "batch_size": 32
+        },
+        {
+          "attempts": 4032,
+          "loss": 2161.222412109375,
+          "batch_size": 32
+        },
+        {
+          "attempts": 4096,
+          "loss": 2192.989990234375,
+          "batch_size": 32
+        },
+        {
+          "attempts": 4160,
+          "loss": 2189.91455078125,
+          "batch_size": 32
+        },
+        {
+          "attempts": 4224,
+          "loss": 1946.7786865234375,
+          "batch_size": 32
+        },
+        {
+          "attempts": 4288,
+          "loss": 2227.169189453125,
+          "batch_size": 32
+        },
+        {
+          "attempts": 4352,
+          "loss": 2005.011474609375,
+          "batch_size": 32
+        },
+        {
+          "attempts": 4416,
+          "loss": 1971.1724853515625,
+          "batch_size": 32
+        },
+        {
+          "attempts": 4480,
+          "loss": 1918.8851318359375,
+          "batch_size": 32
+        },
+        {
+          "attempts": 4544,
+          "loss": 1764.2003173828125,
+          "batch_size": 32
+        },
+        {
+          "attempts": 4608,
+          "loss": 2066.204345703125,
+          "batch_size": 32
+        },
+        {
+          "attempts": 4672,
+          "loss": 2094.8095703125,
+          "batch_size": 32
+        },
+        {
+          "attempts": 4736,
+          "loss": 1985.3885498046875,
+          "batch_size": 32
+        },
+        {
+          "attempts": 4800,
+          "loss": 1943.9677734375,
+          "batch_size": 32
+        },
+        {
+          "attempts": 4864,
+          "loss": 1778.4742431640625,
+          "batch_size": 32
+        },
+        {
+          "attempts": 4928,
+          "loss": 2005.6304931640625,
+          "batch_size": 32
+        },
+        {
+          "attempts": 4992,
+          "loss": 2226.812744140625,
+          "batch_size": 32
+        },
+        {
+          "attempts": 5056,
+          "loss": 1771.0728759765625,
+          "batch_size": 32
+        },
+        {
+          "attempts": 5120,
+          "loss": 1849.611083984375,
+          "batch_size": 32
+        },
+        {
+          "attempts": 5184,
+          "loss": 1795.673828125,
+          "batch_size": 32
+        },
+        {
+          "attempts": 5248,
+          "loss": 1879.548095703125,
+          "batch_size": 32
+        },
+        {
+          "attempts": 5312,
+          "loss": 1923.0145263671875,
+          "batch_size": 32
+        },
+        {
+          "attempts": 5376,
+          "loss": 1998.2481689453125,
+          "batch_size": 32
+        },
+        {
+          "attempts": 5440,
+          "loss": 1952.1190185546875,
+          "batch_size": 32
+        },
+        {
+          "attempts": 5504,
+          "loss": 1961.927001953125,
+          "batch_size": 32
+        },
+        {
+          "attempts": 5568,
+          "loss": 1903.6572265625,
+          "batch_size": 32
+        },
+        {
+          "attempts": 5632,
+          "loss": 1709.6396484375,
+          "batch_size": 32
+        },
+        {
+          "attempts": 5696,
+          "loss": 1754.2259521484375,
+          "batch_size": 32
+        },
+        {
+          "attempts": 5760,
+          "loss": 1863.3948974609375,
+          "batch_size": 32
+        },
+        {
+          "attempts": 5824,
+          "loss": 1860.7056884765625,
+          "batch_size": 32
+        },
+        {
+          "attempts": 5888,
+          "loss": 1744.35302734375,
+          "batch_size": 32
+        },
+        {
+          "attempts": 5952,
+          "loss": 1792.573486328125,
+          "batch_size": 32
+        },
+        {
+          "attempts": 6016,
+          "loss": 1705.4468994140625,
+          "batch_size": 32
+        },
+        {
+          "attempts": 6080,
+          "loss": 1839.527099609375,
+          "batch_size": 32
+        },
+        {
+          "attempts": 6144,
+          "loss": 1874.3043212890625,
+          "batch_size": 32
+        },
+        {
+          "attempts": 6208,
+          "loss": 1869.171875,
+          "batch_size": 32
+        },
+        {
+          "attempts": 6272,
+          "loss": 1730.3636474609375,
+          "batch_size": 32
+        },
+        {
+          "attempts": 6336,
+          "loss": 1811.85693359375,
+          "batch_size": 32
+        },
+        {
+          "attempts": 6400,
+          "loss": 1726.498291015625,
+          "batch_size": 32
+        },
+        {
+          "attempts": 6464,
+          "loss": 1607.2506103515625,
+          "batch_size": 32
+        },
+        {
+          "attempts": 6528,
+          "loss": 1651.8046875,
+          "batch_size": 32
+        },
+        {
+          "attempts": 6592,
+          "loss": 1750.7137451171875,
+          "batch_size": 32
+        },
+        {
+          "attempts": 6656,
+          "loss": 1818.8563232421875,
+          "batch_size": 32
+        },
+        {
+          "attempts": 6720,
+          "loss": 1684.62548828125,
+          "batch_size": 32
+        },
+        {
+          "attempts": 6784,
+          "loss": 1691.5982666015625,
+          "batch_size": 32
+        },
+        {
+          "attempts": 6848,
+          "loss": 1736.42724609375,
+          "batch_size": 32
+        },
+        {
+          "attempts": 6912,
+          "loss": 1669.654541015625,
+          "batch_size": 32
+        },
+        {
+          "attempts": 6976,
+          "loss": 1626.1341552734375,
+          "batch_size": 32
+        },
+        {
+          "attempts": 7040,
+          "loss": 1499.04443359375,
+          "batch_size": 32
+        },
+        {
+          "attempts": 7104,
+          "loss": 1490.9979248046875,
+          "batch_size": 32
+        },
+        {
+          "attempts": 7168,
+          "loss": 1577.315185546875,
+          "batch_size": 32
+        },
+        {
+          "attempts": 7232,
+          "loss": 1434.3643798828125,
+          "batch_size": 32
+        },
+        {
+          "attempts": 7296,
+          "loss": 1466.5528564453125,
+          "batch_size": 32
+        },
+        {
+          "attempts": 7360,
+          "loss": 1649.0487060546875,
+          "batch_size": 32
+        },
+        {
+          "attempts": 7424,
+          "loss": 1673.5572509765625,
+          "batch_size": 32
+        },
+        {
+          "attempts": 7488,
+          "loss": 1449.98046875,
+          "batch_size": 32
+        },
+        {
+          "attempts": 7552,
+          "loss": 1482.6416015625,
+          "batch_size": 32
+        },
+        {
+          "attempts": 7616,
+          "loss": 1503.080078125,
+          "batch_size": 32
+        },
+        {
+          "attempts": 7680,
+          "loss": 1401.947021484375,
+          "batch_size": 32
+        },
+        {
+          "attempts": 7744,
+          "loss": 1577.0814208984375,
+          "batch_size": 32
+        },
+        {
+          "attempts": 7808,
+          "loss": 1498.570556640625,
+          "batch_size": 32
+        },
+        {
+          "attempts": 7872,
+          "loss": 1619.017822265625,
+          "batch_size": 32
+        },
+        {
+          "attempts": 7936,
+          "loss": 1407.099365234375,
+          "batch_size": 32
+        },
+        {
+          "attempts": 8000,
+          "loss": 1418.471923828125,
+          "batch_size": 32
+        },
+        {
+          "attempts": 8064,
+          "loss": 1512.51708984375,
+          "batch_size": 32
+        },
+        {
+          "attempts": 8128,
+          "loss": 1432.75927734375,
+          "batch_size": 32
+        },
+        {
+          "attempts": 8192,
+          "loss": 1298.6495361328125,
+          "batch_size": 32
+        },
+        {
+          "attempts": 8256,
+          "loss": 1505.7613525390625,
+          "batch_size": 32
+        },
+        {
+          "attempts": 8320,
+          "loss": 1285.027099609375,
+          "batch_size": 32
+        },
+        {
+          "attempts": 8384,
+          "loss": 1441.9342041015625,
+          "batch_size": 32
+        },
+        {
+          "attempts": 8448,
+          "loss": 1306.75341796875,
+          "batch_size": 32
+        },
+        {
+          "attempts": 8512,
+          "loss": 1370.084228515625,
+          "batch_size": 32
+        },
+        {
+          "attempts": 8576,
+          "loss": 1268.19189453125,
+          "batch_size": 32
+        },
+        {
+          "attempts": 8640,
+          "loss": 1348.5645751953125,
+          "batch_size": 32
+        },
+        {
+          "attempts": 8704,
+          "loss": 1264.794921875,
+          "batch_size": 32
+        },
+        {
+          "attempts": 8768,
+          "loss": 1325.5050048828125,
+          "batch_size": 32
+        },
+        {
+          "attempts": 8832,
+          "loss": 1276.3868408203125,
+          "batch_size": 32
+        },
+        {
+          "attempts": 8896,
+          "loss": 1334.94189453125,
+          "batch_size": 32
+        },
+        {
+          "attempts": 8960,
+          "loss": 1431.3756103515625,
+          "batch_size": 32
+        },
+        {
+          "attempts": 9024,
+          "loss": 1349.0164794921875,
+          "batch_size": 32
+        },
+        {
+          "attempts": 9088,
+          "loss": 1317.13916015625,
+          "batch_size": 32
+        },
+        {
+          "attempts": 9152,
+          "loss": 1245.10888671875,
+          "batch_size": 32
+        },
+        {
+          "attempts": 9216,
+          "loss": 1292.6239013671875,
+          "batch_size": 32
+        },
+        {
+          "attempts": 9280,
+          "loss": 1288.6976318359375,
+          "batch_size": 32
+        },
+        {
+          "attempts": 9344,
+          "loss": 1177.211669921875,
+          "batch_size": 32
+        },
+        {
+          "attempts": 9408,
+          "loss": 1194.439208984375,
+          "batch_size": 32
+        },
+        {
+          "attempts": 9472,
+          "loss": 1224.3287353515625,
+          "batch_size": 32
+        },
+        {
+          "attempts": 9536,
+          "loss": 1125.8714599609375,
+          "batch_size": 32
+        },
+        {
+          "attempts": 9600,
+          "loss": 1207.950439453125,
+          "batch_size": 32
+        },
+        {
+          "attempts": 9664,
+          "loss": 1230.031494140625,
+          "batch_size": 32
+        },
+        {
+          "attempts": 9728,
+          "loss": 1252.9466552734375,
+          "batch_size": 32
+        },
+        {
+          "attempts": 9792,
+          "loss": 1286.666015625,
+          "batch_size": 32
+        },
+        {
+          "attempts": 9856,
+          "loss": 1155.02099609375,
+          "batch_size": 32
+        },
+        {
+          "attempts": 9920,
+          "loss": 1127.600830078125,
+          "batch_size": 32
+        },
+        {
+          "attempts": 9984,
+          "loss": 1231.79052734375,
+          "batch_size": 32
+        }
+      ],
+      "replay": [],
+      "gpu": "NVIDIA A100-SXM4-80GB",
+      "continuation_seconds": 1327.58381038066
+    },
+    "origin": {
+      "source": "checkpoints/extensions/csi1000/M5/resume.pt",
+      "source_attempts": 1000,
+      "source_checkpoint_sha256": "8965b238c4e2fec9e7761a6fa94c184574e181dd993148c9a8085efc082e0c83",
+      "source_policy_sha256": "4dbb7a92431a17419f27232340f97a8cf922927b04065e50fb5634fa242dac9c",
+      "source_pool_sha256": "891b343d12356271b4f2a51992f26f93bbc9b834eaac6f8e371304a2f363f286",
+      "source_elapsed_seconds": 148.92733645997941,
+      "schedule": "Continue with 1 - completed_attempts / 10000 after the original 1000 attempts",
+      "first_ssl_weight": 0.9,
+      "first_novelty_weight": 0.27
+    },
+    "delta_rankic": 0.004340790212154388,
+    "relative_rankic_change": 0.05475139847899991
+  }
+}

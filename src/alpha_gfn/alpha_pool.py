@@ -1,3 +1,4 @@
+from dataclasses import dataclass
 from typing import List, Optional, Tuple
 import numpy as np
 import torch
@@ -5,7 +6,16 @@ import torch.nn.functional as F
 from torch import Tensor
 from alphagen.models.alpha_pool import AlphaPool, AlphaPoolBase
 from alphagen.data.expression import Expression
+from alphagen.utils.correlation import batch_pearsonr
 from alphagen_qlib.stock_data import StockData
+from .interaction import normalized
+
+
+@dataclass
+class Candidate:
+    value: Tensor
+    daily_ic: Tensor
+    ic: float
 
 
 class AlphaPoolGFN(AlphaPool):
@@ -16,45 +26,73 @@ class AlphaPoolGFN(AlphaPool):
         target: Expression,
         ic_mut_threshold: float = 0.3,
         ssl_k: int = 3,
-        ssl_tau: float = 0.1
+        ssl_tau: float = 0.1,
+        purge_days: int = 0,
     ):
         super().__init__(capacity, stock_data, target)
+        self.period = slice(0, 1 - purge_days)
+        self.target = self.target[:self.target.shape[0] - purge_days].nan_to_num(
+            nan=0.0, posinf=0.0, neginf=0.0
+        )
         self.ic_mut_threshold = ic_mut_threshold
         self.ssl_k = ssl_k  # K for k-nearest neighbors
         self.ssl_tau = ssl_tau  # Temperature parameter for similarity weight
         # Initialize embeddings storage with the same structure as other factor properties
         self.embeddings: List[Optional[Tensor]] = [None for _ in range(capacity + 1)]
 
+    def evaluate_candidate(self, expr: Expression) -> Optional[Candidate]:
+        self.eval_cnt += 1
+        raw = expr.evaluate(self.data, self.period)
+        finite = raw.isfinite()
+        varies = raw.masked_fill(~finite, -torch.inf).amax(1) > raw.masked_fill(~finite, torch.inf).amin(1)
+        value = normalized(raw).masked_fill_(~varies[:, None], 0.0)
+        if not value.any():
+            return None
+        daily_ic = batch_pearsonr(value, self.target)
+        return Candidate(value, daily_ic, daily_ic.mean().item())
+
+    def correlations(self, value: Tensor) -> np.ndarray:
+        return np.array([
+            batch_pearsonr(value, existing).mean().item()
+            for existing in self.values[:self.size]
+        ])
+
+    def duplicate(self, expr: Expression, max_correlation: float) -> bool:
+        return float(max_correlation) > 0.99 or any(str(expr) == str(f) for f in self.exprs[:self.size])
+
+    def admit(self, expr: Expression, candidate: Candidate, mutual: np.ndarray,
+              embedding: Optional[Tensor]) -> bool:
+        if np.abs(mutual).max(initial=0.0) > self.ic_mut_threshold:
+            return False
+        quality = abs(candidate.ic)
+        if self.size == self.capacity and quality <= self.single_ics[:self.size].min():
+            return False
+        self._add_factor(expr, candidate.value, quality, np.abs(mutual), embedding)
+        self._pop()
+        return True
+
     def try_new_expr(self, expr: Expression, embedding: Optional[Tensor] = None) -> Tuple[float, float]:
-        value = self._normalize_by_day(expr.evaluate(self.data))
-        ic_ret, ic_mut = self._calc_ics(value, ic_mut_threshold=0.99)
-        if ic_ret is None or ic_mut is None:
-            return 0.0, 1.0
-        ic_ret = np.abs(ic_ret)
-        ic_mut = np.abs(ic_mut)
-        
-        # Check if we should add this factor to the pool
-        if self.size < self.capacity:
-            # Pool not full, add directly if correlation constraint is satisfied
-            if ic_mut.size == 0 or np.max(ic_mut) <= self.ic_mut_threshold:
-                self._add_factor(expr, value, ic_ret, ic_mut, embedding)
-                print(f"[Pool Add] {expr}")
-        else:
-            # Pool is full, check if this factor is better than the worst one
-            min_ic_idx = np.argmin(self.single_ics[:self.size])
-            min_ic = self.single_ics[min_ic_idx]
-            
-            if ic_ret > min_ic and (ic_mut.size == 0 or np.max(ic_mut) <= self.ic_mut_threshold):
-                # Add the new factor first (this will make size = capacity + 1)
-                self._add_factor(expr, value, ic_ret, ic_mut, embedding)
-                print(f"[Pool Add] {expr}")
-                # Then remove the worst factor using _pop
-                print(f"[Pool Pop] {self.exprs[np.argmin(self.single_ics[:self.size])]}")
-                self._pop()
-            else:
-                print(f"[Pool Reject] {expr}")
-        
-        return ic_ret, (1 - np.max(ic_mut)) if ic_mut.size > 0 else 1.0
+        candidate = self.evaluate_candidate(expr)
+        quality, novelty, _ = self._score_and_admit(expr, candidate, embedding)
+        return quality, novelty
+
+    def _score_and_admit(self, expr, candidate, embedding):
+        if candidate is None:
+            return 0.0, 0.0, False
+        mutual = self.correlations(candidate.value)
+        most_similar = np.abs(mutual).max(initial=0.0)
+        if self.duplicate(expr, most_similar):
+            return 0.0, 0.0, False
+        full = self.size == self.capacity
+        evicted = self.exprs[np.argmin(self.single_ics[:self.size])] if full else None
+        admitted = self.admit(expr, candidate, mutual, embedding)
+        if admitted:
+            print(f"[Pool Add] {expr}")
+            if evicted is not None:
+                print(f"[Pool Pop] {evicted}")
+        elif full:
+            print(f"[Pool Reject] {expr}")
+        return abs(candidate.ic), max(0.0, 1 - most_similar), admitted
     
     def _add_factor(
         self,
@@ -217,7 +255,8 @@ class AlphaPoolGFN(AlphaPool):
         
         return total_loss
     
-    def compute_ssl_reward(self, expr: Expression, embedding: Optional[Tensor] = None) -> float:
+    def compute_ssl_reward(self, expr: Expression, embedding: Optional[Tensor] = None,
+                           value: Optional[Tensor] = None) -> float:
         """
         Compute SSL (Self-Supervised Learning) reward based on structural consistency
         
@@ -257,7 +296,7 @@ class AlphaPoolGFN(AlphaPool):
             return 0.0
         
         # Get normalized factor values
-        query_value = self._normalize_by_day(expr.evaluate(self.data))
+        query_value = normalized(expr.evaluate(self.data, self.period)) if value is None else value
         
         # Compute consistency loss
         consistency_loss = self._compute_consistency_loss(query_value, neighbor_indices, weights)
@@ -284,13 +323,14 @@ class AlphaPoolGFN(AlphaPool):
         # print(f"[SSL Debug] Expression: {expr}")
         
         # Get IC reward first
-        ic_reward, nov_reward = self.try_new_expr(expr, embedding)
+        candidate = self.evaluate_candidate(expr)
+        ic_reward, nov_reward, _ = self._score_and_admit(expr, candidate, embedding)
         # print(f"[SSL Debug] IC reward: {ic_reward:.6f}")
         
         # Get SSL reward
         ssl_reward = 0.0
-        if embedding is not None:
-            ssl_reward = self.compute_ssl_reward(expr, embedding)
+        if embedding is not None and candidate is not None:
+            ssl_reward = self.compute_ssl_reward(expr, embedding, candidate.value)
         else:
             # print(f"[SSL Debug] No embedding provided, SSL reward = 0.0")
             pass

@@ -1,0 +1,555 @@
+{
+  "archives": 110,
+  "rejected_in_archive": 48,
+  "evaluated": 80,
+  "pairs": 3160,
+  "train_positive_pairs": 962,
+  "validation_positive_selected": 0,
+  "label_days": 20,
+  "penalty": 0.0001,
+  "top_pairs": [
+    {
+      "f": "Rank($close)",
+      "g": "Mul(10.0,Div(Log($volume),5.0))",
+      "sources": [
+        [
+          "reject"
+        ],
+        [
+          "reject"
+        ]
+      ],
+      "fit_correlation": -0.4831780284253875,
+      "fit_weights": [
+        -0.16788135361800238,
+        -0.1841342695824506
+      ],
+      "training_ic": [
+        -0.07439707964658737,
+        -0.10176607966423035
+      ],
+      "training_delta_f": 0.007089767016964843,
+      "training_delta_g": 0.01389385472629645,
+      "training_delta_joint": 0.03989352390879097,
+      "training_interaction": 0.01890990216552968,
+      "validation_delta_joint": -0.029169284336228563,
+      "validation_interaction": -0.0206107664881785
+    },
+    {
+      "f": "Abs(Div(-10.0,Add($vwap,Add(Sign(Log(Pow(-0.01,$open))),10.0))))",
+      "g": "Mul(10.0,Div(Log($volume),5.0))",
+      "sources": [
+        [
+          "reject"
+        ],
+        [
+          "reject"
+        ]
+      ],
+      "fit_correlation": 0.4792538846386287,
+      "fit_weights": [
+        0.1739787092366955,
+        -0.1862486447067315
+      ],
+      "training_ic": [
+        0.07829777896404266,
+        -0.10176607966423035
+      ],
+      "training_delta_f": 0.007251758700215882,
+      "training_delta_g": 0.01389385472629645,
+      "training_delta_joint": 0.039731632525849436,
+      "training_interaction": 0.018586019099337103,
+      "validation_delta_joint": -0.030424458222396256,
+      "validation_interaction": -0.021874836306785328
+    },
+    {
+      "f": "Mul(0.01,Rank(SLog1p(Greater(Inv($high),Sub($volume,-30.0)))))",
+      "g": "Rank($close)",
+      "sources": [
+        [
+          "reject"
+        ],
+        [
+          "reject"
+        ]
+      ],
+      "fit_correlation": -0.508360047399103,
+      "fit_weights": [
+        -0.1717609915184054,
+        -0.16621103575687943
+      ],
+      "training_ic": [
+        -0.08907607197761536,
+        -0.07439707964658737
+      ],
+      "training_delta_f": 0.011478183464586067,
+      "training_delta_g": 0.007089767016964843,
+      "training_delta_joint": 0.03603976272566478,
+      "training_interaction": 0.01747181224411387,
+      "validation_delta_joint": -0.027823808894728685,
+      "validation_interaction": -0.021282012398070815
+    },
+    {
+      "f": "Abs(Div(-10.0,Add($vwap,Add(Sign(Log(Pow(-0.01,$open))),10.0))))",
+      "g": "Mul(0.01,Rank(SLog1p(Greater(Inv($high),Sub($volume,-30.0)))))",
+      "sources": [
+        [
+          "reject"
+        ],
+        [
+          "reject"
+        ]
+      ],
+      "fit_correlation": 0.4947808301799981,
+      "fit_weights": [
+        0.1692200218521912,
+        -0.17085043834482028
+      ],
+      "training_ic": [
+        0.07829777896404266,
+        -0.08907607197761536
+      ],
+      "training_delta_f": 0.007251758700215882,
+      "training_delta_g": 0.011478183464586067,
+      "training_delta_joint": 0.03562379523563375,
+      "training_interaction": 0.0168938530708318,
+      "validation_delta_joint": -0.027661384581329607,
+      "validation_interaction": -0.02112848401711087
+    },
+    {
+      "f": "$low",
+      "g": "Mul(10.0,Div(Log($volume),5.0))",
+      "sources": [
+        [
+          "add",
+          "checkpoint"
+        ],
+        [
+          "reject"
+        ]
+      ],
+      "fit_correlation": -0.44243723472626795,
+      "fit_weights": [
+        -0.1595095246129492,
+        -0.17305549749104193
+      ],
+      "training_ic": [
+        -0.07519293576478958,
+        -0.10176607966423035
+      ],
+      "training_delta_f": 0.006484044212893059,
+      "training_delta_g": 0.01389385472629645,
+      "training_delta_joint": 0.036145722884021736,
+      "training_interaction": 0.015767823944832227,
+      "validation_delta_joint": -0.026487048288516668,
+      "validation_interaction": -0.01813642584035402
+    },
+    {
+      "f": "Pow(2.0,Pow($volume,-0.5))",
+      "g": "Abs(Div(-10.0,Add($vwap,Add(Sign(Log(Pow(-0.01,$open))),10.0))))",
+      "sources": [
+        [
+          "reject"
+        ],
+        [
+          "reject"
+        ]
+      ],
+      "fit_correlation": -0.35831108747621104,
+      "fit_weights": [
+        0.1436553397959202,
+        0.13565395950870798
+      ],
+      "training_ic": [
+        0.09259006381034851,
+        0.07829777896404266
+      ],
+      "training_delta_f": 0.011780740791336064,
+      "training_delta_g": 0.007251758700215882,
+      "training_delta_joint": 0.0346264847742066,
+      "training_interaction": 0.015593985282654654,
+      "validation_delta_joint": -0.015909997808517762,
+      "validation_interaction": -0.00794657813158306
+    },
+    {
+      "f": "Div($close,-0.5)",
+      "g": "Mul(10.0,Div(Log($volume),5.0))",
+      "sources": [
+        [
+          "reject"
+        ],
+        [
+          "reject"
+        ]
+      ],
+      "fit_correlation": 0.43288544697418635,
+      "fit_weights": [
+        0.15874783405107673,
+        -0.1712126440908917
+      ],
+      "training_ic": [
+        0.07682003825902939,
+        -0.10176607966423035
+      ],
+      "training_delta_f": 0.00675832506673546,
+      "training_delta_g": 0.01389385472629645,
+      "training_delta_joint": 0.03612194720109996,
+      "training_interaction": 0.015469767408068047,
+      "validation_delta_joint": -0.026278594421176305,
+      "validation_interaction": -0.017834890505685763
+    },
+    {
+      "f": "Sub(2.0,Sub($close,0.5))",
+      "g": "Mul(10.0,Div(Log($volume),5.0))",
+      "sources": [
+        [
+          "reject"
+        ],
+        [
+          "reject"
+        ]
+      ],
+      "fit_correlation": 0.43288536075474493,
+      "fit_weights": [
+        0.15874780185478654,
+        -0.17121262087867745
+      ],
+      "training_ic": [
+        0.0768200233578682,
+        -0.10176607966423035
+      ],
+      "training_delta_f": 0.0067583242334610105,
+      "training_delta_g": 0.01389385472629645,
+      "training_delta_joint": 0.03612194182283657,
+      "training_interaction": 0.015469762863079106,
+      "validation_delta_joint": -0.026278585536789967,
+      "validation_interaction": -0.017834880622468186
+    },
+    {
+      "f": "Ref(Mul(-1.0,$low),10)",
+      "g": "Mul(10.0,Div(Log($volume),5.0))",
+      "sources": [
+        [
+          "reject"
+        ],
+        [
+          "reject"
+        ]
+      ],
+      "fit_correlation": 0.4425149635176405,
+      "fit_weights": [
+        0.13091477090060205,
+        -0.15862047933960416
+      ],
+      "training_ic": [
+        0.055878300219774246,
+        -0.10176607966423035
+      ],
+      "training_delta_f": 0.005271230738355781,
+      "training_delta_g": 0.01389385472629645,
+      "training_delta_joint": 0.034034573912893884,
+      "training_interaction": 0.014869488448241652,
+      "validation_delta_joint": -0.01835444511864992,
+      "validation_interaction": -0.011554273720779218
+    },
+    {
+      "f": "Pow(2.0,Pow($volume,-0.5))",
+      "g": "Rank($close)",
+      "sources": [
+        [
+          "reject"
+        ],
+        [
+          "reject"
+        ]
+      ],
+      "fit_correlation": 0.34725796717358254,
+      "fit_weights": [
+        0.1391327271684949,
+        -0.12677233660271314
+      ],
+      "training_ic": [
+        0.09259006381034851,
+        -0.07439707964658737
+      ],
+      "training_delta_f": 0.011780740791336064,
+      "training_delta_g": 0.007089767016964843,
+      "training_delta_joint": 0.033640222804009134,
+      "training_interaction": 0.014769714995708227,
+      "validation_delta_joint": -0.014588111749471722,
+      "validation_interaction": -0.006615796140097885
+    },
+    {
+      "f": "TsMax(Div(0.5,$open),20)",
+      "g": "Mul(10.0,Div(Log($volume),5.0))",
+      "sources": [
+        [
+          "reject"
+        ],
+        [
+          "reject"
+        ]
+      ],
+      "fit_correlation": 0.4756540438159481,
+      "fit_weights": [
+        0.1263274135870367,
+        -0.15905184418874685
+      ],
+      "training_ic": [
+        0.04285798594355583,
+        -0.10176607966423035
+      ],
+      "training_delta_f": 0.0036266506936730725,
+      "training_delta_g": 0.01389385472629645,
+      "training_delta_joint": 0.03183989664396958,
+      "training_interaction": 0.014319391224000055,
+      "validation_delta_joint": -0.018287640524610183,
+      "validation_interaction": -0.010895614254851305
+    },
+    {
+      "f": "$low",
+      "g": "Pow(2.0,Pow($volume,-0.5))",
+      "sources": [
+        [
+          "add",
+          "checkpoint"
+        ],
+        [
+          "reject"
+        ]
+      ],
+      "fit_correlation": 0.35101149285246075,
+      "fit_weights": [
+        -0.13178575905061435,
+        0.14100921602945288
+      ],
+      "training_ic": [
+        -0.07519293576478958,
+        0.09259006381034851
+      ],
+      "training_delta_f": 0.006484044212893059,
+      "training_delta_g": 0.011780740791336064,
+      "training_delta_joint": 0.0324300947577294,
+      "training_interaction": 0.014165309753500277,
+      "validation_delta_joint": -0.016119352515257646,
+      "validation_interaction": -0.008354932305771223
+    },
+    {
+      "f": "$low",
+      "g": "Mul(0.01,Rank(SLog1p(Greater(Inv($high),Sub($volume,-30.0)))))",
+      "sources": [
+        [
+          "add",
+          "checkpoint"
+        ],
+        [
+          "reject"
+        ]
+      ],
+      "fit_correlation": -0.44614969742645105,
+      "fit_weights": [
+        -0.15177543536779203,
+        -0.15448071790132942
+      ],
+      "training_ic": [
+        -0.07519293576478958,
+        -0.08907607197761536
+      ],
+      "training_delta_f": 0.006484044212893059,
+      "training_delta_g": 0.011478183464586067,
+      "training_delta_joint": 0.03210426560426827,
+      "training_interaction": 0.014142037926789142,
+      "validation_delta_joint": -0.022308958115816457,
+      "validation_interaction": -0.015975057019046
+    },
+    {
+      "f": "Pow(2.0,Pow($volume,-0.5))",
+      "g": "Div($close,-0.5)",
+      "sources": [
+        [
+          "reject"
+        ],
+        [
+          "reject"
+        ]
+      ],
+      "fit_correlation": -0.3421161949066995,
+      "fit_weights": [
+        0.13985391371841666,
+        0.13184249132625994
+      ],
+      "training_ic": [
+        0.09259006381034851,
+        0.07682003825902939
+      ],
+      "training_delta_f": 0.011780740791336064,
+      "training_delta_g": 0.00675832506673546,
+      "training_delta_joint": 0.032474340000006485,
+      "training_interaction": 0.013935274141934961,
+      "validation_delta_joint": -0.01613323848268533,
+      "validation_interaction": -0.008275736805871015
+    },
+    {
+      "f": "Pow(2.0,Pow($volume,-0.5))",
+      "g": "Sub(2.0,Sub($close,0.5))",
+      "sources": [
+        [
+          "reject"
+        ],
+        [
+          "reject"
+        ]
+      ],
+      "fit_correlation": -0.34211617417000867,
+      "fit_weights": [
+        0.13985391047171797,
+        0.13184248180706792
+      ],
+      "training_ic": [
+        0.09259006381034851,
+        0.0768200233578682
+      ],
+      "training_delta_f": 0.011780740791336064,
+      "training_delta_g": 0.0067583242334610105,
+      "training_delta_joint": 0.03247433742036987,
+      "training_interaction": 0.013935272395572795,
+      "validation_delta_joint": -0.01613323855871851,
+      "validation_interaction": -0.008275735883072954
+    },
+    {
+      "f": "Mul(0.01,Rank(SLog1p(Greater(Inv($high),Sub($volume,-30.0)))))",
+      "g": "Div($close,-0.5)",
+      "sources": [
+        [
+          "reject"
+        ],
+        [
+          "reject"
+        ]
+      ],
+      "fit_correlation": 0.4373567555027269,
+      "fit_weights": [
+        -0.15301964728119874,
+        0.15147116852004847
+      ],
+      "training_ic": [
+        -0.08907607197761536,
+        0.07682003825902939
+      ],
+      "training_delta_f": 0.011478183464586067,
+      "training_delta_g": 0.00675832506673546,
+      "training_delta_joint": 0.03213684308939446,
+      "training_interaction": 0.013900334558072935,
+      "validation_delta_joint": -0.02223694817355737,
+      "validation_interaction": -0.01580996560945902
+    },
+    {
+      "f": "Sub(2.0,Sub($close,0.5))",
+      "g": "Mul(0.01,Rank(SLog1p(Greater(Inv($high),Sub($volume,-30.0)))))",
+      "sources": [
+        [
+          "reject"
+        ],
+        [
+          "reject"
+        ]
+      ],
+      "fit_correlation": 0.4373567589882829,
+      "fit_weights": [
+        0.15147116337533867,
+        -0.1530196495507196
+      ],
+      "training_ic": [
+        0.0768200233578682,
+        -0.08907607197761536
+      ],
+      "training_delta_f": 0.0067583242334610105,
+      "training_delta_g": 0.011478183464586067,
+      "training_delta_joint": 0.03213684046862331,
+      "training_interaction": 0.01390033277057623,
+      "validation_delta_joint": -0.022236949356868152,
+      "validation_interaction": -0.015809965793938563
+    },
+    {
+      "f": "Ref(Mul(-1.0,$low),10)",
+      "g": "Mul(0.01,Rank(SLog1p(Greater(Inv($high),Sub($volume,-30.0)))))",
+      "sources": [
+        [
+          "reject"
+        ],
+        [
+          "reject"
+        ]
+      ],
+      "fit_correlation": 0.4518911262530091,
+      "fit_weights": [
+        0.12420433647015874,
+        -0.14114617051222042
+      ],
+      "training_ic": [
+        0.055878300219774246,
+        -0.08907607197761536
+      ],
+      "training_delta_f": 0.005271230738355781,
+      "training_delta_g": 0.011478183464586067,
+      "training_delta_joint": 0.03005129932488604,
+      "training_interaction": 0.01330188512194419,
+      "validation_delta_joint": -0.015134519960448678,
+      "validation_interaction": -0.010351069913970168
+    },
+    {
+      "f": "TsMax(Div(0.5,$open),20)",
+      "g": "Mul(0.01,Rank(SLog1p(Greater(Inv($high),Sub($volume,-30.0)))))",
+      "sources": [
+        [
+          "reject"
+        ],
+        [
+          "reject"
+        ]
+      ],
+      "fit_correlation": 0.49281246198791745,
+      "fit_weights": [
+        0.12057276336796972,
+        -0.14268284677428586
+      ],
+      "training_ic": [
+        0.04285798594355583,
+        -0.08907607197761536
+      ],
+      "training_delta_f": 0.0036266506936730725,
+      "training_delta_g": 0.011478183464586067,
+      "training_delta_joint": 0.027890909843638068,
+      "training_interaction": 0.012786075685378928,
+      "validation_delta_joint": -0.015980503156179715,
+      "validation_interaction": -0.01060519823781303
+    },
+    {
+      "f": "Pow(2.0,Pow($volume,-0.5))",
+      "g": "Ref(Mul(-1.0,$low),10)",
+      "sources": [
+        [
+          "reject"
+        ],
+        [
+          "reject"
+        ]
+      ],
+      "fit_correlation": -0.3389243596012727,
+      "fit_weights": [
+        0.1284258741749888,
+        0.1026980148315323
+      ],
+      "training_ic": [
+        0.09259006381034851,
+        0.055878300219774246
+      ],
+      "training_delta_f": 0.011780740791336064,
+      "training_delta_g": 0.005271230738355781,
+      "training_delta_joint": 0.029143497579993016,
+      "training_interaction": 0.012091526050301171,
+      "validation_delta_joint": -0.010503828753793965,
+      "validation_interaction": -0.004289859594599488
+    }
+  ]
+}

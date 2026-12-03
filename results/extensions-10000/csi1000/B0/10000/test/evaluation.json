@@ -1,0 +1,9 @@
+{
+  "pool_sha256": "db8ccf66cc84cfc69723f8632b7c57794330584794ce164fb5134a47cc804690",
+  "split": "test",
+  "start": "2022-01-04",
+  "end": "2024-12-31",
+  "forecast_days": 726,
+  "direct_fits": 0,
+  "elapsed_seconds": 6.596637464128435
+}

@@ -1,0 +1,60 @@
+{
+  "seed": 0,
+  "formula_budget": 1000,
+  "checkpoints": [
+    100,
+    250,
+    500,
+    750,
+    1000
+  ],
+  "update_freq": 64,
+  "pool_capacity": 50,
+  "encoder": "gnn",
+  "entropy_coef": 0.01,
+  "entropy_temperature": 1.0,
+  "mask_dropout_prob": 1.0,
+  "ssl_weight": 1.0,
+  "nov_weight": 0.3,
+  "label_days": 20,
+  "mining_end": "2016-12-31",
+  "combiner_train_end_year": 2020,
+  "threshold_ric": 0.015,
+  "threshold_ricir": 0.15,
+  "combiner_factors": 20,
+  "num_temporal_blocks": 3,
+  "gamma": 0.5,
+  "replay_buffer_capacity": 256,
+  "replay_fraction": 0.5,
+  "prioritized_replay_fraction": 0.5,
+  "span_ridge": 1e-05,
+  "pair_ridge": 0.0001,
+  "methods": {
+    "B0": "AlphaSAGE baseline",
+    "M1": "Quality-dependent rewards",
+    "M2": "Temporal stability",
+    "M3": "Formula trajectory replay",
+    "M4": "Whole-pool novelty",
+    "M5": "Interaction-directed pairs"
+  },
+  "markets": {
+    "csi1000": {
+      "provider": "cn-study",
+      "start": "2015-03-31"
+    },
+    "csi300": {
+      "provider": "cn",
+      "start": "2010-01-01"
+    },
+    "csi500": {
+      "provider": "cn",
+      "start": "2010-01-01"
+    },
+    "sp500": {
+      "provider": "us",
+      "start": "2010-01-01"
+    }
+  },
+  "pair_reward_floor": 1e-10,
+  "pair_output_cache": 64
+}

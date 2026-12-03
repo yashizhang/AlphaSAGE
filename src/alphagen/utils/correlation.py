@@ -15,10 +15,16 @@ def _mask_either_nan(x: Tensor, y: Tensor, fill_with: float = torch.nan):
 
 
 def _rank_data(x: Tensor, nan_mask: Tensor) -> Tensor:
-    rank = x.argsort().argsort().float()          # [d, s]
-    eq = x[:, None] == x[:, :, None]                # [d, s, s]
-    eq = eq / eq.sum(dim=2, keepdim=True)           # [d, s, s]
-    rank = (eq @ rank[:, :, None]).squeeze(dim=2)
+    order = x.argsort(dim=1)
+    sorted_values = x.gather(1, order)
+    positions = torch.arange(x.shape[1], device=x.device).expand_as(order)
+    split = sorted_values[:, 1:] != sorted_values[:, :-1]
+    edge = torch.ones_like(order[:, :1], dtype=torch.bool)
+    first = torch.cat((edge, split), dim=1)
+    last = torch.cat((split, edge), dim=1)
+    lower = positions.masked_fill(~first, 0).cummax(dim=1).values
+    upper = positions.masked_fill(~last, x.shape[1] - 1).flip(1).cummin(dim=1).values.flip(1)
+    rank = torch.empty_like(x, dtype=torch.float32).scatter_(1, order, (lower + upper).float() / 2)
     rank[nan_mask] = 0
     return rank                                     # [d, s]
 

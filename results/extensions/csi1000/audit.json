@@ -1,0 +1,57 @@
+{
+  "methods": {
+    "B0": {
+      "attempts": 1000,
+      "valid": 251,
+      "evaluated": 284,
+      "size": 44,
+      "updates": 15,
+      "zero_novelty_duplicates": 95
+    },
+    "M1": {
+      "attempts": 1000,
+      "valid": 251,
+      "evaluated": 284,
+      "size": 44,
+      "updates": 15,
+      "zero_novelty_duplicates": 95
+    },
+    "M2": {
+      "attempts": 1000,
+      "valid": 251,
+      "evaluated": 284,
+      "size": 44,
+      "updates": 15,
+      "zero_novelty_duplicates": 95
+    },
+    "M3": {
+      "attempts": 1000,
+      "valid": 249,
+      "evaluated": 281,
+      "size": 47,
+      "updates": 15,
+      "zero_novelty_duplicates": 81
+    },
+    "M4": {
+      "attempts": 1000,
+      "valid": 251,
+      "evaluated": 284,
+      "size": 44,
+      "updates": 15,
+      "zero_novelty_duplicates": 95
+    },
+    "M5": {
+      "attempts": 1000,
+      "valid": 254,
+      "evaluated": 270,
+      "size": 26,
+      "updates": 15,
+      "zero_novelty_duplicates": 0
+    }
+  },
+  "selection": [],
+  "sessions": {
+    "validation": 223,
+    "test": 726
+  }
+}

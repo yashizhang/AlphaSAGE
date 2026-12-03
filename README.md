@@ -9,7 +9,28 @@
 
 </div>
 
-This repository contains the official implementation of **AlphaSAGE** (Structure-Aware Alpha Mining via Generative Flow Networks for Robust Exploration), a novel framework for automated mining of predictive signals (alphas) in quantitative finance.
+This fork builds on the [AlphaSAGE implementation](https://github.com/BerkinChen/AlphaSAGE) for mining stock-scoring formulas with GFlowNets.
+
+## M5 candidate and 2023 evaluation
+
+**M5 is the lead candidate.** It generates pairs of formulas and rewards pairs with positive joint utility and positive interaction. The published M5 and B0 pools were mined on CSI1000 for 10,000 formula attempts with seed 0. Mining signal dates were March 31, 2015 through December 2, 2016. Validation used CSI1000 from January 4 through December 3, 2021.
+
+| Selected 2023 test | B0 RankIC | M5 RankIC | Δ RankIC |
+|---|---:|---:|---:|
+| CSI500 · transferred CSI1000 pools | 0.05240 | **0.08371** | **+0.03131** |
+| CSI1000 · source universe | 0.11998 | **0.12817** | **+0.00819** |
+
+Each test covers 242 signal days from January 3 to December 29, 2023. CSI500 uses the same formulas and refits the combiner on past CSI500 returns. These are retrospective results from windows selected after reviewing the annual scores. [Results](RESULTS.md) · [Methods](METHOD.md) · [Evaluation configuration](configs/m5_2023.json)
+
+### Run the selected evaluation
+
+Install the locked Python environment and prepare the Qlib providers. The command scores the bundled M5 and B0 pools on the 2021 validation window and both 2023 test windows. [Environment setup](REPLICATION.md#reproduce) · [Data preparation](DATA.md#reproduce-the-providers)
+
+```bash
+PYTHONPATH=.:src .venv/bin/python scripts/evaluate_m5_2023.py --data ../market-data
+```
+
+The [saved comparison](results/m5-2023/summary.json) and [pool fingerprints](results/m5-2023/pools/provenance.json) record the inputs and scores. The [mining recipe](METHOD.md#requested-continuation-to-10000-attempts) covers training M5 from scratch.
 
 ## 🎯 Overview
 
@@ -41,7 +62,7 @@ AlphaSAGE addresses these challenges through three cornerstone innovations:
 The overview of AlphaSAGE is shown in the following figure:
 ![overview](img/overview.png)
 
-## 📊 Results
+## 📊 Upstream paper results
 
 Empirical results demonstrate that AlphaSAGE significantly outperforms existing baselines in:
 - **Diversity**: Mining more diverse alpha portfolios
@@ -59,7 +80,7 @@ The backtest results of AlphaSAGE is shown in the following figure:
 We use PDM to manage the dependencies. To install PDM, please refer to the [official documentation](https://pdm-project.org/en/latest/).
 
 ```bash
-git clone https://github.com/BerkinChen/AlphaSAGE.git
+git clone https://github.com/yashizhang/AlphaSAGE.git
 cd AlphaSAGE
 pdm install
 ```
@@ -69,7 +90,7 @@ pdm install
 We use the data from [Qlib](https://github.com/microsoft/qlib) to train the model. Please refer to the [official documentation](https://qlib.readthedocs.io/en/latest/?badge=latest) to download the data.
 
 
-## 🚀 Quick Start
+## 🚀 Upstream AlphaSAGE example
 
 AlphaSAGE operates in two main stages:
 

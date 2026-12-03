@@ -240,18 +240,18 @@ def chunk_batch_spearmanr(x, y, chunk_size=100):
     spearmanr_list = torch.cat(spearmanr_list, dim=0)
     return spearmanr_list
 
-def get_tensor_metrics(x, y, risk_free_rate=0.0, *, daily=None):
+def get_tensor_metrics(x, y, risk_free_rate=0.0, *, daily=None, label_days=None, chunk_size=None):
     # Ensure tensors are 2D (days, stocks)
     if x.dim() > 2: x = x.squeeze(-1)
     if y.dim() > 2: y = y.squeeze(-1)
 
     ic_s = batch_pearsonr(x, y)
-    ric_s = chunk_batch_spearmanr(x, y, chunk_size=args.chunk_size)
+    ric_s = chunk_batch_spearmanr(x, y, chunk_size=args.chunk_size if chunk_size is None else chunk_size)
     ret_s = batch_ret(x, y)
 
     ic_s = torch.nan_to_num(ic_s, nan=0.)
     ric_s = torch.nan_to_num(ric_s, nan=0.)
-    ret_s = torch.nan_to_num(ret_s, nan=0.) / args.label_days
+    ret_s = torch.nan_to_num(ret_s, nan=0.) / (args.label_days if label_days is None else label_days)
     if daily is not None:
         daily['ic'] = ic_s.cpu().numpy()
         daily['rank_ic'] = ric_s.cpu().numpy()

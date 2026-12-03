@@ -1,0 +1,32 @@
+{
+  "B0": {
+    "pool_sha256": "db8ccf66cc84cfc69723f8632b7c57794330584794ce164fb5134a47cc804690",
+    "source_pool": "checkpoints/extensions-10000/csi1000/B0/pool_10000.json",
+    "initial_checkpoint": {
+      "source": "checkpoints/extensions/csi1000/B0/resume.pt",
+      "source_attempts": 1000,
+      "source_checkpoint_sha256": "d4bff2cd00769b5d2c068666df16a5ed023920848f8f329b842829f0944178a6",
+      "source_policy_sha256": "ad647ef98df9094c2702470266330a43687d4e828bc07a088b6505152ee8ccb0",
+      "source_pool_sha256": "f6a855b4949140700a68a0653879ce2519015855237f8c8d1a79ce8749ce377b",
+      "source_elapsed_seconds": 119.38905749376863,
+      "schedule": "Continue with 1 - completed_attempts / 10000 after the original 1000 attempts",
+      "first_ssl_weight": 0.9,
+      "first_novelty_weight": 0.27
+    }
+  },
+  "M5": {
+    "pool_sha256": "9a9edf5a78b6c184bfab13a9b9b135051f1bd2e5334378ec6e9448ba063a5436",
+    "source_pool": "checkpoints/extensions-10000/csi1000/M5/pool_10000.json",
+    "initial_checkpoint": {
+      "source": "checkpoints/extensions/csi1000/M5/resume.pt",
+      "source_attempts": 1000,
+      "source_checkpoint_sha256": "8965b238c4e2fec9e7761a6fa94c184574e181dd993148c9a8085efc082e0c83",
+      "source_policy_sha256": "4dbb7a92431a17419f27232340f97a8cf922927b04065e50fb5634fa242dac9c",
+      "source_pool_sha256": "891b343d12356271b4f2a51992f26f93bbc9b834eaac6f8e371304a2f363f286",
+      "source_elapsed_seconds": 148.92733645997941,
+      "schedule": "Continue with 1 - completed_attempts / 10000 after the original 1000 attempts",
+      "first_ssl_weight": 0.9,
+      "first_novelty_weight": 0.27
+    }
+  }
+}

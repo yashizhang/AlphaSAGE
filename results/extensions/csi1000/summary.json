@@ -1,0 +1,1098 @@
+{
+  "B0": {
+    "validation": {
+      "ic": 0.045106545090675354,
+      "ic_std": 0.09656310826539993,
+      "icir": 0.46711985457947125,
+      "ric": 0.0783279687166214,
+      "ric_std": 0.1004527360200882,
+      "ricir": 0.7797494804019837,
+      "ret": 0.09919562051072717,
+      "ret_std": 0.0019502323120832443,
+      "retir": 0.6842621890827613,
+      "ret_sharpe": 10.862325668334961,
+      "ret_mdd": 0.02796812914311886,
+      "delta_rankic": 0.0,
+      "relative_rankic_change": 0.0
+    },
+    "test": {
+      "ic": 0.08538493514060974,
+      "ic_std": 0.12069707363843918,
+      "icir": 0.7074316929703642,
+      "ric": 0.10422051697969437,
+      "ric_std": 0.1143803820014,
+      "ricir": 0.9111747587835363,
+      "ret": 0.07168753113364801,
+      "ret_std": 0.0037468820810317993,
+      "retir": 0.0790602589267605,
+      "ret_sharpe": 1.2550426721572876,
+      "ret_mdd": 0.21287189424037933,
+      "delta_rankic": 0.0,
+      "relative_rankic_change": 0.0
+    },
+    "curves": [
+      {
+        "attempts": 100,
+        "evaluated": 24,
+        "elapsed_seconds": 12.304840710945427,
+        "rankic": 0.053507473319768906
+      },
+      {
+        "attempts": 250,
+        "evaluated": 68,
+        "elapsed_seconds": 29.507481248117983,
+        "rankic": 0.08039677888154984
+      },
+      {
+        "attempts": 500,
+        "evaluated": 140,
+        "elapsed_seconds": 59.028525025583804,
+        "rankic": 0.0729602798819542
+      },
+      {
+        "attempts": 750,
+        "evaluated": 215,
+        "elapsed_seconds": 88.82316904235631,
+        "rankic": 0.0783279687166214
+      },
+      {
+        "attempts": 1000,
+        "evaluated": 284,
+        "elapsed_seconds": 119.38905749376863,
+        "rankic": 0.0783279687166214
+      }
+    ],
+    "mining": {
+      "attempts": 1000,
+      "elapsed_seconds": 119.38905749376863,
+      "gpu_hours": 0.0331636270816024,
+      "updates": 15,
+      "evaluated": 284,
+      "valid": 251,
+      "unique": 206,
+      "unique_syntax": 239,
+      "pool_size": 44,
+      "losses": [
+        {
+          "attempts": 64,
+          "loss": 627.2283325195312,
+          "batch_size": 64
+        },
+        {
+          "attempts": 128,
+          "loss": 576.0956420898438,
+          "batch_size": 64
+        },
+        {
+          "attempts": 192,
+          "loss": 605.6213989257812,
+          "batch_size": 64
+        },
+        {
+          "attempts": 256,
+          "loss": 630.0272216796875,
+          "batch_size": 64
+        },
+        {
+          "attempts": 320,
+          "loss": 558.8727416992188,
+          "batch_size": 64
+        },
+        {
+          "attempts": 384,
+          "loss": 577.2898559570312,
+          "batch_size": 64
+        },
+        {
+          "attempts": 448,
+          "loss": 604.870849609375,
+          "batch_size": 64
+        },
+        {
+          "attempts": 512,
+          "loss": 566.2794189453125,
+          "batch_size": 64
+        },
+        {
+          "attempts": 576,
+          "loss": 566.3781127929688,
+          "batch_size": 64
+        },
+        {
+          "attempts": 640,
+          "loss": 613.5064086914062,
+          "batch_size": 64
+        },
+        {
+          "attempts": 704,
+          "loss": 560.7183227539062,
+          "batch_size": 64
+        },
+        {
+          "attempts": 768,
+          "loss": 543.8018188476562,
+          "batch_size": 64
+        },
+        {
+          "attempts": 832,
+          "loss": 552.060302734375,
+          "batch_size": 64
+        },
+        {
+          "attempts": 896,
+          "loss": 618.4813842773438,
+          "batch_size": 64
+        },
+        {
+          "attempts": 960,
+          "loss": 601.708740234375,
+          "batch_size": 64
+        }
+      ],
+      "replay": [],
+      "gpu": "NVIDIA A100-SXM4-80GB"
+    },
+    "diversity": {
+      "effective_rank": 38.06091118610381,
+      "condition_number": 174.91825442348122,
+      "mean_abs_pairwise": 0.024712061509490013
+    },
+    "mean_valid_tokens": 6.171314741035856
+  },
+  "M1": {
+    "validation": {
+      "ic": 0.045106545090675354,
+      "ic_std": 0.09656310826539993,
+      "icir": 0.46711985457947125,
+      "ric": 0.0783279687166214,
+      "ric_std": 0.1004527360200882,
+      "ricir": 0.7797494804019837,
+      "ret": 0.09919562051072717,
+      "ret_std": 0.0019502323120832443,
+      "retir": 0.6842621890827613,
+      "ret_sharpe": 10.862325668334961,
+      "ret_mdd": 0.02796812914311886,
+      "delta_rankic": 0.0,
+      "relative_rankic_change": 0.0
+    },
+    "test": {
+      "ic": 0.08538493514060974,
+      "ic_std": 0.12069707363843918,
+      "icir": 0.7074316929703642,
+      "ric": 0.10422051697969437,
+      "ric_std": 0.1143803820014,
+      "ricir": 0.9111747587835363,
+      "ret": 0.07168753113364801,
+      "ret_std": 0.0037468820810317993,
+      "retir": 0.0790602589267605,
+      "ret_sharpe": 1.2550426721572876,
+      "ret_mdd": 0.21287189424037933,
+      "delta_rankic": 0.0,
+      "relative_rankic_change": 0.0
+    },
+    "curves": [
+      {
+        "attempts": 100,
+        "evaluated": 24,
+        "elapsed_seconds": 12.606556762009859,
+        "rankic": 0.053507473319768906
+      },
+      {
+        "attempts": 250,
+        "evaluated": 68,
+        "elapsed_seconds": 30.23804549127817,
+        "rankic": 0.08039677888154984
+      },
+      {
+        "attempts": 500,
+        "evaluated": 140,
+        "elapsed_seconds": 60.49745777156204,
+        "rankic": 0.0729602798819542
+      },
+      {
+        "attempts": 750,
+        "evaluated": 215,
+        "elapsed_seconds": 90.91707789618522,
+        "rankic": 0.0783279687166214
+      },
+      {
+        "attempts": 1000,
+        "evaluated": 284,
+        "elapsed_seconds": 122.00497231632471,
+        "rankic": 0.0783279687166214
+      }
+    ],
+    "mining": {
+      "attempts": 1000,
+      "elapsed_seconds": 122.00497231632471,
+      "gpu_hours": 0.03389027008786798,
+      "updates": 15,
+      "evaluated": 284,
+      "valid": 251,
+      "unique": 206,
+      "unique_syntax": 239,
+      "pool_size": 44,
+      "losses": [
+        {
+          "attempts": 64,
+          "loss": 648.1117553710938,
+          "batch_size": 64
+        },
+        {
+          "attempts": 128,
+          "loss": 601.734619140625,
+          "batch_size": 64
+        },
+        {
+          "attempts": 192,
+          "loss": 633.0885620117188,
+          "batch_size": 64
+        },
+        {
+          "attempts": 256,
+          "loss": 652.7047729492188,
+          "batch_size": 64
+        },
+        {
+          "attempts": 320,
+          "loss": 578.8851318359375,
+          "batch_size": 64
+        },
+        {
+          "attempts": 384,
+          "loss": 591.5650634765625,
+          "batch_size": 64
+        },
+        {
+          "attempts": 448,
+          "loss": 632.728759765625,
+          "batch_size": 64
+        },
+        {
+          "attempts": 512,
+          "loss": 589.0379638671875,
+          "batch_size": 64
+        },
+        {
+          "attempts": 576,
+          "loss": 594.7977294921875,
+          "batch_size": 64
+        },
+        {
+          "attempts": 640,
+          "loss": 625.3995361328125,
+          "batch_size": 64
+        },
+        {
+          "attempts": 704,
+          "loss": 583.2434692382812,
+          "batch_size": 64
+        },
+        {
+          "attempts": 768,
+          "loss": 569.067138671875,
+          "batch_size": 64
+        },
+        {
+          "attempts": 832,
+          "loss": 566.076904296875,
+          "batch_size": 64
+        },
+        {
+          "attempts": 896,
+          "loss": 631.8822631835938,
+          "batch_size": 64
+        },
+        {
+          "attempts": 960,
+          "loss": 615.73828125,
+          "batch_size": 64
+        }
+      ],
+      "replay": [],
+      "gpu": "NVIDIA A100-SXM4-80GB"
+    },
+    "diversity": {
+      "effective_rank": 38.06091118610381,
+      "condition_number": 174.91825442348122,
+      "mean_abs_pairwise": 0.024712061509490013
+    },
+    "mean_valid_tokens": 6.171314741035856
+  },
+  "M2": {
+    "validation": {
+      "ic": 0.045106545090675354,
+      "ic_std": 0.09656310826539993,
+      "icir": 0.46711985457947125,
+      "ric": 0.0783279687166214,
+      "ric_std": 0.1004527360200882,
+      "ricir": 0.7797494804019837,
+      "ret": 0.09919562051072717,
+      "ret_std": 0.0019502323120832443,
+      "retir": 0.6842621890827613,
+      "ret_sharpe": 10.862325668334961,
+      "ret_mdd": 0.02796812914311886,
+      "delta_rankic": 0.0,
+      "relative_rankic_change": 0.0
+    },
+    "test": {
+      "ic": 0.08538493514060974,
+      "ic_std": 0.12069707363843918,
+      "icir": 0.7074316929703642,
+      "ric": 0.10422051697969437,
+      "ric_std": 0.1143803820014,
+      "ricir": 0.9111747587835363,
+      "ret": 0.07168753113364801,
+      "ret_std": 0.0037468820810317993,
+      "retir": 0.0790602589267605,
+      "ret_sharpe": 1.2550426721572876,
+      "ret_mdd": 0.21287189424037933,
+      "delta_rankic": 0.0,
+      "relative_rankic_change": 0.0
+    },
+    "curves": [
+      {
+        "attempts": 100,
+        "evaluated": 24,
+        "elapsed_seconds": 12.655402067117393,
+        "rankic": 0.053507473319768906
+      },
+      {
+        "attempts": 250,
+        "evaluated": 68,
+        "elapsed_seconds": 30.410609752871096,
+        "rankic": 0.08039677888154984
+      },
+      {
+        "attempts": 500,
+        "evaluated": 140,
+        "elapsed_seconds": 60.87857060786337,
+        "rankic": 0.0729602798819542
+      },
+      {
+        "attempts": 750,
+        "evaluated": 215,
+        "elapsed_seconds": 91.83538198657334,
+        "rankic": 0.0783279687166214
+      },
+      {
+        "attempts": 1000,
+        "evaluated": 284,
+        "elapsed_seconds": 123.6306874724105,
+        "rankic": 0.0783279687166214
+      }
+    ],
+    "mining": {
+      "attempts": 1000,
+      "elapsed_seconds": 123.6306874724105,
+      "gpu_hours": 0.03434185763122514,
+      "updates": 15,
+      "evaluated": 284,
+      "valid": 251,
+      "unique": 206,
+      "unique_syntax": 239,
+      "pool_size": 44,
+      "losses": [
+        {
+          "attempts": 64,
+          "loss": 627.2797241210938,
+          "batch_size": 64
+        },
+        {
+          "attempts": 128,
+          "loss": 576.135986328125,
+          "batch_size": 64
+        },
+        {
+          "attempts": 192,
+          "loss": 605.6544799804688,
+          "batch_size": 64
+        },
+        {
+          "attempts": 256,
+          "loss": 630.0626831054688,
+          "batch_size": 64
+        },
+        {
+          "attempts": 320,
+          "loss": 558.9524536132812,
+          "batch_size": 64
+        },
+        {
+          "attempts": 384,
+          "loss": 577.35986328125,
+          "batch_size": 64
+        },
+        {
+          "attempts": 448,
+          "loss": 604.9100341796875,
+          "batch_size": 64
+        },
+        {
+          "attempts": 512,
+          "loss": 566.4404296875,
+          "batch_size": 64
+        },
+        {
+          "attempts": 576,
+          "loss": 566.4254760742188,
+          "batch_size": 64
+        },
+        {
+          "attempts": 640,
+          "loss": 613.5782470703125,
+          "batch_size": 64
+        },
+        {
+          "attempts": 704,
+          "loss": 560.8235473632812,
+          "batch_size": 64
+        },
+        {
+          "attempts": 768,
+          "loss": 543.965576171875,
+          "batch_size": 64
+        },
+        {
+          "attempts": 832,
+          "loss": 552.267333984375,
+          "batch_size": 64
+        },
+        {
+          "attempts": 896,
+          "loss": 618.7949829101562,
+          "batch_size": 64
+        },
+        {
+          "attempts": 960,
+          "loss": 601.8734741210938,
+          "batch_size": 64
+        }
+      ],
+      "replay": [],
+      "gpu": "NVIDIA A100-SXM4-80GB"
+    },
+    "diversity": {
+      "effective_rank": 38.06091118610381,
+      "condition_number": 174.91825442348122,
+      "mean_abs_pairwise": 0.024712061509490013
+    },
+    "mean_valid_tokens": 6.171314741035856
+  },
+  "M3": {
+    "validation": {
+      "ic": 0.04594801738858223,
+      "ic_std": 0.09907941520214081,
+      "icir": 0.4637493801799249,
+      "ric": 0.07683789730072021,
+      "ric_std": 0.098573699593544,
+      "ricir": 0.7794969410456483,
+      "ret": 0.10332180959327768,
+      "ret_std": 0.0021579908207058907,
+      "retir": 0.6441081620542698,
+      "ret_sharpe": 10.224900245666504,
+      "ret_mdd": 0.03242608532309532,
+      "delta_rankic": -0.001490071415901184,
+      "relative_rankic_change": -0.01902349110178044
+    },
+    "test": {
+      "ic": 0.07383212447166443,
+      "ic_std": 0.1226983293890953,
+      "icir": 0.6017369986964646,
+      "ric": 0.08403849601745605,
+      "ric_std": 0.11872091889381409,
+      "ricir": 0.7078659498299659,
+      "ret": 0.057233372412156314,
+      "ret_std": 0.003969160374253988,
+      "retir": 0.059584777785064644,
+      "ret_sharpe": 0.9458790421485901,
+      "ret_mdd": 0.24164369702339172,
+      "delta_rankic": -0.020182020962238312,
+      "relative_rankic_change": -0.19364729275110432
+    },
+    "curves": [
+      {
+        "attempts": 100,
+        "evaluated": 24,
+        "elapsed_seconds": 11.90525297448039,
+        "rankic": 0.053507473319768906
+      },
+      {
+        "attempts": 250,
+        "evaluated": 68,
+        "elapsed_seconds": 28.664191840216517,
+        "rankic": 0.07811183482408524
+      },
+      {
+        "attempts": 500,
+        "evaluated": 133,
+        "elapsed_seconds": 58.72661670204252,
+        "rankic": 0.07036884129047394
+      },
+      {
+        "attempts": 750,
+        "evaluated": 213,
+        "elapsed_seconds": 89.41234754957259,
+        "rankic": 0.07683789730072021
+      },
+      {
+        "attempts": 1000,
+        "evaluated": 281,
+        "elapsed_seconds": 122.53253625147045,
+        "rankic": 0.07683789730072021
+      }
+    ],
+    "mining": {
+      "attempts": 1000,
+      "elapsed_seconds": 122.53253625147045,
+      "gpu_hours": 0.03403681562540846,
+      "updates": 15,
+      "evaluated": 281,
+      "valid": 249,
+      "unique": 216,
+      "unique_syntax": 248,
+      "pool_size": 47,
+      "losses": [
+        {
+          "attempts": 64,
+          "loss": 627.2283325195312,
+          "batch_size": 64
+        },
+        {
+          "attempts": 128,
+          "loss": 346.0013732910156,
+          "batch_size": 64
+        },
+        {
+          "attempts": 192,
+          "loss": 338.29119873046875,
+          "batch_size": 64
+        },
+        {
+          "attempts": 256,
+          "loss": 403.5209045410156,
+          "batch_size": 64
+        },
+        {
+          "attempts": 320,
+          "loss": 350.88153076171875,
+          "batch_size": 64
+        },
+        {
+          "attempts": 384,
+          "loss": 295.05023193359375,
+          "batch_size": 64
+        },
+        {
+          "attempts": 448,
+          "loss": 355.6191101074219,
+          "batch_size": 64
+        },
+        {
+          "attempts": 512,
+          "loss": 390.44580078125,
+          "batch_size": 64
+        },
+        {
+          "attempts": 576,
+          "loss": 343.21099853515625,
+          "batch_size": 64
+        },
+        {
+          "attempts": 640,
+          "loss": 339.0997619628906,
+          "batch_size": 64
+        },
+        {
+          "attempts": 704,
+          "loss": 319.146484375,
+          "batch_size": 64
+        },
+        {
+          "attempts": 768,
+          "loss": 361.727294921875,
+          "batch_size": 64
+        },
+        {
+          "attempts": 832,
+          "loss": 346.35333251953125,
+          "batch_size": 64
+        },
+        {
+          "attempts": 896,
+          "loss": 333.4690856933594,
+          "batch_size": 64
+        },
+        {
+          "attempts": 960,
+          "loss": 391.5568542480469,
+          "batch_size": 64
+        }
+      ],
+      "replay": [
+        {
+          "attempts": 64,
+          "fresh": 64,
+          "uniform": 0,
+          "prioritized": 0,
+          "buffer_size": 16,
+          "buffer_unique": 15,
+          "refreshed_unique": 0
+        },
+        {
+          "attempts": 128,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 36,
+          "buffer_unique": 31,
+          "refreshed_unique": 16
+        },
+        {
+          "attempts": 192,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 52,
+          "buffer_unique": 44,
+          "refreshed_unique": 21
+        },
+        {
+          "attempts": 256,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 68,
+          "buffer_unique": 57,
+          "refreshed_unique": 23
+        },
+        {
+          "attempts": 320,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 89,
+          "buffer_unique": 77,
+          "refreshed_unique": 24
+        },
+        {
+          "attempts": 384,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 108,
+          "buffer_unique": 95,
+          "refreshed_unique": 25
+        },
+        {
+          "attempts": 448,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 123,
+          "buffer_unique": 104,
+          "refreshed_unique": 30
+        },
+        {
+          "attempts": 512,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 133,
+          "buffer_unique": 113,
+          "refreshed_unique": 28
+        },
+        {
+          "attempts": 576,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 150,
+          "buffer_unique": 128,
+          "refreshed_unique": 28
+        },
+        {
+          "attempts": 640,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 174,
+          "buffer_unique": 149,
+          "refreshed_unique": 29
+        },
+        {
+          "attempts": 704,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 194,
+          "buffer_unique": 167,
+          "refreshed_unique": 30
+        },
+        {
+          "attempts": 768,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 218,
+          "buffer_unique": 190,
+          "refreshed_unique": 31
+        },
+        {
+          "attempts": 832,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 238,
+          "buffer_unique": 208,
+          "refreshed_unique": 31
+        },
+        {
+          "attempts": 896,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 225,
+          "refreshed_unique": 26
+        },
+        {
+          "attempts": 960,
+          "fresh": 32,
+          "uniform": 16,
+          "prioritized": 16,
+          "buffer_size": 256,
+          "buffer_unique": 227,
+          "refreshed_unique": 29
+        }
+      ],
+      "gpu": "NVIDIA A100-SXM4-80GB"
+    },
+    "diversity": {
+      "effective_rank": 39.19543370729029,
+      "condition_number": 661.5144690775961,
+      "mean_abs_pairwise": 0.02399189956486225
+    },
+    "mean_valid_tokens": 6.333333333333333
+  },
+  "M4": {
+    "validation": {
+      "ic": 0.045106545090675354,
+      "ic_std": 0.09656310826539993,
+      "icir": 0.46711985457947125,
+      "ric": 0.0783279687166214,
+      "ric_std": 0.1004527360200882,
+      "ricir": 0.7797494804019837,
+      "ret": 0.09919562051072717,
+      "ret_std": 0.0019502323120832443,
+      "retir": 0.6842621890827613,
+      "ret_sharpe": 10.862325668334961,
+      "ret_mdd": 0.02796812914311886,
+      "delta_rankic": 0.0,
+      "relative_rankic_change": 0.0
+    },
+    "test": {
+      "ic": 0.08538493514060974,
+      "ic_std": 0.12069707363843918,
+      "icir": 0.7074316929703642,
+      "ric": 0.10422051697969437,
+      "ric_std": 0.1143803820014,
+      "ricir": 0.9111747587835363,
+      "ret": 0.07168753113364801,
+      "ret_std": 0.0037468820810317993,
+      "retir": 0.0790602589267605,
+      "ret_sharpe": 1.2550426721572876,
+      "ret_mdd": 0.21287189424037933,
+      "delta_rankic": 0.0,
+      "relative_rankic_change": 0.0
+    },
+    "curves": [
+      {
+        "attempts": 100,
+        "evaluated": 24,
+        "elapsed_seconds": 12.07766686193645,
+        "rankic": 0.053507473319768906
+      },
+      {
+        "attempts": 250,
+        "evaluated": 68,
+        "elapsed_seconds": 28.637847919017076,
+        "rankic": 0.08039677888154984
+      },
+      {
+        "attempts": 500,
+        "evaluated": 140,
+        "elapsed_seconds": 57.09660479426384,
+        "rankic": 0.0729602798819542
+      },
+      {
+        "attempts": 750,
+        "evaluated": 215,
+        "elapsed_seconds": 85.75394787453115,
+        "rankic": 0.0783279687166214
+      },
+      {
+        "attempts": 1000,
+        "evaluated": 284,
+        "elapsed_seconds": 114.98960028961301,
+        "rankic": 0.0783279687166214
+      }
+    ],
+    "mining": {
+      "attempts": 1000,
+      "elapsed_seconds": 114.98960028961301,
+      "gpu_hours": 0.031941555636003614,
+      "updates": 15,
+      "evaluated": 284,
+      "valid": 251,
+      "unique": 206,
+      "unique_syntax": 239,
+      "pool_size": 44,
+      "losses": [
+        {
+          "attempts": 64,
+          "loss": 627.1326904296875,
+          "batch_size": 64
+        },
+        {
+          "attempts": 128,
+          "loss": 575.9462280273438,
+          "batch_size": 64
+        },
+        {
+          "attempts": 192,
+          "loss": 605.5156860351562,
+          "batch_size": 64
+        },
+        {
+          "attempts": 256,
+          "loss": 629.920654296875,
+          "batch_size": 64
+        },
+        {
+          "attempts": 320,
+          "loss": 558.7600708007812,
+          "batch_size": 64
+        },
+        {
+          "attempts": 384,
+          "loss": 577.1982421875,
+          "batch_size": 64
+        },
+        {
+          "attempts": 448,
+          "loss": 604.8208618164062,
+          "batch_size": 64
+        },
+        {
+          "attempts": 512,
+          "loss": 566.1533813476562,
+          "batch_size": 64
+        },
+        {
+          "attempts": 576,
+          "loss": 566.3734741210938,
+          "batch_size": 64
+        },
+        {
+          "attempts": 640,
+          "loss": 613.39599609375,
+          "batch_size": 64
+        },
+        {
+          "attempts": 704,
+          "loss": 560.6439208984375,
+          "batch_size": 64
+        },
+        {
+          "attempts": 768,
+          "loss": 543.7705078125,
+          "batch_size": 64
+        },
+        {
+          "attempts": 832,
+          "loss": 551.9718017578125,
+          "batch_size": 64
+        },
+        {
+          "attempts": 896,
+          "loss": 618.4529418945312,
+          "batch_size": 64
+        },
+        {
+          "attempts": 960,
+          "loss": 601.713623046875,
+          "batch_size": 64
+        }
+      ],
+      "replay": [],
+      "gpu": "NVIDIA A100-SXM4-80GB"
+    },
+    "diversity": {
+      "effective_rank": 38.06091118610381,
+      "condition_number": 174.91825442348122,
+      "mean_abs_pairwise": 0.024712061509490013
+    },
+    "mean_valid_tokens": 6.171314741035856
+  },
+  "M5": {
+    "validation": {
+      "ic": 0.03219896927475929,
+      "ic_std": 0.12291929125785828,
+      "icir": 0.2619521227730867,
+      "ric": 0.07033032178878784,
+      "ric_std": 0.13617493212223053,
+      "ricir": 0.5164704009226851,
+      "ret": 0.08148289937525988,
+      "ret_std": 0.0019908861722797155,
+      "retir": 0.5506002894936854,
+      "ret_sharpe": 8.740509033203125,
+      "ret_mdd": 0.0281071737408638,
+      "delta_rankic": -0.007997646927833557,
+      "relative_rankic_change": -0.10210461293548694
+    },
+    "test": {
+      "ic": 0.06948765367269516,
+      "ic_std": 0.11581616848707199,
+      "icir": 0.599982321815902,
+      "ric": 0.095247782766819,
+      "ric_std": 0.12217580527067184,
+      "ricir": 0.77959611197818,
+      "ret": 0.04277204378740862,
+      "ret_std": 0.003721923567354679,
+      "retir": 0.04748726818111869,
+      "ret_sharpe": 0.753836989402771,
+      "ret_mdd": 0.238313227891922,
+      "delta_rankic": -0.008972734212875366,
+      "relative_rankic_change": -0.08609374116445377
+    },
+    "curves": [
+      {
+        "attempts": 100,
+        "evaluated": 26,
+        "elapsed_seconds": 15.200710408389568,
+        "rankic": 0.07526266574859619
+      },
+      {
+        "attempts": 250,
+        "evaluated": 79,
+        "elapsed_seconds": 35.583326744847,
+        "rankic": 0.06840412318706512
+      },
+      {
+        "attempts": 500,
+        "evaluated": 153,
+        "elapsed_seconds": 72.93588221259415,
+        "rankic": 0.06904016435146332
+      },
+      {
+        "attempts": 750,
+        "evaluated": 214,
+        "elapsed_seconds": 111.14147050026804,
+        "rankic": 0.07033032178878784
+      },
+      {
+        "attempts": 1000,
+        "evaluated": 270,
+        "elapsed_seconds": 148.92733645997941,
+        "rankic": 0.07033032178878784
+      }
+    ],
+    "mining": {
+      "attempts": 1000,
+      "elapsed_seconds": 148.92733645997941,
+      "gpu_hours": 0.0413687045722165,
+      "updates": 15,
+      "evaluated": 270,
+      "valid": 254,
+      "unique": 230,
+      "unique_syntax": 267,
+      "pool_size": 26,
+      "losses": [
+        {
+          "attempts": 64,
+          "loss": 3232.4306640625,
+          "batch_size": 32
+        },
+        {
+          "attempts": 128,
+          "loss": 3439.47998046875,
+          "batch_size": 32
+        },
+        {
+          "attempts": 192,
+          "loss": 3002.356689453125,
+          "batch_size": 32
+        },
+        {
+          "attempts": 256,
+          "loss": 3156.64697265625,
+          "batch_size": 32
+        },
+        {
+          "attempts": 320,
+          "loss": 3251.03271484375,
+          "batch_size": 32
+        },
+        {
+          "attempts": 384,
+          "loss": 3267.750244140625,
+          "batch_size": 32
+        },
+        {
+          "attempts": 448,
+          "loss": 3195.21337890625,
+          "batch_size": 32
+        },
+        {
+          "attempts": 512,
+          "loss": 3271.7353515625,
+          "batch_size": 32
+        },
+        {
+          "attempts": 576,
+          "loss": 3394.353759765625,
+          "batch_size": 32
+        },
+        {
+          "attempts": 640,
+          "loss": 3056.3798828125,
+          "batch_size": 32
+        },
+        {
+          "attempts": 704,
+          "loss": 3292.343994140625,
+          "batch_size": 32
+        },
+        {
+          "attempts": 768,
+          "loss": 3325.3671875,
+          "batch_size": 32
+        },
+        {
+          "attempts": 832,
+          "loss": 2941.507568359375,
+          "batch_size": 32
+        },
+        {
+          "attempts": 896,
+          "loss": 3125.22705078125,
+          "batch_size": 32
+        },
+        {
+          "attempts": 960,
+          "loss": 3387.52783203125,
+          "batch_size": 32
+        }
+      ],
+      "replay": [],
+      "gpu": "NVIDIA A100-SXM4-80GB"
+    },
+    "diversity": {
+      "effective_rank": 14.526086833760447,
+      "condition_number": 473353592.308444,
+      "mean_abs_pairwise": 0.2990301549434662
+    },
+    "mean_valid_tokens": 6.374015748031496
+  }
+}

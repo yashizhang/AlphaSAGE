@@ -1,0 +1,9 @@
+{
+  "pool_sha256": "0e983dc0e6bd24c187737d57e8b368606194661305725f71527587e99ad0fa4a",
+  "split": "validation",
+  "start": "2021-01-04",
+  "end": "2021-12-03",
+  "forecast_days": 223,
+  "direct_fits": 0,
+  "elapsed_seconds": 1.558196852914989
+}

@@ -1,0 +1,34 @@
+{
+  "market": "csi1000",
+  "attempts": 1000,
+  "seed": 0,
+  "selection_rule": "Final validation RankIC strictly greater than B0",
+  "config_sha256": "6c08bf2acd1bf9c25870bcf1ae0b02e6a55211bc3b63a5cd53ffc31b8963054a",
+  "validation": {
+    "B0": {
+      "rankic": 0.0783279687166214,
+      "pool_sha256": "f6a855b4949140700a68a0653879ce2519015855237f8c8d1a79ce8749ce377b"
+    },
+    "M1": {
+      "rankic": 0.0783279687166214,
+      "pool_sha256": "f6a855b4949140700a68a0653879ce2519015855237f8c8d1a79ce8749ce377b"
+    },
+    "M2": {
+      "rankic": 0.0783279687166214,
+      "pool_sha256": "f6a855b4949140700a68a0653879ce2519015855237f8c8d1a79ce8749ce377b"
+    },
+    "M3": {
+      "rankic": 0.07683789730072021,
+      "pool_sha256": "ae15922e86d161f7dfa13b60c521e82f1ef7a441566832b8fc7fe6deb823501b"
+    },
+    "M4": {
+      "rankic": 0.0783279687166214,
+      "pool_sha256": "f6a855b4949140700a68a0653879ce2519015855237f8c8d1a79ce8749ce377b"
+    },
+    "M5": {
+      "rankic": 0.07033032178878784,
+      "pool_sha256": "891b343d12356271b4f2a51992f26f93bbc9b834eaac6f8e371304a2f363f286"
+    }
+  },
+  "selected": []
+}
